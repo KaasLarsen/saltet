@@ -2,8 +2,10 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { IngredientIdeas } from "@/components/IngredientIdeas";
+import { IngredientSeoSection } from "@/components/IngredientSeoSection";
 import { PaginatedRecipeGrid } from "@/components/PaginatedRecipeGrid";
 import { getIngredientIdeas } from "@/lib/ingredient-ideas";
+import { getIngredientSeo } from "@/lib/ingredient-seo";
 import {
   getAllIngredientSlugs,
   getIngredientBySlug,
@@ -29,10 +31,15 @@ export async function generateMetadata({
   const ingredient = getIngredientBySlug(slug);
   if (!ingredient || !isIndexableIngredient(ingredient)) return {};
 
+  const seo = getIngredientSeo(ingredient.slug);
+  const description =
+    seo?.metaDescription ??
+    `Se ${ingredient.count} opskrifter med ${ingredient.name.toLowerCase()} på Saltet — inspiration til det du allerede har i køleskabet.`;
+
   return buildIngredientMetadata(
     ingredient.slug,
     ingredient.name,
-    `Se ${ingredient.count} opskrifter med ${ingredient.name.toLowerCase()} på Saltet — inspiration til det du allerede har i køleskabet.`
+    description
   );
 }
 
@@ -47,6 +54,7 @@ export default async function IngredientPage({ params }: IngredientPageProps) {
 
   const recipes = getRecipesByIngredientSlug(slug).map(toRecipeListItem);
   const ideas = getIngredientIdeas(slug);
+  const seo = getIngredientSeo(ingredient.slug);
 
   return (
     <div className="mx-auto max-w-5xl px-5 py-12 text-center md:px-8 md:py-16">
@@ -71,6 +79,9 @@ export default async function IngredientPage({ params }: IngredientPageProps) {
       </p>
       {ideas ? <IngredientIdeas entry={ideas} /> : null}
       <PaginatedRecipeGrid recipes={recipes} />
+      {seo ? (
+        <IngredientSeoSection name={ingredient.name} seo={seo} />
+      ) : null}
     </div>
   );
 }
