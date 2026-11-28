@@ -492,11 +492,13 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Cremet grønkål med muskatnød",
         description:
           "Stuvede blade som tilbehør til frikadeller, medister eller stegt flæsk.",
+        recipeHref: "/opskrifter/gryde/cremet-groenkaal-muskatnoed",
       },
       {
         title: "Grønkål i ovnen med hvidløg og citron",
         description:
           "Grove stykker bagt til de får kant — hurtigt tilbehør til fisk og kylling.",
+        recipeHref: "/opskrifter/ovn/groenkaal-hvidloeg-citron",
       },
     ],
   },
