@@ -96,41 +96,49 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Rå rosenkålssalat med granatæble, appelsin og valnødder",
         description:
           "Fintsnittede rosenkål giver masser af bid og fungerer rigtig godt som vintersalat eller julesalat.",
+        recipeHref: "/opskrifter/palaeg/rosenkaalssalat-granataeble-appelsin",
       },
       {
         title: "Cremet pasta med rosenkål, hvidløg, citron og timian",
         description:
           "En nem vegetarisk ret, hvor kålen steges gylden på panden før den vendes i saucen.",
+        recipeHref: "/opskrifter/pande/cremet-pasta-rosenkaal",
       },
       {
         title: "Rosenkål på pande med æbler, sennep og timian",
         description:
           "Halverede rosenkål stegt hårdt på panden sammen med æbletern og vendt i en grov sennepsglasering.",
+        recipeHref: "/opskrifter/pande/rosenkaal-aeble-sennep",
       },
       {
         title: "Gratin med rosenkål, porre og cheddar",
         description:
           "En varm og mættende vinterret, hvor rosenkålene bages i en cremet ostesauce med sprødt rasp på toppen.",
+        recipeHref: "/opskrifter/ovn/rosenkaalsgratin-porre-cheddar",
       },
       {
         title: "Lynstegt rosenkål med chili, hvidløg og honning",
         description:
           "Et smagfuldt og let stærkt tilbehør, der gør rosenkål spændende selv for skeptikere.",
+        recipeHref: "/opskrifter/pande/lynstegt-rosenkaal-chili-honning",
       },
       {
         title: "Rosenkåls-chips med flagesalt og parmesan",
         description:
           "Løse blade fra rosenkål vendt i lidt olie og bagt helt sprøde i ovnen eller airfryeren som en sund snack eller sprød topping.",
+        recipeHref: "/opskrifter/airfryer/rosenkaalschips-parmesan",
       },
       {
         title: "Lynstegt rosenkål med chorizo og hvide bønner",
         description:
           "En rustik, smagfuld hverdagsret på 15 minutter, hvor den krydrede chorizo giver masser af smag til kålen.",
+        recipeHref: "/opskrifter/pande/rosenkaal-chorizo-hvide-boenner",
       },
       {
         title: "Tærte med karamelliserede løg, rosenkål og gedeost",
         description:
           "En mættende efterårs- og vintertærte, hvor rosenkålene bages møre i æggemassen.",
+        recipeHref: "/opskrifter/ovn/taerte-loeg-rosenkaal-gedeost",
       },
     ],
   },
@@ -157,11 +165,13 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Svampet hokkaidokage med kanel og flødeostecreme",
         description:
           "En oplagt måde at bruge en rest græskarpuré på i det søde køkken.",
+        recipeHref: "/opskrifter/ovn/svampet-hokkaidokage-kanel",
       },
       {
         title: "Hokkaidopure med smør, salvie og hvidløg",
         description:
           "Et farverigt og sødmefuldt alternativ til kartoffelmos, der passer perfekt til efterårets gryderetter og stegt kød.",
+        recipeHref: "/opskrifter/gryde/hokkaidopure-salvie",
       },
       {
         title: "Fyldt hokkaido med linser, feta og valnødder",
@@ -173,11 +183,13 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Hokkaidoboller med græskarkerner",
         description:
           "Revet eller bagt hokkaido i bolledejen gør brødet ekstra saftigt og giver en flot gylden krumme.",
+        recipeHref: "/opskrifter/ovn/hokkaidoboller-graeskarkerner",
       },
       {
         title: "Hokkaidokarry med kikærter og spinat",
         description:
           "En varmende vegetarisk gryderet, hvor tern af hokkaido koger møre i kokosmælk og karry og giver en naturlig cremet konsistens.",
+        recipeHref: "/opskrifter/gryde/hokkaidokarry-kikaerter-spinat",
       },
       {
         title: "Ristede græskarkerner med paprika og salt",
