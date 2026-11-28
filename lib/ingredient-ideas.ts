@@ -372,16 +372,19 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Bagte persillerødder med honning, timian og hasselnødder",
         description:
           "Enkel tilbehørsret, hvor rodfrugterne karamelliserer i ovnen.",
+        recipeHref: "/opskrifter/ovn/bagte-persilleroedder-honning-timian",
       },
       {
         title: "Cremet persillerodssuppe med sprød bacon og æbletern",
         description:
           "En fløjlsblød vintersuppe, hvor syren fra æblet balancerer den søde rod.",
+        recipeHref: "/opskrifter/gryde/cremet-persillerodssuppe-bacon",
       },
       {
         title: "Persillerodsmos med brunet smør",
         description:
           "Et smagfuldt alternativ til almindelig kartoffelmos til efterårets og vinterens simreretter.",
+        recipeHref: "/opskrifter/gryde/persillerodsmos-brunet-smoer",
       },
     ],
   },
