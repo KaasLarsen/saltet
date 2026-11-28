@@ -386,6 +386,118 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
     ],
   },
   {
+    slug: "aeble",
+    blurb:
+      "Æbler er efterårets mest taknemmelige råvare — de holder sig længe, smager både sødt og syrligt, og redder både gryder, bagværk og ostebordet.",
+    image: "/recipes/gryde/aeblemos.jpg",
+    imageAlt: "Hjemmelavet æblemos i gryde",
+    ideas: [
+      {
+        title: "Hjemmelavet æblemos",
+        description:
+          "Silkeblød eller med bid — til and, flæsk, pandekager og efterårsmorgen.",
+        recipeHref: "/opskrifter/gryde/aeblemos",
+      },
+      {
+        title: "Klassisk æblecrumble",
+        description:
+          "Varm dessert med sprød topping — den hurtigste måde at bruge en pose bløde æbler op.",
+        recipeHref: "/opskrifter/ovn/aeblecrumble",
+      },
+      {
+        title: "Æblechutney med løg og varme krydderier",
+        description:
+          "Tyk, sødsur og klar til ost, flæsk og efterårsgryder.",
+        recipeHref: "/opskrifter/sylte/aeblechutney",
+      },
+      {
+        title: "Savory æblesuppe med løg og cider",
+        description:
+          "Sød-syrlig efterårssuppe der ikke er dessert — klar på under en time.",
+        recipeHref: "/opskrifter/gryde/aeblessuppe",
+      },
+      {
+        title: "Bagte æbler med havre og kanel",
+        description:
+          "Hele eller halve æbler i airfryeren — dessert eller frokost med yoghurt.",
+        recipeHref: "/opskrifter/airfryer/bagte-aebler-havre-kanel",
+      },
+      {
+        title: "Spidskålssalat med æble, dild og sennep",
+        description:
+          "Sprød salat der binder efterårets to stærkeste råvarer sammen.",
+        recipeHref: "/opskrifter/palaeg/spidskaal-aeble-salat",
+      },
+      {
+        title: "Svinekoteletter med æble og løg",
+        description:
+          "Klassisk pande-ret, hvor æblets syre skærer igennem det fede kød.",
+        recipeHref: "/opskrifter/pande/svinekoteletter-aeble-loeg",
+      },
+      {
+        title: "Æblekompot til and",
+        description:
+          "Hurtig, syltetagtig kompot der løfter stegt and og flæskesteg.",
+        recipeHref: "/opskrifter/gryde/aeble-kompot-and",
+      },
+    ],
+  },
+  {
+    slug: "groenkaal",
+    blurb:
+      "Grønkål er efterårets og vinterens kraftigste blad — den tåler frost, holder sig i køleskabet og fungerer både rå, stegt og i grød.",
+    image: "/recipes/airfryer/varm-groenkaalssalat-aeble-bacon.jpg",
+    imageAlt: "Varm grønkålssalat med æble og bacon",
+    ideas: [
+      {
+        title: "Varm grønkålssalat med æble og bacon",
+        description:
+          "Efterårssalat der serveres lun — sød æble, salt bacon og bid i kålen.",
+        recipeHref: "/opskrifter/airfryer/varm-groenkaalssalat-aeble-bacon",
+      },
+      {
+        title: "Grønkålsgrød med feta og bacon",
+        description:
+          "Kraftig grøn havregrød — efterårsfrokost i skål med salt og fedme.",
+        recipeHref: "/opskrifter/gryde/groenkaalsgroed-feta-bacon",
+      },
+      {
+        title: "Grønkålspesto",
+        description:
+          "Genvej til at bruge en hel pose op — til pasta, smørrebrød og dips.",
+        recipeHref: "/opskrifter/dips/groenkaalpesto",
+      },
+      {
+        title: "Grønkålschips i airfryeren",
+        description:
+          "Sprød snack på få minutter — flagesalt og lidt olie er det hele.",
+        recipeHref: "/opskrifter/airfryer/groenkaalchips",
+      },
+      {
+        title: "Medister med grønkål og æble",
+        description:
+          "Klassisk dansk tallerken, hvor grønkålen steges blød sammen med æbletern.",
+        recipeHref: "/opskrifter/pande/medister-groenkaal-aeble",
+      },
+      {
+        title: "Grønkålssalat med granatæble",
+        description:
+          "Rå, masseret grønkål med syrlige kerner — flot tilbehør til stegt kød.",
+        recipeHref: "/opskrifter/pande/groenkaalssalat-granataeble",
+      },
+      {
+        title: "Cremet grønkål med muskatnød",
+        description:
+          "Stuvede blade som tilbehør til frikadeller, medister eller stegt flæsk.",
+      },
+      {
+        title: "Grønkål i ovnen med hvidløg og citron",
+        description:
+          "Grove stykker bagt til de får kant — hurtigt tilbehør til fisk og kylling.",
+      },
+    ],
+  },
+  {
     slug: "quinoa",
     blurb:
       "Quinoa er en proteinrig og glutenfri basisvare, som mange bruger i salater og som sundt alternativ til ris og pasta.",
@@ -532,10 +644,11 @@ export function getIngredientIdeas(
 
 /** Råvarer med kuraterede idéer, filtreret til en sæson. */
 export function getSeasonalProduceForSeason(
-  seasonSlug: string
+  seasonSlug: string,
+  limit = 6
 ): IngredientIdeasEntry[] {
   return INGREDIENT_IDEAS.filter((entry) => {
     const nav = INGREDIENT_NAV.find((item) => item.slug === entry.slug);
     return nav?.seasonSlugs?.includes(seasonSlug) ?? false;
-  });
+  }).slice(0, limit);
 }
