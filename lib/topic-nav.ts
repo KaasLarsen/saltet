@@ -208,6 +208,11 @@ export const TOPIC_NAV: readonly TopicNavItem[] = [
     matchTagSlugs: ["chili"],
   },
   {
+    slug: "one-pot",
+    name: "One pot",
+    matchTagSlugs: ["one-pot", "one-pot-pasta"],
+  },
+  {
     slug: "dansk-klassiker",
     name: "Dansk klassiker",
     matchTagSlugs: ["dansk-klassiker", "mormormad", "hygge"],

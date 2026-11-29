@@ -180,6 +180,13 @@ export const topics: Topic[] = [
       "Chili con carne, vegetar-chili og varme gryderetter med bid i.",
   },
   {
+    slug: "one-pot",
+    name: "One pot",
+    headline: "One-pot-opskrifter",
+    description:
+      "One-pot-opskrifter — alt i én gryde, pande eller fad. Mindre opvask, mere smag.",
+  },
+  {
     slug: "dansk-klassiker",
     name: "Dansk klassiker",
     headline: "Danske klassikere",
