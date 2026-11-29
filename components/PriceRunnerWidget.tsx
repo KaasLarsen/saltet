@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { formatDkk, getPriceRunnerComparison } from "@/lib/pricerunner-offers";
 import { PRICERUNNER_PRODUCTS } from "@/lib/pricerunner-products";
 import { pricerunnerProductUrl, pricerunnerSearchUrl } from "@/lib/pricerunner";
@@ -56,12 +57,32 @@ export async function PriceRunnerWidget({
   }
 
   const offers = comparison?.offers ?? [];
+  const productImage = offers.length > 0 ? comparison?.image : null;
+  const imageAlt = comparison?.name ?? heading;
 
   return (
     <aside className="my-8 overflow-hidden rounded-2xl border-2 border-bone/15 bg-ash/40">
-      <p className="border-b border-bone/10 px-4 py-3 text-[11px] font-bold uppercase tracking-[0.14em] text-herb">
-        Se priser — {heading}
-      </p>
+      <div className="flex items-center gap-3 border-b border-bone/10 px-4 py-3">
+        {productImage ? (
+          <a
+            href={productHref}
+            target="_blank"
+            rel="noopener noreferrer sponsored"
+            className="relative block size-14 shrink-0 overflow-hidden rounded-lg bg-bone"
+          >
+            <Image
+              src={productImage}
+              alt={imageAlt}
+              width={56}
+              height={56}
+              className="size-full object-contain p-1"
+            />
+          </a>
+        ) : null}
+        <p className="min-w-0 text-[11px] font-bold uppercase tracking-[0.14em] text-herb">
+          Se priser — {heading}
+        </p>
+      </div>
 
       {offers.length > 0 ? (
         <ul className="divide-y divide-bone/10 bg-ash/20">
