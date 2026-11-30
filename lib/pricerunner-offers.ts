@@ -27,8 +27,13 @@ interface PayloadQuery {
   state?: { data?: unknown };
 }
 
+interface OfferImage {
+  path?: string | null;
+  url?: string | null;
+}
+
 interface OffersPayload {
-  images?: Array<{ path?: string }>;
+  images?: OfferImage[];
   offers?: Array<{
     url?: string;
     merchantId?: string;
@@ -41,13 +46,19 @@ interface OffersPayload {
 
 interface ProductPayload {
   product?: { name?: string };
+  productContextImages?: OfferImage[];
   reviewSummary?: {
     average?: number;
     count?: number;
   };
 }
 
-function productImageUrl(path: string | undefined): string | null {
+/** Prefer Klarna CDN `url`; fall back to legacy `path` → owp.klarna.com. */
+function productImageUrl(image: OfferImage | undefined): string | null {
+  const direct = image?.url?.trim();
+  if (direct?.startsWith("https://")) return direct;
+
+  const path = image?.path?.trim();
   if (!path) return null;
   const parts = path.split("/").filter(Boolean);
   if (parts.length < 3) return null;
@@ -107,7 +118,9 @@ function extractComparison(
   }
 
   const merchants = offersData?.merchants ?? {};
-  const image = productImageUrl(offersData?.images?.[0]?.path);
+  const image =
+    productImageUrl(offersData?.images?.[0]) ??
+    productImageUrl(product?.productContextImages?.[0]);
   const offers = (offersData?.offers ?? [])
     .map((offer) => {
       const price = offer.price?.amount;
@@ -186,7 +199,7 @@ export function getPriceRunnerComparison(
 ): Promise<PriceRunnerComparison | null> {
   return unstable_cache(
     () => loadComparison(categoryId, productId, slugPath),
-    ["pricerunner-offers-v3", categoryId, productId, slugPath ?? ""],
+    ["pricerunner-offers-v4", categoryId, productId, slugPath ?? ""],
     { revalidate: 21600 }
   )();
 }
