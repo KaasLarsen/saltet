@@ -52,6 +52,11 @@ export interface RecipeFrontmatter extends RecipeListItem {
   ingredients: string[];
   steps: string[];
   faq: RecipeFaq[];
+  /**
+   * SEO-/salgskonklusion under FAQ — 1–2 afsnit unik brødtekst
+   * med soft CTA til kategori/grej. Markdown-links: [tekst](/sti).
+   */
+  outro?: string;
 }
 
 export interface Recipe extends RecipeFrontmatter {

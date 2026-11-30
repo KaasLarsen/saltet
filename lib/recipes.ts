@@ -123,6 +123,7 @@ export function searchRecipes(query: string): Recipe[] {
       r.slug,
       ...r.tags,
       ...r.ingredients,
+      r.outro ?? "",
     ].join(" ");
 
     return textMatchesQuery(haystack, q);

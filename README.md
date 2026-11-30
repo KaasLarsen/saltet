@@ -66,6 +66,9 @@ ingredients:
 steps:
   - "Første trin i fremgangsmåden."
   - "Andet trin."
+outro: |
+  Unik salgskonklusion (1–2 afsnit) under FAQ — SEO-brødtekst + soft CTA.
+  Brug markdown-links: [flere airfryer-opskrifter](/opskrifter/airfryer).
 ---
 
 Brødtekst med intro og tips. Brug `<Tip>` komponenten:
@@ -74,6 +77,8 @@ Brødtekst med intro og tips. Brug `<Tip>` komponenten:
 Dit tip til læseren.
 </Tip>
 ```
+
+`outro` er valgfri. Generér eller opdater masser med `python3 scripts/generate-recipe-outros.py` (se scriptets `--help`).
 
 ### Ny kategori
 

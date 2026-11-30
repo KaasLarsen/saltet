@@ -13,6 +13,7 @@ import { PriceRunnerWidget } from "@/components/PriceRunnerWidget";
 import { RecipeCard } from "@/components/RecipeCard";
 import { RecipeEquipmentIcons } from "@/components/RecipeEquipmentIcons";
 import { RecipeFaqSection } from "@/components/RecipeFaq";
+import { RecipeOutro } from "@/components/RecipeOutro";
 import { RecipeRating } from "@/components/RecipeRating";
 import { RecipeTags } from "@/components/RecipeTags";
 import { RecipeFejlfindingCta } from "@/components/fejlfinding/RecipeFejlfindingCta";
@@ -250,6 +251,8 @@ export default async function RecipePage({ params }: RecipePageProps) {
             ) : null}
 
             <RecipeFaqSection items={recipe.faq} />
+
+            <RecipeOutro text={recipe.outro} />
 
             <RecipeFejlfindingCta
               items={relatedFejlfinding}
