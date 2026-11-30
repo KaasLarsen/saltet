@@ -35,6 +35,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "knivslibning-for-noerdere",
   ],
   plancha: [
+    "bedste-plancha",
     "plancha-vs-stobejern",
     "stoebejern-vs-carbonstaal",
     "smashburger-grej",
@@ -102,7 +103,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "spiral-vs-planetarisk-roeremaskine",
     "poelseroer-vs-poelsestopper",
   ],
-  trykkoger: ["trykkoger-vs-slowcooker"],
+  trykkoger: ["bedste-trykkoger", "trykkoger-vs-slowcooker"],
   dehydrator: ["dehydrator-koebsguide"],
   fermentering: [
     "fermenteringsglas",

@@ -2,6 +2,7 @@
 
 export const GREJ_NAV = [
   { slug: "stoebjern-rene-skole", name: "Støbejerns-rene-skole" },
+  { slug: "bedste-plancha", name: "Bedste plancha" },
   { slug: "plancha-vs-stobejern", name: "Plancha vs. støbejern" },
   { slug: "stoebejern-vs-carbonstaal", name: "Støbejern vs. carbonstål" },
   { slug: "smashburger-grej", name: "Smashburger-grej" },
@@ -20,6 +21,7 @@ export const GREJ_NAV = [
   { slug: "baalgrej-til-baghaven", name: "Bålgrej til baghaven" },
   { slug: "baaltang-log-lifter", name: "Båltænger og log-lifters" },
   { slug: "sous-vide-stave", name: "Sous vide-stave" },
+  { slug: "bedste-trykkoger", name: "Bedste trykkoger" },
   { slug: "trykkoger-vs-slowcooker", name: "Trykkoger vs. slowcooker" },
   { slug: "dehydrator-koebsguide", name: "Dehydrator" },
   { slug: "fermenteringsglas", name: "Fermenteringsglas" },
