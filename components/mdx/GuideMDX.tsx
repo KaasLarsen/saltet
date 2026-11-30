@@ -5,6 +5,12 @@ import { PriceRunnerWidget } from "@/components/PriceRunnerWidget";
 import { RecipeCard } from "@/components/RecipeCard";
 import { AirfryerOmregner } from "@/components/AirfryerOmregner";
 import { SaltlageBeregner } from "@/components/SaltlageBeregner";
+import {
+  BuyIf,
+  GrejPick,
+  GrejPromo,
+  TopPicks,
+} from "@/components/mdx/GrejConversion";
 import { Tip } from "@/components/mdx/RecipeMDX";
 import { resolveAffiliateLink } from "@/lib/affiliate";
 import { getRecipe } from "@/lib/recipes";
@@ -95,6 +101,10 @@ export const guideMdxComponents = {
   PriceRunnerWidget,
   SaltlageBeregner,
   AirfryerOmregner,
+  TopPicks,
+  GrejPick,
+  BuyIf,
+  GrejPromo,
   h2: ({ children }: { children?: ReactNode }) => (
     <h2
       id={headingId(children)}

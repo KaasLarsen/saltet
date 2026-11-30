@@ -6,6 +6,7 @@ export const GREJ_NAV = [
   { slug: "stoebejern-vs-carbonstaal", name: "Støbejern vs. carbonstål" },
   { slug: "smashburger-grej", name: "Smashburger-grej" },
   { slug: "stoebejern-boerster-skrabere", name: "Børster til støbejern" },
+  { slug: "bedste-airfryer", name: "Bedste airfryer" },
   { slug: "airfryer-vs-ovn-opgoer", name: "Airfryer vs. ovn" },
   { slug: "airfryer-tilbehoer", name: "Airfryer-tilbehør" },
   { slug: "airfryer-tilbehoer-test", name: "Test: airfryer-tilbehør" },
@@ -36,6 +37,10 @@ export const GREJ_NAV = [
   { slug: "knivslibning-for-noerdere", name: "Knivslibning for nørder" },
   { slug: "tradlost-stegetermometer", name: "Trådløst stegetermometer" },
   { slug: "instant-read-vs-bluetooth-termometer", name: "Kernetermometre i test" },
+  {
+    slug: "thermapen-vs-billigt-stegetermometer",
+    name: "Thermapen vs. billigt",
+  },
   { slug: "meater-plus-vs-pro", name: "MEATER Plus vs. Pro" },
   { slug: "meater-bluetooth-forbindelse", name: "MEATER mister forbindelsen" },
   { slug: "stegetermometer-kalibrering-isvand", name: "Isvand-kalibrering" },

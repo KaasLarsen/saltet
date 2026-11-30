@@ -136,6 +136,33 @@ relatedRecipes:
 ---
 ```
 
+### Grej (købsguides & vs-artikler)
+
+Højkonverterende grej-artikler (flere PriceRunner-klik) følger denne rækkefølge:
+
+1. Kort intro (1 afsnit) + krydslinks
+2. `<TopPicks>` med flere `<GrejPick badge="…" title="…">` — **widget under hvert topvalg i toppen**
+3. Sektion per produkt: ærlige begrænsninger + `<BuyIf buy="…" skip="…" />`
+4. Sammenligningstabel + widgets samlet
+5. `## Kort sagt` + FAQ i frontmatter
+
+MDX-komponenter (grej/guides/opskrifter): `TopPicks`, `GrejPick`, `BuyIf`, `GrejPromo`, `PriceRunnerWidget`.
+
+```mdx
+<TopPicks title="Hurtigt overblik">
+  <GrejPick badge="Bedst til prisen" title="Model X">
+    Kort begrundelse.
+    <PriceRunnerWidget query="…" label="…" />
+  </GrejPick>
+</TopPicks>
+
+<BuyIf buy="Du laver …" skip="Du har ikke plads til …" />
+```
+
+Fra populære opskrifter: send trafik ind via `<GrejPromo href="/grej/slug">…</GrejPromo>` + `relatedGrej` i frontmatter. Hold `query` synket med [`lib/pricerunner-products.ts`](lib/pricerunner-products.ts). Tilføj nye grej-slugs i [`lib/grej-nav.ts`](lib/grej-nav.ts) og evt. [`lib/grej-categories.ts`](lib/grej-categories.ts).
+
+**Widgets øverst, ikke kun før «Kort sagt».** Utålmodige købere skal kunne klikke i TL;DR.
+
 ## SEO
 
 Sitet genererer automatisk:

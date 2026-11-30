@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Fragment, type ReactNode } from "react";
 import { AffiliateCta } from "@/components/AffiliateCta";
+import { GrejPromo } from "@/components/mdx/GrejConversion";
 import { PriceRunnerWidget } from "@/components/PriceRunnerWidget";
 import { resolveAffiliateLink } from "@/lib/affiliate";
 
@@ -110,4 +111,5 @@ export const mdxComponents = {
   Tip,
   AffiliateCta,
   PriceRunnerWidget,
+  GrejPromo,
 };

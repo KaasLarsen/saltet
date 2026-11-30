@@ -838,6 +838,20 @@ export const PRICERUNNER_PRODUCTS: Record<string, PriceRunnerProduct> = {
     label: "ETI Thermapen ONE",
   },
   "instant read termometer kød": {
+    productId: "3830686",
+    categoryId: "461",
+    label: "Dangrill digitalt stegetermometer",
+    slugPath:
+      "Koekkentilbehoer/Dan-Grill-Digital-Stegetermometer-Sammenlign-Priser",
+  },
+  "billigt instant-read termometer": {
+    productId: "3830686",
+    categoryId: "461",
+    label: "Dangrill digitalt stegetermometer",
+    slugPath:
+      "Koekkentilbehoer/Dan-Grill-Digital-Stegetermometer-Sammenlign-Priser",
+  },
+  "Thermapen ONE": {
     productId: "3200550373",
     categoryId: "461",
     label: "ETI Thermapen ONE",

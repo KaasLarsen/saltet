@@ -5,12 +5,14 @@ import { categoryNavLabel } from "./category-nav";
 /** Opskriftskategori → grej-slugs (krydslinks + nav-filtre). */
 export const CATEGORY_GREJ: Record<string, readonly string[]> = {
   airfryer: [
+    "bedste-airfryer",
     "airfryer-vs-ovn-opgoer",
     "airfryer-tilbehoer",
     "airfryer-tilbehoer-test",
     "oliesprayflasker-airfryer",
     "airfryer-rengoering",
     "instant-read-vs-bluetooth-termometer",
+    "thermapen-vs-billigt-stegetermometer",
     "sukkertermometer",
     "tangsaet-pincet-grilltang",
     "koekkenvaegt-vs-maalebaeger",
@@ -57,6 +59,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "koekkenvaegt-vs-maalebaeger",
     "haevekasser-pizzadej",
     "koedsnore-og-koednaale",
+    "thermapen-vs-billigt-stegetermometer",
     "termometer-til-andesteg",
   ],
   baalmad: [
@@ -72,6 +75,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "rotisseri-til-grillen",
     "rygesmuld-flis-og-chunks",
     "tradlost-stegetermometer",
+    "thermapen-vs-billigt-stegetermometer",
     "instant-read-vs-bluetooth-termometer",
     "termometer-til-andesteg",
     "infrared-termometer-test",
