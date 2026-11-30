@@ -20,6 +20,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "tarteletjern-vs-koebte-skaller",
   ],
   stobejern: [
+    "bedste-stoebjernspande",
     "stoebjern-rene-skole",
     "plancha-vs-stobejern",
     "stoebejern-vs-carbonstaal",
@@ -72,6 +73,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "koeleboks-passiv-vs-kompressor",
   ],
   grill: [
+    "bedste-gasgrill",
     "traekul-og-briketter-i-indkoebskurven",
     "rotisseri-til-grillen",
     "rygesmuld-flis-og-chunks",

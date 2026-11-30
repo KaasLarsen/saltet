@@ -2,9 +2,11 @@
 
 export const GREJ_NAV = [
   { slug: "stoebjern-rene-skole", name: "Støbejerns-rene-skole" },
+  { slug: "bedste-stoebjernspande", name: "Bedste støbejernspande" },
   { slug: "bedste-plancha", name: "Bedste plancha" },
   { slug: "plancha-vs-stobejern", name: "Plancha vs. støbejern" },
   { slug: "stoebejern-vs-carbonstaal", name: "Støbejern vs. carbonstål" },
+  { slug: "bedste-gasgrill", name: "Bedste gasgrill" },
   { slug: "smashburger-grej", name: "Smashburger-grej" },
   { slug: "stoebejern-boerster-skrabere", name: "Børster til støbejern" },
   { slug: "bedste-airfryer", name: "Bedste airfryer" },
