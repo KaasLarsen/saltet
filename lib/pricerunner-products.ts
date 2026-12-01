@@ -680,6 +680,26 @@ export const PRICERUNNER_PRODUCTS: Record<string, PriceRunnerProduct> = {
     categoryId: "82",
     label: "Bodum Schiuma mælkeskummer",
   },
+  "Sage SMF600": {
+    productId: "3200018544",
+    categoryId: "82",
+    label: "Sage The Milk Café SMF600",
+  },
+  "Subminimal NanoFoamer Lithium": {
+    productId: "3203894436",
+    categoryId: "82",
+    label: "Subminimal NanoFoamer Lithium",
+  },
+  "Severin SM 3585": {
+    productId: "5160064",
+    categoryId: "82",
+    label: "Severin Spuma 500 SM 3585",
+  },
+  "Smeg MFF11": {
+    productId: "3230173640",
+    categoryId: "82",
+    label: "Smeg 50's Style MFF11",
+  },
   "Primus Food Vacuum 1.2L": {
     productId: "4238885",
     categoryId: "461",

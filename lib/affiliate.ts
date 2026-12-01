@@ -1510,6 +1510,62 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
     variant: "grej",
   },
 
+  "sage-the-milk-cafe": {
+    id: "sage-the-milk-cafe",
+    href: fromPriceRunner("Sage SMF600"),
+    label: "Sage The Milk Café (SMF600)",
+    merchant: "via PriceRunner",
+    description:
+      "Induktionskande med variabel temp og to skumskiver — café-skum uden damparm.",
+    ctaLabel: "Sammenlign priser",
+    variant: "grej",
+    grejSlugs: ["maelkeskummer-mikroskum", "espresso-vs-moccamaster"],
+  },
+  "subminimal-nanofoamer-lithium": {
+    id: "subminimal-nanofoamer-lithium",
+    href: fromPriceRunner("Subminimal NanoFoamer Lithium"),
+    label: "Subminimal NanoFoamer Lithium",
+    merchant: "via PriceRunner",
+    description:
+      "USB-C håndskummer med NanoScreen — mikroskum til latte art uden espressomaskine.",
+    ctaLabel: "Sammenlign priser",
+    variant: "grej",
+    grejSlugs: ["maelkeskummer-mikroskum"],
+  },
+  "severin-sm-3585": {
+    id: "severin-sm-3585",
+    href: fromPriceRunner("Severin SM 3585"),
+    label: "Severin Spuma 500 (SM 3585)",
+    merchant: "via PriceRunner",
+    description:
+      "Induktionskande 500 ml med varm/kold skum og chokoladeprogram — hverdagsmellemklasse.",
+    ctaLabel: "Sammenlign priser",
+    variant: "grej",
+    grejSlugs: ["maelkeskummer-mikroskum"],
+  },
+  "smeg-mff11": {
+    id: "smeg-mff11",
+    href: fromPriceRunner("Smeg MFF11"),
+    label: "Smeg 50's Style MFF11",
+    merchant: "via PriceRunner",
+    description:
+      "Retro induktionskande med seks programmer — design først, skum som bonus.",
+    ctaLabel: "Sammenlign priser",
+    variant: "grej",
+    grejSlugs: ["maelkeskummer-mikroskum"],
+  },
+  "bodum-schiuma": {
+    id: "bodum-schiuma",
+    href: fromPriceRunner("Bodum Schiuma mælkeskummer"),
+    label: "Bodum Schiuma",
+    merchant: "via PriceRunner",
+    description:
+      "Batteridrevet håndpisker til kakao og cappuccino-hat — billig, ikke latte art.",
+    ctaLabel: "Sammenlign priser",
+    variant: "grej",
+    grejSlugs: ["maelkeskummer-mikroskum"],
+  },
+
   // --- Fase 2+ stubs (enabled: false indtil partneraftale) ---
   nemlig: {
     id: "nemlig",
