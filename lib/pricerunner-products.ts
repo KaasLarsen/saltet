@@ -700,6 +700,16 @@ export const PRICERUNNER_PRODUCTS: Record<string, PriceRunnerProduct> = {
     categoryId: "82",
     label: "Smeg 50's Style MFF11",
   },
+  "Nespresso Aeroccino 3": {
+    productId: "5316036",
+    categoryId: "82",
+    label: "Nespresso Aeroccino 3",
+  },
+  "Nespresso Aeroccino 4": {
+    productId: "3210559933",
+    categoryId: "82",
+    label: "Nespresso Aeroccino 4",
+  },
   "Primus Food Vacuum 1.2L": {
     productId: "4238885",
     categoryId: "461",

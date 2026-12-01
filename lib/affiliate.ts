@@ -1565,6 +1565,39 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
     variant: "grej",
     grejSlugs: ["maelkeskummer-mikroskum"],
   },
+  "nespresso-aeroccino-3": {
+    id: "nespresso-aeroccino-3",
+    href: fromPriceRunner("Nespresso Aeroccino 3"),
+    label: "Nespresso Aeroccino 3",
+    merchant: "via PriceRunner",
+    description:
+      "Én knap, 120 ml skum — klassisk Nespresso-cappuccino uden damparm.",
+    ctaLabel: "Sammenlign priser",
+    variant: "grej",
+    grejSlugs: ["maelkeskummer-mikroskum"],
+  },
+  "nespresso-aeroccino-4": {
+    id: "nespresso-aeroccino-4",
+    href: fromPriceRunner("Nespresso Aeroccino 4"),
+    label: "Nespresso Aeroccino 4",
+    merchant: "via PriceRunner",
+    description:
+      "Fire opskriftsknapper og opvaskemaskine — Aeroccino med mindre drama.",
+    ctaLabel: "Sammenlign priser",
+    variant: "grej",
+    grejSlugs: ["maelkeskummer-mikroskum"],
+  },
+  "nespresso-barista-recipe-maker": {
+    id: "nespresso-barista-recipe-maker",
+    href: pricerunnerSearchUrl("Nespresso Barista Recipe Maker"),
+    label: "Nespresso Barista Recipe Maker",
+    merchant: "via PriceRunner",
+    description:
+      "Induktionskande med opskrifter — premium Nespresso-skum vs. Sage Milk Café.",
+    ctaLabel: "Søg priser",
+    variant: "grej",
+    grejSlugs: ["maelkeskummer-mikroskum"],
+  },
 
   // --- Fase 2+ stubs (enabled: false indtil partneraftale) ---
   nemlig: {
