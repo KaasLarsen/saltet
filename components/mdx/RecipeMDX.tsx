@@ -106,10 +106,29 @@ export function Tip({ children }: TipProps) {
   );
 }
 
+interface PasserGodtTilProps {
+  children: ReactNode;
+}
+
+/** Callout der linker hovedretter til matching tilbehør. */
+export function PasserGodtTil({ children }: PasserGodtTilProps) {
+  return (
+    <aside className="my-8 rounded-2xl border-2 border-bone/25 bg-ash/50 px-5 py-4 text-left shadow-[4px_4px_0_0_rgba(245,240,232,0.12)]">
+      <p className="mb-1 text-[11px] font-bold uppercase tracking-[0.16em] text-bone/55">
+        Passer godt til
+      </p>
+      <div className="leading-relaxed text-bone/75 [&_a]:font-semibold [&_a]:text-herb [&_a]:underline [&_a]:decoration-herb/40 [&_a]:underline-offset-2 [&_ul]:mt-2 [&_ul]:list-disc [&_ul]:space-y-1 [&_ul]:pl-5">
+        {children}
+      </div>
+    </aside>
+  );
+}
+
 export const mdxComponents = {
   Ingredients,
   Steps,
   Tip,
+  PasserGodtTil,
   AffiliateCta,
   PartnerBanner,
   PriceRunnerWidget,
