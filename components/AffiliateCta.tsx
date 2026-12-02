@@ -1,4 +1,3 @@
-import Image from "next/image";
 import {
   affiliateVariantLabel,
   getAffiliateOffer,
@@ -66,12 +65,14 @@ export function AffiliateCta({
             rel="nofollow noopener sponsored"
             className="relative block aspect-square h-full min-h-[11rem] bg-iron/80 sm:aspect-auto"
           >
-            <Image
+            {/* Remote partner CDN — native img undgår Vercel Image Optimization-omkostninger. */}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
               src={offer.image}
               alt={imageAlt}
-              fill
-              className="object-contain p-4"
-              sizes="(max-width: 640px) 100vw, 11rem"
+              className="absolute inset-0 size-full object-contain p-4"
+              loading="lazy"
+              decoding="async"
             />
           </a>
         ) : null}

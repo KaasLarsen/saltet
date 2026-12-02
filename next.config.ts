@@ -15,22 +15,13 @@ const nextConfig: NextConfig = {
   images: {
     // Hold optimizer-varianter i CDN længere — undgår gen-fetch ved crawl-bølger.
     minimumCacheTTL: 60 * 60 * 24 * 30,
+    // Én quality + færre widths = færre Image Optimization-varianter (lavere Vercel-regning).
     qualities: [75],
-    remotePatterns: [
-      { protocol: "https", hostname: "owp.klarna.com" },
-      { protocol: "https", hostname: "assets.klarnacdn.net" },
-      // Partner-ads feed billedurl CDN’er
-      { protocol: "https", hostname: "cdn.homeshop.dk" },
-      { protocol: "https", hostname: "media.enad.io" },
-      { protocol: "https", hostname: "cdn.ecdn.dk" },
-      { protocol: "https", hostname: "shop91320.sfstatic.io" },
-      { protocol: "https", hostname: "assets1.rito.link" },
-      { protocol: "https", hostname: "cdn.shopify.com" },
-      { protocol: "https", hostname: "www.okologisk-supermarked.dk" },
-      { protocol: "https", hostname: "cdn.helsebixen.dk" },
-      { protocol: "https", hostname: "www.med24.dk" },
-      { protocol: "https", hostname: "koegekafferisteri.dk" },
-    ],
+    deviceSizes: [640, 750, 1080, 1280],
+    imageSizes: [96, 256, 384],
+    // Ingen remotePatterns: affiliate/PriceRunner-billeder er unoptimized native <img>,
+    // så bots ikke kan trigge /_next/image?url=https://… på tredjeparts-CDN’er.
+    remotePatterns: [],
   },
   async redirects() {
     return [

@@ -183,6 +183,10 @@ Tilføj sitet i [Google Search Console](https://search.google.com/search-console
 
 ## Deploy (Vercel + GitHub)
 
+### Hold regningen i ro
+
+Se [docs/vercel-cost-controls.md](docs/vercel-cost-controls.md): Spend Management med **pause**, Usage-audit, preview-beskyttelse, WAF/bot-blokering og Image Optimization-stramninger. CLI: `node scripts/vercel-cost-controls.mjs --help`.
+
 ### GitHub
 
 Repoet pushes til GitHub. Ved push til `main` deployer Vercel automatisk.

@@ -9,7 +9,11 @@
     "lint": "eslint",
     "test": "node --experimental-strip-types --import ./scripts/at-alias-register.mjs --test lib/recipe-ratings/*.test.ts lib/airfryer-omregning.test.ts lib/ingredients.test.ts",
     "verify:images": "node scripts/verify-unique-images.mjs",
-    "verify:ratings": "node --env-file=.env.local scripts/verify-recipe-ratings.mjs"
+    "verify:ratings": "node --env-file=.env.local scripts/verify-recipe-ratings.mjs",
+    "vercel:cost": "node scripts/vercel-cost-controls.mjs",
+    "vercel:cost:budget": "node scripts/vercel-cost-controls.mjs budget --amount 75 --pause",
+    "vercel:cost:usage": "node scripts/vercel-cost-controls.mjs usage",
+    "vercel:cost:firewall": "node scripts/vercel-cost-controls.mjs firewall"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.118.0",

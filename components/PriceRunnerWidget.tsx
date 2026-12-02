@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { formatDkk, getPriceRunnerComparison } from "@/lib/pricerunner-offers";
 import { PRICERUNNER_PRODUCTS } from "@/lib/pricerunner-products";
 import { pricerunnerProductUrl, pricerunnerSearchUrl } from "@/lib/pricerunner";
@@ -70,12 +69,16 @@ export async function PriceRunnerWidget({
             rel="noopener noreferrer sponsored"
             className="relative block size-14 shrink-0 overflow-hidden rounded-lg bg-bone"
           >
-            <Image
+            {/* Klarna/PriceRunner CDN — native img undgår Vercel Image Optimization. */}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
               src={productImage}
               alt={imageAlt}
               width={56}
               height={56}
               className="size-full object-contain p-1"
+              loading="lazy"
+              decoding="async"
             />
           </a>
         ) : null}
