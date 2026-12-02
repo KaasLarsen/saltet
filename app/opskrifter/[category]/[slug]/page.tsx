@@ -210,7 +210,7 @@ export default async function RecipePage({ params }: RecipePageProps) {
 
               <RecipeEquipmentIcons items={equipment} />
 
-              <div className="mt-6 flex flex-wrap items-center gap-4">
+              <div className="mt-6 flex flex-wrap items-center justify-center gap-4">
                 <RecipeRating
                   kind="recipe"
                   slug={ratingKey}
