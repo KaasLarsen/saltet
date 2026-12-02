@@ -6,7 +6,7 @@ import { useFavorites } from "@/components/FavoritesProvider";
 import { PartnerBanner } from "@/components/PartnerBanner";
 import { RecipeCard } from "@/components/RecipeCard";
 import { getAffiliateOfferForRecipe } from "@/lib/affiliate";
-import { getCategoryName } from "@/lib/categories";
+import { getStaticCategoryName } from "@/lib/category-data";
 import {
   favoriteToListItem,
   getDominantFavoriteCategory,
@@ -17,7 +17,7 @@ import { pricerunnerProductUrl, pricerunnerSearchUrl } from "@/lib/pricerunner";
 import { getRecipePriceRunnerQuery } from "@/lib/recipe-pricerunner-defaults";
 
 function FavoritesGrejBlock({ category }: { category: string }) {
-  const categoryName = getCategoryName(category);
+  const categoryName = getStaticCategoryName(category);
   const eyebrow = `Grej til dine ${categoryName.toLowerCase()}-favoritter`;
   const offer = getAffiliateOfferForRecipe({ category });
 
