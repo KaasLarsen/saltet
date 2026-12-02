@@ -65,8 +65,8 @@ export default function PrivacyPage() {
           sælger ikke din e-mail eller opretter profiler selv.
         </p>
         <p>
-          Google AdSense kan vise annoncer på sitet. Når det sker, kan Google
-          sætte cookies og behandle data til annoncer efter{" "}
+          Via Google Tag Manager bruger vi Google Analytics til statistik om
+          brugen af sitet (fx sidevisninger). Google kan behandle data efter{" "}
           <a
             href="https://policies.google.com/privacy"
             className="font-semibold text-herb underline decoration-herb/40 underline-offset-4 transition-colors hover:decoration-herb"
@@ -76,6 +76,10 @@ export default function PrivacyPage() {
             Googles privatlivspolitik
           </a>
           .
+        </p>
+        <p>
+          Google AdSense kan vise annoncer på sitet. Når det sker, kan Google
+          sætte cookies og behandle data til annoncer efter samme politik.
         </p>
         <p>
           Vi samarbejder også med Partner-ads, Adtraction og andre

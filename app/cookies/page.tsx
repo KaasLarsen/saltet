@@ -43,8 +43,10 @@ export default function CookiesPage() {
           mærket som annonce, hvor det er relevant.
         </p>
         <p>
-          Vi sætter ikke egne cookies til markedsføring eller statistik. Google
-          AdSense kan indlæse tredjepartsscripts på sider, hvor annoncer vises.
+          Vi bruger Google Tag Manager til at indlæse Google Analytics, så vi
+          kan se, hvordan sitet bruges (fx sidevisninger). Det kan sætte cookies
+          eller lignende lagring til statistik. Google AdSense kan desuden
+          indlæse tredjepartsscripts på sider, hvor annoncer vises.
         </p>
         <p>
           Du kan altid slette eller blokere cookies i din browsers
