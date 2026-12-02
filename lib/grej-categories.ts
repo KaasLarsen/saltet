@@ -71,6 +71,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "smedejern-vs-stobejern-baalpande",
     "grillhandske-laeder-silikone-kevlar",
     "koeleboks-passiv-vs-kompressor",
+    "espresso-vs-moccamaster",
   ],
   grill: [
     "bedste-gasgrill",
@@ -92,6 +93,8 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "taendblokke-opgoer",
     "grillhandske-laeder-silikone-kevlar",
     "koeleboks-passiv-vs-kompressor",
+    "espresso-vs-moccamaster",
+    "maelkeskummer-mikroskum",
   ],
   "sous-vide": [
     "sous-vide-stave",
@@ -151,6 +154,8 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "multihakker-loegsnitter",
     "knivmagnet-vs-knivblok",
     "opvaskeboerste-stoebjern",
+    "espresso-vs-moccamaster",
+    "maelkeskummer-mikroskum",
   ],
   gryde: [
     "kobbergryder",

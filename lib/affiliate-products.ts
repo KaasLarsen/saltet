@@ -131,6 +131,45 @@ export const KITCHENONE_PRODUCTS = {
     "https://www.kitchenone.dk/p/instant-duo-crisp-airfryer-trykkoger-11-i-1-5-7-liter_65815/",
 } as const;
 
+/** Køge Kafferisteri — bønner + Hario/Aeropress (feed 79640/1878) */
+export const KOEGE_PRODUCTS = {
+  shop: "https://koegekafferisteri.dk/",
+  finestSelection4pak:
+    "https://koegekafferisteri.dk/vare/pakke-finest-selection/",
+  essentialTheRoast:
+    "https://koegekafferisteri.dk/vare/essential-coffee-theroast/",
+  espressoOeko: "https://koegekafferisteri.dk/vare/espresso-oekologisk-kaffe/",
+  aeropress: "https://koegekafferisteri.dk/vare/aeropress/",
+  harioDripperHvid:
+    "https://koegekafferisteri.dk/vare/hario-dripper-hvid-keramik/",
+  harioBryggekit:
+    "https://koegekafferisteri.dk/vare/hario-v60-bryggekit-glas/",
+  harioKvaernCompact:
+    "https://koegekafferisteri.dk/vare/hario-elektrisk-kaffekvaern-compact/",
+} as const;
+
+/** Freehand Coffee Club — 1 kg bønner (feed 106500/3312) */
+export const FREEHAND_PRODUCTS = {
+  shop: "https://freehandcoffeeclub.dk/",
+  buono1kg:
+    "https://freehandcoffeeclub.dk/products/freehand-buono?variant=47514223018312",
+  firmly1kg:
+    "https://freehandcoffeeclub.dk/products/freehand-firmly?variant=47552977011016",
+  gently1kg:
+    "https://freehandcoffeeclub.dk/products/freehand-gently?variant=47553015382344",
+} as const;
+
+/** Matchacha — ceremonial matcha (feed 112117/3795) */
+export const MATCHACHA_PRODUCTS = {
+  shop: "https://matchacha.dk/",
+  ceremonial30g:
+    "https://matchacha.dk/products/ceremonial-grade-30g?variant=42612189593827",
+  ceremonial50g:
+    "https://matchacha.dk/products/ceremonial-grade-50g?variant=42593981595875",
+  begynderSaet30g:
+    "https://matchacha.dk/products/begynder-matcha-saet?variant=57929674326348",
+} as const;
+
 /** Boligcenter.dk — kogegrej */
 export const BOLIGCENTER_PRODUCTS = {
   shop: "https://www.boligcenter.dk/",

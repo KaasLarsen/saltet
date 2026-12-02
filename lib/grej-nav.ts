@@ -75,6 +75,14 @@ export const GREJ_NAV = [
   { slug: "belaegning-teflon-keramik-staal", name: "Pande-belægning" },
   { slug: "kobbergryder", name: "Kobbergryder" },
   { slug: "termometer-til-andesteg", name: "Termometer til andesteg" },
+  {
+    slug: "espresso-vs-moccamaster",
+    name: "Espresso vs. Moccamaster",
+  },
+  {
+    slug: "maelkeskummer-mikroskum",
+    name: "Mælkeskummer — mikroskum",
+  },
 ] as const;
 
 export type GrejNavSlug = (typeof GREJ_NAV)[number]["slug"];

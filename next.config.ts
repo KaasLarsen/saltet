@@ -29,6 +29,7 @@ const nextConfig: NextConfig = {
       { protocol: "https", hostname: "www.okologisk-supermarked.dk" },
       { protocol: "https", hostname: "cdn.helsebixen.dk" },
       { protocol: "https", hostname: "www.med24.dk" },
+      { protocol: "https", hostname: "koegekafferisteri.dk" },
     ],
   },
   async redirects() {

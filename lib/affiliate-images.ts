@@ -82,4 +82,36 @@ export const AFFILIATE_FEED_IMAGES: Record<string, string> = {
     "https://cdn.helsebixen.dk/cdn-cgi/image/width=1600,format=auto/public/media/8c/45/af/1779364677/123321_p.png",
   "helsebixen-elektrolyt":
     "https://cdn.helsebixen.dk/cdn-cgi/image/width=1600,format=auto/public/media/b8/1b/15/1780519711/124731_p.png",
+
+  // Køge Kafferisteri — feed 79640/1878
+  "koege-finest-selection":
+    "https://koegekafferisteri.dk/wp-content/uploads/2026/11/kaffepakke-37637-14f83e9df20c.jpg",
+  "koege-essential-roast":
+    "https://koegekafferisteri.dk/wp-content/uploads/2025/01/ESSENTIAL-COFFEE- - -The-Roast.png",
+  "koege-espresso-oeko":
+    "https://koegekafferisteri.dk/wp-content/uploads/2025/04/espresso-oekologisk-kaffe.webp",
+  "koege-aeropress":
+    "https://koegekafferisteri.dk/wp-content/uploads/2020/07/microfiltrering-aeropress-kaffe-koege.png",
+  "koege-hario-dripper":
+    "https://koegekafferisteri.dk/wp-content/uploads/2024/11/hario_250022_v60-dripper_white_ceramic-02_large.png",
+  "koege-hario-bryggekit":
+    "https://koegekafferisteri.dk/wp-content/uploads/2018/08/Hario_250213_Craft-Coffee-Maker-Kit_02.png",
+  "koege-hario-kvaern":
+    "https://koegekafferisteri.dk/wp-content/uploads/2026/05/evcn-8.jpg",
+
+  // Freehand Coffee Club — feed 106500/3312
+  "freehand-buono":
+    "https://cdn.shopify.com/s/files/1/0775/6765/6264/files/freehandbuonokaffebonner.webp?v=1775647250",
+  "freehand-firmly":
+    "https://cdn.shopify.com/s/files/1/0775/6765/6264/files/firmly1kg.webp?v=1695283729",
+  "freehand-gently":
+    "https://cdn.shopify.com/s/files/1/0775/6765/6264/products/gently1kg.webp?v=1695284018",
+
+  // Matchacha — feed 112117/3795
+  "matchacha-ceremonial-30g":
+    "https://cdn.shopify.com/s/files/1/0634/4851/4787/files/30g_matcha.jpg?v=1764685343",
+  "matchacha-ceremonial-50g":
+    "https://cdn.shopify.com/s/files/1/0634/4851/4787/files/50g_matcha_fra_matchacha.jpg?v=1764080859",
+  "matchacha-begynder-saet":
+    "https://cdn.shopify.com/s/files/1/0634/4851/4787/files/begyndersaet_matcha_0c7c9601-2254-4cda-80c4-582991b11738.jpg?v=1764075575",
 };

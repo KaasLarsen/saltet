@@ -33,6 +33,13 @@ export const topics: Topic[] = [
       "Dessert, is og chokolade — sødt til sidst, uanset om du bager, steger eller køler ned.",
   },
   {
+    slug: "mad-med-kaffe",
+    name: "Mad med kaffe",
+    headline: "Opskrifter med kaffe",
+    description:
+      "Kaffe i maden — rubs, brisket, affogato og det søde til kanden. Ikke en café-guide, men kitchen session med kaffe som ingrediens.",
+  },
+  {
     slug: "pasta",
     name: "Pasta",
     headline: "Pastaopskrifter",

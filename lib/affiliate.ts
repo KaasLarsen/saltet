@@ -2,10 +2,13 @@ import { AFFILIATE_FEED_IMAGES } from "@/lib/affiliate-images";
 import {
   DH_WINES_PRODUCTS,
   FREDSTONE_PRODUCTS,
+  FREEHAND_PRODUCTS,
   HELSEBIXEN_PRODUCTS,
   HOMESHOP_PRODUCTS,
   KITCHENONE_PRODUCTS,
   BOLIGCENTER_PRODUCTS,
+  KOEGE_PRODUCTS,
+  MATCHACHA_PRODUCTS,
   MED24_PRODUCTS,
   OKO_PRODUCTS,
   PROSHOP_PRODUCTS,
@@ -25,10 +28,13 @@ import {
   DH_WINES_BANNER_ID,
   DH_WINES_SHOP_URL,
   FREDSTONE_BANNER_ID,
+  FREEHAND_BANNER_ID,
   HELLOFRESH_TRACKING,
   HELSEBIXEN_BANNER_ID,
   HOMESHOP_BANNER_ID,
   KITCHENONE_BANNER_ID,
+  KOEGE_BANNER_ID,
+  MATCHACHA_BANNER_ID,
   MED24_BANNER_ID,
   OKO_SUPERMARKED_BANNER_ID,
   PROSHOP_BANNER_ID,
@@ -1600,6 +1606,171 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
     ctaLabel: "Søg priser",
     variant: "grej",
     grejSlugs: ["maelkeskummer-mikroskum"],
+  },
+
+  // --- Kaffe: Køge Kafferisteri (bønner + Hario/Aeropress) ---
+  "koege-finest-selection": {
+    id: "koege-finest-selection",
+    href: partnerAdsProductUrl(
+      KOEGE_BANNER_ID,
+      KOEGE_PRODUCTS.finestSelection4pak
+    ),
+    label: "Finest Selection 4-pak",
+    merchant: "Køge Kafferisteri",
+    description:
+      "Fire single origins i én smagepakke — til gæsterne efter grill, eller til kaffe-rubben.",
+    ctaLabel: "Se smagepakken",
+    variant: "grocery",
+    grejSlugs: ["espresso-vs-moccamaster", "maelkeskummer-mikroskum"],
+  },
+  "koege-essential-roast": {
+    id: "koege-essential-roast",
+    href: partnerAdsProductUrl(
+      KOEGE_BANNER_ID,
+      KOEGE_PRODUCTS.essentialTheRoast
+    ),
+    label: "Essential Coffee — The Roast",
+    merchant: "Køge Kafferisteri",
+    description:
+      "Hverdagsristning fra Køge — klar til filterkanden, når risten er ryddet.",
+    ctaLabel: "Køb The Roast",
+    variant: "grocery",
+    grejSlugs: ["espresso-vs-moccamaster"],
+  },
+  "koege-espresso-oeko": {
+    id: "koege-espresso-oeko",
+    href: partnerAdsProductUrl(KOEGE_BANNER_ID, KOEGE_PRODUCTS.espressoOeko),
+    label: "Espresso — økologisk",
+    merchant: "Køge Kafferisteri",
+    description:
+      "Finmalet til rub og shots — mørk rist uden sukkerkaffe. Til brisket, steaks og affogato.",
+    ctaLabel: "Køb espresso",
+    variant: "grocery",
+    grejSlugs: ["espresso-vs-moccamaster", "maelkeskummer-mikroskum"],
+  },
+  "koege-aeropress": {
+    id: "koege-aeropress",
+    href: partnerAdsProductUrl(KOEGE_BANNER_ID, KOEGE_PRODUCTS.aeropress),
+    label: "Aeropress sæt",
+    merchant: "Køge Kafferisteri",
+    description:
+      "Én kop, lidt opvask — filterkaffe uden Moccamaster-kanden, når I er få ved bordet.",
+    ctaLabel: "Se Aeropress",
+    variant: "grej",
+    grejSlugs: ["espresso-vs-moccamaster"],
+  },
+  "koege-hario-dripper": {
+    id: "koege-hario-dripper",
+    href: partnerAdsProductUrl(
+      KOEGE_BANNER_ID,
+      KOEGE_PRODUCTS.harioDripperHvid
+    ),
+    label: "Hario V60 dripper — hvid keramik",
+    merchant: "Køge Kafferisteri",
+    description:
+      "Manuel filter til 1–2 kopper. Klarhed uden espresso-setup — til dig, ikke til ti gæster.",
+    ctaLabel: "Se Hario-dripper",
+    variant: "grej",
+    grejSlugs: ["espresso-vs-moccamaster"],
+  },
+  "koege-hario-bryggekit": {
+    id: "koege-hario-bryggekit",
+    href: partnerAdsProductUrl(KOEGE_BANNER_ID, KOEGE_PRODUCTS.harioBryggekit),
+    label: "Hario V60 bryggekit i glas",
+    merchant: "Køge Kafferisteri",
+    description:
+      "Dripper, kande og filtre i ét sæt — startpakke til filter uden barista-kursus.",
+    ctaLabel: "Se bryggekit",
+    variant: "grej",
+    grejSlugs: ["espresso-vs-moccamaster"],
+  },
+  "koege-hario-kvaern": {
+    id: "koege-hario-kvaern",
+    href: partnerAdsProductUrl(
+      KOEGE_BANNER_ID,
+      KOEGE_PRODUCTS.harioKvaernCompact
+    ),
+    label: "Hario Compact elektrisk kaffekværn",
+    merchant: "Køge Kafferisteri",
+    description:
+      "Friskmalet til filter og Aeropress — kværnen er halvdelen af smagen, maskinen den anden.",
+    ctaLabel: "Se kværnen",
+    variant: "grej",
+    grejSlugs: ["espresso-vs-moccamaster"],
+  },
+
+  // --- Freehand Coffee Club (1 kg bønner) ---
+  "freehand-buono": {
+    id: "freehand-buono",
+    href: partnerAdsProductUrl(FREEHAND_BANNER_ID, FREEHAND_PRODUCTS.buono1kg),
+    label: "Freehand Buono — 1 kg",
+    merchant: "Freehand Coffee Club",
+    description:
+      "Mørkristet espresso-blend til hverdagen — 1 kg, ikke catering-sække.",
+    ctaLabel: "Køb Buono 1 kg",
+    variant: "grocery",
+    grejSlugs: ["espresso-vs-moccamaster", "maelkeskummer-mikroskum"],
+  },
+  "freehand-firmly": {
+    id: "freehand-firmly",
+    href: partnerAdsProductUrl(FREEHAND_BANNER_ID, FREEHAND_PRODUCTS.firmly1kg),
+    label: "Freehand Firmly — 1 kg",
+    merchant: "Freehand Coffee Club",
+    description: "Kraftig ristning til filter og mælkedrikke — klar i 1 kg.",
+    ctaLabel: "Køb Firmly 1 kg",
+    variant: "grocery",
+    grejSlugs: ["espresso-vs-moccamaster"],
+  },
+  "freehand-gently": {
+    id: "freehand-gently",
+    href: partnerAdsProductUrl(FREEHAND_BANNER_ID, FREEHAND_PRODUCTS.gently1kg),
+    label: "Freehand Gently — 1 kg",
+    merchant: "Freehand Coffee Club",
+    description: "Mildere blend til hverdagsfilter — 1 kg til kanden.",
+    ctaLabel: "Køb Gently 1 kg",
+    variant: "grocery",
+    grejSlugs: ["espresso-vs-moccamaster"],
+  },
+
+  // --- Matchacha (kun matcha-opskrifter) ---
+  "matchacha-ceremonial-30g": {
+    id: "matchacha-ceremonial-30g",
+    href: partnerAdsProductUrl(
+      MATCHACHA_BANNER_ID,
+      MATCHACHA_PRODUCTS.ceremonial30g
+    ),
+    label: "Ceremonial Grade Matcha — 30 g",
+    merchant: "Matchacha",
+    description:
+      "Økologisk ceremonial matcha til grøn grød og overnight oats — uden bitter pose-te.",
+    ctaLabel: "Køb matcha 30 g",
+    variant: "grocery",
+  },
+  "matchacha-ceremonial-50g": {
+    id: "matchacha-ceremonial-50g",
+    href: partnerAdsProductUrl(
+      MATCHACHA_BANNER_ID,
+      MATCHACHA_PRODUCTS.ceremonial50g
+    ),
+    label: "Ceremonial Grade Matcha — 50 g",
+    merchant: "Matchacha",
+    description:
+      "Større dåse ceremonial matcha — når grøden og lattes er en vane.",
+    ctaLabel: "Køb matcha 50 g",
+    variant: "grocery",
+  },
+  "matchacha-begynder-saet": {
+    id: "matchacha-begynder-saet",
+    href: partnerAdsProductUrl(
+      MATCHACHA_BANNER_ID,
+      MATCHACHA_PRODUCTS.begynderSaet30g
+    ),
+    label: "Begynder Matcha-sæt — 30 g",
+    merchant: "Matchacha",
+    description:
+      "Matcha, bambuspiskeris og ske — klar til at røre i grøden uden at købe tre ting.",
+    ctaLabel: "Se begynder-sæt",
+    variant: "grocery",
   },
 
   // --- Måltidskasser (Adtraction) ---
