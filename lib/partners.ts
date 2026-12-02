@@ -6,6 +6,25 @@ export interface PartnerBannerConfig {
 
 export const PARTNER_ADS_PARTNER_ID = "57393";
 
+/** Adtraction publisher / site-id (as=) for Saltet */
+export const ADTRACTION_SITE_ID = "2106259690";
+
+/** Betterfeast via Adtraction — to creatives / tracking-URL’er */
+export const BETTERFEAST_TRACKING = {
+  familiekasse1:
+    "https://in.betterfeast.dk/t/t?a=2095901116&as=2106259690&t=2&tk=1",
+  familiekasse2:
+    "https://in.betterfeast.dk/t/t?a=2095901118&as=2106259690&t=2&tk=1",
+} as const;
+
+/** HelloFresh via Adtraction (go.adt231.net) */
+export const HELLOFRESH_TRACKING =
+  "https://go.adt231.net/t/t?a=1499774533&as=2106259690&t=2&tk=1";
+
+/** Skagenfood via Adtraction (go.adt246.net) — ingen banner-creative */
+export const SKAGENFOOD_TRACKING =
+  "https://go.adt246.net/t/t?a=1728897977&as=2106259690&t=2&tk=1";
+
 /** DH Wines — deep link via htmlurl=produktlink */
 export const DH_WINES_BANNER_ID = "108257";
 export const DH_WINES_SHOP_URL = "https://dhwines.dk/";
@@ -92,6 +111,45 @@ export const barsetBanner: PartnerBannerConfig = {
     "https://www.partner-ads.com/dk/visbanner.php?partnerid=57393&bannerid=34571",
   alt: "Få dit eget barsæt",
 };
+
+/** Betterfeast — bred banner (854×165) */
+export const betterfeastBanner: PartnerBannerConfig = {
+  href: BETTERFEAST_TRACKING.familiekasse1,
+  imgSrc: "/affiliate/betterfeast/familiekasse-1.png",
+  alt: "Betterfeast — færdigtilberedte måltidskasser lavet af kokke. 2×25% rabat på de første Familiekasser",
+};
+
+/** Betterfeast — alternativ creative (580×300) */
+export const betterfeastBannerAlt: PartnerBannerConfig = {
+  href: BETTERFEAST_TRACKING.familiekasse2,
+  imgSrc: "/affiliate/betterfeast/familiekasse-2.png",
+  alt: "Betterfeast Familiekasse — 2×25% rabat. Færdigtilberedte måltidskasser lavet af kokke",
+};
+
+/** HelloFresh — produktbanner */
+export const hellofreshBanner: PartnerBannerConfig = {
+  href: HELLOFRESH_TRACKING,
+  imgSrc: "/affiliate/hellofresh/box.png",
+  alt: "HelloFresh — måltidskasse med friske råvarer og opskrift",
+};
+
+/**
+ * Lookup til MDX: `<PartnerBanner bannerId="betterfeast" />`
+ * Forside bruger stadig `banner={oaterBanner}` direkte.
+ */
+export const PARTNER_BANNERS: Record<string, PartnerBannerConfig> = {
+  oater: oaterBanner,
+  barset: barsetBanner,
+  betterfeast: betterfeastBanner,
+  "betterfeast-alt": betterfeastBannerAlt,
+  hellofresh: hellofreshBanner,
+};
+
+export function getPartnerBanner(
+  id: string
+): PartnerBannerConfig | undefined {
+  return PARTNER_BANNERS[id];
+}
 
 /** Kuraterede produkt-URL’er: se lib/affiliate-products.ts */
 /** Produkt-CTA’er og affiliate:id-links: se lib/affiliate.ts */

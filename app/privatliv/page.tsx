@@ -78,7 +78,8 @@ export default function PrivacyPage() {
           .
         </p>
         <p>
-          Vi samarbejder også med Partner-ads og andre affiliate-partnere.
+          Vi samarbejder også med Partner-ads, Adtraction og andre
+          affiliate-partnere.
           Produktanbefalinger og links på opskrifter og grej-sider kan være
           betalte eller provisionsbaserede. Når du klikker videre, behandler
           partneren og butikken data efter deres egne politikker; vi kan

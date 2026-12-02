@@ -20,10 +20,12 @@ import {
 } from "@/lib/pricerunner";
 import type { Recipe } from "@/lib/types";
 import {
+  BETTERFEAST_TRACKING,
   BOLIGCENTER_BANNER_ID,
   DH_WINES_BANNER_ID,
   DH_WINES_SHOP_URL,
   FREDSTONE_BANNER_ID,
+  HELLOFRESH_TRACKING,
   HELSEBIXEN_BANNER_ID,
   HOMESHOP_BANNER_ID,
   KITCHENONE_BANNER_ID,
@@ -31,6 +33,7 @@ import {
   OKO_SUPERMARKED_BANNER_ID,
   PROSHOP_BANNER_ID,
   RITO_BANNER_ID,
+  SKAGENFOOD_TRACKING,
   barsetBanner,
   oaterBanner,
   partnerAdsProductUrl,
@@ -1599,6 +1602,55 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
     grejSlugs: ["maelkeskummer-mikroskum"],
   },
 
+  // --- Måltidskasser (Adtraction) ---
+  betterfeast: {
+    id: "betterfeast",
+    href: BETTERFEAST_TRACKING.familiekasse1,
+    label: "Betterfeast Familiekasse",
+    merchant: "Betterfeast",
+    description:
+      "Færdigtilberedte måltidskasser lavet af kokke — 2×25% rabat på de første to Familiekasser.",
+    ctaLabel: "Få rabat på Familiekassen",
+    variant: "meal_kit",
+    image: "/affiliate/betterfeast/familiekasse-1.png",
+    imageAlt:
+      "Betterfeast — færdigtilberedte måltidskasser med 2×25% rabat",
+  },
+  "betterfeast-familiekasse": {
+    id: "betterfeast-familiekasse",
+    href: BETTERFEAST_TRACKING.familiekasse2,
+    label: "Betterfeast — 2×25% på Familiekasser",
+    merchant: "Betterfeast",
+    description:
+      "Når batch cooking ikke er en mulighed: chef-tilberedte Familiekasser leveret — 2×25% på de første to.",
+    ctaLabel: "Se Betterfeast-tilbud",
+    variant: "meal_kit",
+    image: "/affiliate/betterfeast/familiekasse-2.png",
+    imageAlt: "Betterfeast Familiekasse med 2×25% rabat",
+  },
+  hellofresh: {
+    id: "hellofresh",
+    href: HELLOFRESH_TRACKING,
+    label: "HelloFresh",
+    merchant: "HelloFresh",
+    description:
+      "Kniber det med tiden? Få en måltidskasse leveret — klar opskrift, målte ingredienser.",
+    ctaLabel: "Få rabat på første kasse",
+    variant: "meal_kit",
+    image: "/affiliate/hellofresh/box.png",
+    imageAlt: "HelloFresh-kasse med friske råvarer og opskriftskort",
+  },
+  skagenfood: {
+    id: "skagenfood",
+    href: SKAGENFOOD_TRACKING,
+    label: "Skagenfood",
+    merchant: "Skagenfood",
+    description:
+      "Fisk og måltidskasser fra Skagen — når du vil have havet ind i hverdagen uden selv at planlægge indkøbet.",
+    ctaLabel: "Se Skagenfood",
+    variant: "meal_kit",
+  },
+
   // --- Fase 2+ stubs (enabled: false indtil partneraftale) ---
   nemlig: {
     id: "nemlig",
@@ -1610,18 +1662,6 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
     ctaLabel: "Tilføj til kurv",
     variant: "grocery",
     enabled: false,
-  },
-  hellofresh: {
-    id: "hellofresh",
-    href: "#",
-    label: "HelloFresh",
-    merchant: "HelloFresh",
-    description:
-      "Kniber det med tiden? Få en måltidskasse leveret — klar opskrift, målte ingredienser.",
-    ctaLabel: "Få rabat på første kasse",
-    variant: "meal_kit",
-    enabled: false,
-    categories: [],
   },
 };
 

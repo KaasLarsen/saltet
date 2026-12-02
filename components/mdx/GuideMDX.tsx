@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Children, isValidElement, type ReactNode } from "react";
 import { AffiliateCta } from "@/components/AffiliateCta";
+import { PartnerBanner } from "@/components/PartnerBanner";
 import { PriceRunnerWidget } from "@/components/PriceRunnerWidget";
 import { RecipeCard } from "@/components/RecipeCard";
 import { AirfryerOmregner } from "@/components/AirfryerOmregner";
@@ -98,6 +99,7 @@ export const guideMdxComponents = {
   Tip,
   RecipeGrid,
   AffiliateCta,
+  PartnerBanner,
   PriceRunnerWidget,
   SaltlageBeregner,
   AirfryerOmregner,

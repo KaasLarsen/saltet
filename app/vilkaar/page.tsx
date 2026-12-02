@@ -82,9 +82,9 @@ export default function TermsPage() {
         </h2>
         <p>
           Vi linker til produkter og butikker via affiliate-partnere (fx
-          PriceRunner og Partner-ads). Det betyder, at vi kan få kommission,
-          hvis du køber noget via et link. Anbefalingerne er valgt ud fra
-          relevans for indholdet. Se også vores{" "}
+          PriceRunner, Partner-ads og Adtraction). Det betyder, at vi kan få
+          kommission, hvis du køber noget via et link. Anbefalingerne er valgt
+          ud fra relevans for indholdet. Se også vores{" "}
           <Link
             href="/cookies"
             className="font-semibold text-herb underline decoration-herb/40 underline-offset-4 transition-colors hover:decoration-herb"
