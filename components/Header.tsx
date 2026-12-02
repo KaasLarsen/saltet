@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useId, useRef, useState } from "react";
 import { usePathname, useSearchParams } from "next/navigation";
+import { useFavorites } from "@/components/FavoritesProvider";
 import { SaltShakerMark } from "@/components/SaltShakerMark";
 import { ANMELDELSE_NAV } from "@/lib/anmeldelse-nav";
 import { CATEGORY_NAV } from "@/lib/category-nav";
@@ -250,6 +251,8 @@ export function Header() {
     setDesktopGroupId(null);
   }
   const open = openedPath === pathname;
+  const { count: favoriteCount, hydrated: favoritesHydrated } = useFavorites();
+  const favoritesActive = pathname === "/favoritter";
 
   useEffect(() => {
     if (!open) return;
@@ -772,41 +775,75 @@ export function Header() {
           <SaltShakerMark className="pointer-events-none mb-0.5 h-[0.85em] w-[0.85em] shrink-0 text-herb" />
         </Link>
 
-        <nav
-          ref={desktopNavRef}
-          aria-label="Hovedmenu"
-          className="hidden items-center gap-1 md:flex"
-        >
-          {navItems.map((item) => renderDesktopDropdown(item))}
-          {renderDesktopDropdown(sosNav, true)}
-        </nav>
+        <div className="flex items-center gap-2">
+          <nav
+            ref={desktopNavRef}
+            aria-label="Hovedmenu"
+            className="hidden items-center gap-1 md:flex"
+          >
+            {navItems.map((item) => renderDesktopDropdown(item))}
+            {renderDesktopDropdown(sosNav, true)}
+          </nav>
 
-        <button
-          type="button"
-          className="relative flex h-10 w-10 items-center justify-center rounded-lg border-2 border-bone/25 text-bone md:hidden"
-          aria-expanded={open}
-          aria-controls={menuId}
-          aria-label={open ? "Luk menu" : "Åbn menu"}
-          onClick={toggleMenu}
-        >
-          <span aria-hidden className="relative block h-3.5 w-5">
-            <span
-              className={`absolute left-0 top-0 block h-0.5 w-full bg-current transition-transform duration-300 ease-out ${
-                open ? "translate-y-[6.5px] rotate-45" : ""
+          <Link
+            href="/favoritter"
+            aria-label={
+              favoritesHydrated && favoriteCount > 0
+                ? `Favoritter (${favoriteCount})`
+                : "Favoritter"
+            }
+            onClick={closeMenu}
+            className={`relative inline-flex h-10 w-10 items-center justify-center rounded-lg border-2 transition-colors ${
+              favoritesActive
+                ? "border-herb bg-herb/15 text-herb"
+                : "border-bone/25 text-bone hover:border-herb hover:text-herb"
+            }`}
+          >
+            <svg
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              className={`h-5 w-5 ${
+                favoritesActive || (favoritesHydrated && favoriteCount > 0)
+                  ? "fill-herb"
+                  : "fill-bone/25"
               }`}
-            />
-            <span
-              className={`absolute left-0 top-[6.5px] block h-0.5 w-full bg-current transition-opacity duration-200 ${
-                open ? "opacity-0" : "opacity-100"
-              }`}
-            />
-            <span
-              className={`absolute left-0 top-[13px] block h-0.5 w-full bg-current transition-transform duration-300 ease-out ${
-                open ? "-translate-y-[6.5px] -rotate-45" : ""
-              }`}
-            />
-          </span>
-        </button>
+            >
+              <path d="M12 21.35 10.55 20.03C5.4 15.36 2 12.27 2 8.5 2 5.41 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.08C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.41 22 8.5c0 3.77-3.4 6.86-8.55 11.54L12 21.35z" />
+            </svg>
+            {favoritesHydrated && favoriteCount > 0 ? (
+              <span className="absolute -right-1.5 -top-1.5 flex h-4 min-w-4 items-center justify-center rounded-full border border-iron bg-herb px-1 text-[10px] font-bold leading-none text-iron">
+                {favoriteCount > 99 ? "99+" : favoriteCount}
+              </span>
+            ) : null}
+          </Link>
+
+          <button
+            type="button"
+            className="relative flex h-10 w-10 items-center justify-center rounded-lg border-2 border-bone/25 text-bone md:hidden"
+            aria-expanded={open}
+            aria-controls={menuId}
+            aria-label={open ? "Luk menu" : "Åbn menu"}
+            onClick={toggleMenu}
+          >
+            <span aria-hidden className="relative block h-3.5 w-5">
+              <span
+                className={`absolute left-0 top-0 block h-0.5 w-full bg-current transition-transform duration-300 ease-out ${
+                  open ? "translate-y-[6.5px] rotate-45" : ""
+                }`}
+              />
+              <span
+                className={`absolute left-0 top-[6.5px] block h-0.5 w-full bg-current transition-opacity duration-200 ${
+                  open ? "opacity-0" : "opacity-100"
+                }`}
+              />
+              <span
+                className={`absolute left-0 top-[13px] block h-0.5 w-full bg-current transition-transform duration-300 ease-out ${
+                  open ? "-translate-y-[6.5px] -rotate-45" : ""
+                }`}
+              />
+            </span>
+          </button>
+        </div>
       </div>
 
       <div

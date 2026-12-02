@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AffiliateCta } from "@/components/AffiliateCta";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { FavoriteButton } from "@/components/FavoriteButton";
 import { JsonLd } from "@/components/JsonLd";
 import {
   KetoDietCta,
@@ -209,12 +210,15 @@ export default async function RecipePage({ params }: RecipePageProps) {
 
               <RecipeEquipmentIcons items={equipment} />
 
-              <RecipeRating
-                kind="recipe"
-                slug={ratingKey}
-                initialAverage={rating.average}
-                initialCount={rating.count}
-              />
+              <div className="mt-6 flex flex-wrap items-center gap-4">
+                <RecipeRating
+                  kind="recipe"
+                  slug={ratingKey}
+                  initialAverage={rating.average}
+                  initialCount={rating.count}
+                />
+                <FavoriteButton recipe={recipe} />
+              </div>
             </header>
 
             <div className="mt-10 text-left">

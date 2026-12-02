@@ -27,6 +27,12 @@ export default function CookiesPage() {
           bruges ikke til annoncer eller statistik.
         </p>
         <p>
+          Favorit-opskrifter (hjertet) gemmes lokalt i din browsers{" "}
+          <span className="text-bone/80">localStorage</span> — ikke som cookies
+          og ikke på vores server. De forsvinder, hvis du rydder sidens data i
+          browseren.
+        </p>
+        <p>
           På grej-, guide- og udvalgte opskriftssider indlejrer vi
           PriceRunner-widgets, så du kan se aktuelle priser. PriceRunner kan
           sætte egne cookies og måle klik, når du interagerer med widgetten

@@ -112,7 +112,7 @@ export function RecipeRating({
   }
 
   return (
-    <div className="mt-6">
+    <div>
       <div
         className="flex flex-wrap items-center justify-center gap-3"
         onMouseLeave={() => setHover(null)}

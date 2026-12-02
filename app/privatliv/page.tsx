@@ -59,6 +59,11 @@ export default function PrivacyPage() {
           Supabase (EU, når projektet er sat op der).
         </p>
         <p>
+          Når du gemmer en opskrift som favorit (hjertet), lagres oplysningerne
+          kun lokalt i din browser. Vi modtager ikke listen over dine
+          favoritter.
+        </p>
+        <p>
           På grej-sider vises prissammenligning fra PriceRunner. Hvis du
           klikker videre til en butik, behandler PriceRunner og butikken data
           efter deres egne politikker. Vi kan modtage provision på køb. Vi

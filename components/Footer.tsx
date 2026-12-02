@@ -8,6 +8,7 @@ const footerLinks = [
   { href: "/guides", label: "Guides" },
   { href: "/grej", label: "Grej" },
   { href: "/anmeldelser", label: "Anmeldelser" },
+  { href: "/favoritter", label: "Favoritter" },
   { href: "/emner", label: "Emner" },
   { href: "/raavare-indeks", label: "Råvarer" },
   { href: "/saeson", label: "Sæson" },
