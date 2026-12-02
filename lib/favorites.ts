@@ -152,3 +152,41 @@ export function removeFavorite(
 ): FavoriteRecipe[] {
   return favorites.filter((item) => item.key !== key);
 }
+
+/**
+ * Flest favoritter pr. kategori; ved tie vælg den med senest `savedAt`.
+ */
+export function getDominantFavoriteCategory(
+  favorites: FavoriteRecipe[]
+): string | undefined {
+  if (favorites.length === 0) return undefined;
+
+  const counts = new Map<string, number>();
+  const latestSavedAt = new Map<string, string>();
+
+  for (const fav of favorites) {
+    counts.set(fav.category, (counts.get(fav.category) ?? 0) + 1);
+    const prev = latestSavedAt.get(fav.category);
+    if (!prev || fav.savedAt > prev) {
+      latestSavedAt.set(fav.category, fav.savedAt);
+    }
+  }
+
+  let bestCategory: string | undefined;
+  let bestCount = -1;
+  let bestSavedAt = "";
+
+  for (const [category, count] of counts) {
+    const savedAt = latestSavedAt.get(category) ?? "";
+    if (
+      count > bestCount ||
+      (count === bestCount && savedAt > bestSavedAt)
+    ) {
+      bestCategory = category;
+      bestCount = count;
+      bestSavedAt = savedAt;
+    }
+  }
+
+  return bestCategory;
+}
