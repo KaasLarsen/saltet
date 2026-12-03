@@ -43,11 +43,13 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Lynstegt spidskål i wok med kylling, ingefær og soja",
         description:
           "En hurtig hverdagsret, hvor et halvt spidskål nemt kan bruges op.",
+      recipeHref: "/opskrifter/pande/lynstegt-spidskaal-wok-kylling",
       },
       {
         title: "Bagte spidskålsbåde med tahindressing og sesam",
         description:
           "Halve eller kvarte spidskål bagt møre i ovnen, toppet med en cremet tahindressing og ristede sesamfrø.",
+      recipeHref: "/opskrifter/ovn/bagte-spidskaalsbaade-tahin",
       },
       {
         title: "Spidskålswrap med krydret hakket oksekød og avocado",
@@ -65,6 +67,7 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Spidskålstacos med stegt fisk eller kikærter",
         description:
           "Fintsnittet spidskål vendt med lime og koriander fungerer som et sprødt og friskt fyld i tacos.",
+      recipeHref: "/opskrifter/pande/spidskaalstacos-stegt-fisk",
       },
       {
         title: "Spidskåls-okonomiyaki (japansk kålpandekage)",
@@ -76,6 +79,7 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Simreret spidskål med pølser og sennep i én gryde",
         description:
           "Groftsnittet spidskål der falder sammen i en cremet bouillon- og sennepssauce med stegte pølseskiver.",
+      recipeHref: "/opskrifter/gryde/simreret-spidskaal-poelser-sennep",
       },
     ],
   },
@@ -227,6 +231,7 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Pastasalat med rucola, soltørrede tomater, feta og pinjekerner",
         description:
           "En fyldig salat til madpakken eller som tilbehør til grillmad.",
+      recipeHref: "/opskrifter/palaeg/pastasalat-rucola-feta",
       },
       {
         title: "Omelet eller frittata med rucola, kartoffel og gedeost",
@@ -237,6 +242,7 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Rucolasmør med citron og hvidløg",
         description:
           "Finthakket rucola rørt i blødt smør — perfekt til at smelte oven på en varm bøf, grillede grøntsager eller nybagt brød.",
+      recipeHref: "/opskrifter/dips/rucolasmor",
       },
       {
         title: "Rugbrødssandwich med parmaskinke, mozzarella og rucola",
@@ -247,6 +253,7 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Rucola- og kartoffelsuppe",
         description:
           "En grøn, let pebret kartoffelsuppe, hvor en hel bakke rucola blendes i til sidst for at give farve, smag og redde slatne blade.",
+      recipeHref: "/opskrifter/gryde/rucola-kartoffelsuppe",
       },
       {
         title: "Grillet sandwich med cheddar, æble og rucola",
@@ -273,6 +280,7 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Purløgsolie",
         description:
           "Blendet purløg og neutral olie giver en smuk, grøn krydderolie, der holder sig længe og løfter supper, fisk og kartofler.",
+      recipeHref: "/opskrifter/dips/purloegsolie",
       },
       {
         title: "Æggesalat med masser af purløg, skyr og sennep",
@@ -294,6 +302,7 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Ostepandekager eller vafler med purløg",
         description:
           "Kom masser af friskklippet purløg direkte i dejen til salte madpandekager eller kartoffelvafler.",
+      recipeHref: "/opskrifter/pande/ostepandekager-purloeg",
       },
       {
         title: "Smørrebrød med æggestand og purløg",
@@ -316,6 +325,7 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Kold agurke- og yoghurtsuppe med purløg og dild",
         description:
           "En forfriskende sommersuppe eller forret, hvor krydderurterne giver hele karakteren.",
+      recipeHref: "/opskrifter/gryde/kold-agurke-yoghurtsuppe-purloeg",
       },
     ],
   },
@@ -330,6 +340,7 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Ærtepure med mynte, citron og olivenolie",
         description:
           "Hurtigt tilbehør til laks eller kylling, som også fungerer godt som smørepålæg på ristet brød.",
+      recipeHref: "/opskrifter/gryde/aertepure-mynte",
       },
       {
         title: "Risotto med ærter, asparges og parmesan",
@@ -345,6 +356,7 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Ærtehummus med tahin, hvidløg og spidskommen",
         description:
           "En frisk, lysegrøn dip til grøntsagsstave, pita eller som smørelse i sandwiches.",
+      recipeHref: "/opskrifter/dips/aertehummus",
       },
       {
         title: "Pasta med ærter, bacon, fløde og parmesan",
@@ -355,21 +367,25 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Ærtefrikadeller med feta og mynte",
         description:
           "Grønne vegetarfrikadeller lavet på blendede ærter, æg og havregryn — gode både varme til aftensmad og kolde i madpakken.",
+      recipeHref: "/opskrifter/pande/aertefrikadeller-feta-mynte",
       },
       {
         title: "Kold ærte- og myntesuppe med rygeost",
         description:
           "En hurtig, grøn sommersuppe på frosne eller friske ærter, der serveres kold med en skefuld rygeost i midten.",
+      recipeHref: "/opskrifter/gryde/kold-aerte-myntesuppe-rygeost",
       },
       {
         title: "Gnocchi med ærter, citron, smør og parmesan",
         description:
           "En 10-minutters hverdagsret på én pande, hvor søde ærter og frisk citron balancerer den salte ost.",
+      recipeHref: "/opskrifter/pande/gnocchi-aerter-citron",
       },
       {
         title: "Kartoffel- og ærtecurry (Aloo Matar)",
         description:
           "En krydret, budgetvenlig indisk-inspireret gryderet baseret på to råvarer, de fleste allerede har i køkkenet.",
+      recipeHref: "/opskrifter/gryde/kartoffel-aertecurry-aloo-matar",
       },
     ],
   },
@@ -532,11 +548,13 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Quinoadeller med gulerod, forårsløg og spidskommen",
         description:
           "Sprøde vegetarfrikadeller, som fungerer godt både til aftensmad og i madpakken.",
+      recipeHref: "/opskrifter/pande/quinoadeller",
       },
       {
         title: "One-pot quinoa med kylling, tomat og spinat",
         description:
           "En nem hverdagsret, hvor quinoaen koger direkte i saucen og suger masser af smag.",
+        recipeHref: "/opskrifter/gryde/one-pot-quinoa-kylling-tomat",
       },
     ],
   },
@@ -585,6 +603,7 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
           "Pasta med bagte cherrytomater, hvidløg og hel burrata på toppen",
         description:
           "Når den kolde ost skæres op over den varme pasta, fungerer den som en cremet sauce.",
+        recipeHref: "/opskrifter/ovn/pasta-bagte-cherrytomater-burrata",
       },
       {
         title: "Bruschetta med grillet brød, parmaskinke, figner og burrata",
@@ -612,6 +631,7 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Bagte kartofler eller kartoffelfad med chorizo, løg og rosmarin",
         description:
           "Pølsens paprikaolie giver smag og farve til kartoflerne i ovnen.",
+      recipeHref: "/opskrifter/ovn/kartoffelfad-chorizo-rosmarin",
       },
       {
         title: "Shakshuka med chorizo, hakkede tomater og pocherede æg",
@@ -644,6 +664,7 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Rødløgskompot med rødvin og balsamico",
         description:
           "Perfekt tilbehør til ostebordet, stegt and eller en god bøf.",
+      recipeHref: "/opskrifter/gryde/roedloegskompot",
       },
     ],
   },
