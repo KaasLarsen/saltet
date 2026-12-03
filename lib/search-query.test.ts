@@ -23,6 +23,15 @@ describe("textMatchesQuery", () => {
     assert.equal(textMatchesQuery("Chiliolie", "OLIE"), true);
     assert.equal(textMatchesQuery("hvad som helst", "   "), true);
   });
+
+  it("folder æ/ø/å og digrafer, så gløgg/gloegg/glogg matcher", () => {
+    const hay = "Hvid gløgg hvid-gloegg";
+    assert.equal(textMatchesQuery(hay, "hvid gløgg"), true);
+    assert.equal(textMatchesQuery(hay, "hvid gloegg"), true);
+    assert.equal(textMatchesQuery(hay, "hvid glogg"), true);
+    assert.equal(textMatchesQuery(hay, "gløgg"), true);
+    assert.equal(textMatchesQuery(hay, "glogg"), true);
+  });
 });
 
 describe("scoreSearchFields", () => {
