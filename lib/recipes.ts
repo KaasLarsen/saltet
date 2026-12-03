@@ -1,7 +1,11 @@
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
-import { textMatchesQuery } from "./search-query";
+import {
+  compareBySearchScore,
+  scoreSearchFields,
+  textMatchesQuery,
+} from "./search-query";
 import type { Recipe, RecipeFrontmatter, RecipeListItem } from "./types";
 
 const contentDir = path.join(process.cwd(), "content/recipes");
@@ -111,21 +115,40 @@ export function getAllRecipeParams(): { category: string; slug: string }[] {
   }));
 }
 
+function recipeSearchFields(r: Recipe) {
+  return {
+    title: r.title,
+    slug: r.slug,
+    tags: r.tags,
+    description: r.description,
+    ingredients: r.ingredients,
+    extras: [r.category, r.outro ?? ""],
+  };
+}
+
 export function searchRecipes(query: string): Recipe[] {
   const q = query.trim();
   if (!q) return getAllRecipes();
 
-  return getAllRecipes().filter((r) => {
-    const haystack = [
-      r.title,
-      r.description,
-      r.category,
-      r.slug,
-      ...r.tags,
-      ...r.ingredients,
-      r.outro ?? "",
-    ].join(" ");
+  return getAllRecipes()
+    .filter((r) => {
+      const haystack = [
+        r.title,
+        r.description,
+        r.category,
+        r.slug,
+        ...r.tags,
+        ...r.ingredients,
+        r.outro ?? "",
+      ].join(" ");
 
-    return textMatchesQuery(haystack, q);
-  });
+      return textMatchesQuery(haystack, q);
+    })
+    .sort((a, b) =>
+      compareBySearchScore(
+        scoreSearchFields(recipeSearchFields(a), q),
+        scoreSearchFields(recipeSearchFields(b), q),
+        compareByPublishedAt(a, b)
+      )
+    );
 }

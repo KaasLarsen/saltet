@@ -6,14 +6,17 @@ import { SearchForm } from "@/components/SearchForm";
 import { SearchMethodFilters } from "@/components/SearchMethodFilters";
 import { SearchTypeFilters } from "@/components/SearchTypeFilters";
 import { isSearchType, type SearchType } from "@/lib/search-types";
-import { anmeldelseMatchesQuery } from "@/lib/anmeldelse-filters";
+import {
+  anmeldelseMatchesQuery,
+  scoreAnmeldelseMatch,
+} from "@/lib/anmeldelse-filters";
 import { getAllAnmeldelser } from "@/lib/anmeldelser";
 import {
   CATEGORY_NAV_ORDER,
 } from "@/lib/category-nav";
-import { grejMatchesQuery } from "@/lib/grej-filters";
+import { grejMatchesQuery, scoreGrejMatch } from "@/lib/grej-filters";
 import { getAllGrej } from "@/lib/grej";
-import { guideMatchesQuery } from "@/lib/guide-filters";
+import { guideMatchesQuery, scoreGuideMatch } from "@/lib/guide-filters";
 import { getAllGuides } from "@/lib/guides";
 import { LISTING_PAGE_SIZE, SEARCH_RECIPE_LIMIT } from "@/lib/listing";
 import {
@@ -21,6 +24,7 @@ import {
   searchRecipes,
   toRecipeListItem,
 } from "@/lib/recipes";
+import { compareBySearchScore } from "@/lib/search-query";
 import { absoluteUrl, siteConfig } from "@/lib/seo";
 import type { RecipeListItem } from "@/lib/types";
 
@@ -90,6 +94,13 @@ export default async function AllRecipesPage({
   const guides = query
     ? getAllGuides()
         .filter((guide) => guideMatchesQuery(guide, query))
+        .sort((a, b) =>
+          compareBySearchScore(
+            scoreGuideMatch(a, query),
+            scoreGuideMatch(b, query),
+            a.title.localeCompare(b.title, "da")
+          )
+        )
         .map((guide) => ({
           title: guide.title,
           slug: guide.slug,
@@ -102,6 +113,13 @@ export default async function AllRecipesPage({
   const grej = query
     ? getAllGrej()
         .filter((item) => grejMatchesQuery(item, query))
+        .sort((a, b) =>
+          compareBySearchScore(
+            scoreGrejMatch(a, query),
+            scoreGrejMatch(b, query),
+            a.title.localeCompare(b.title, "da")
+          )
+        )
         .map((item) => ({
           title: item.title,
           slug: item.slug,
@@ -115,6 +133,13 @@ export default async function AllRecipesPage({
   const anmeldelser = query
     ? getAllAnmeldelser()
         .filter((item) => anmeldelseMatchesQuery(item, query))
+        .sort((a, b) =>
+          compareBySearchScore(
+            scoreAnmeldelseMatch(a, query),
+            scoreAnmeldelseMatch(b, query),
+            a.title.localeCompare(b.title, "da")
+          )
+        )
         .map((item) => ({
           title: item.title,
           slug: item.slug,

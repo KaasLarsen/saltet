@@ -1,4 +1,8 @@
-import { textMatchesQuery } from "./search-query";
+import {
+  compareBySearchScore,
+  scoreSearchFields,
+  textMatchesQuery,
+} from "./search-query";
 
 export interface AnmeldelseListItem {
   title: string;
@@ -52,15 +56,42 @@ export function anmeldelseMatchesQuery(
   return textMatchesQuery(haystack, query);
 }
 
+export function scoreAnmeldelseMatch(
+  item: AnmeldelseListItem,
+  query: string
+): number {
+  return scoreSearchFields(
+    {
+      title: item.title,
+      slug: item.slug,
+      tags: item.tags,
+      description: item.description,
+      extras: [item.productName, item.series],
+    },
+    query
+  );
+}
+
 export function filterAnmeldelser(
   items: AnmeldelseListItem[],
   filters: AnmeldelseFilterValues
 ): AnmeldelseListItem[] {
-  return items.filter((item) => {
+  const filtered = items.filter((item) => {
     if (filters.serie && item.series !== filters.serie) return false;
     if (filters.q && !anmeldelseMatchesQuery(item, filters.q)) return false;
     return true;
   });
+
+  const q = filters.q?.trim();
+  if (!q) return filtered;
+
+  return [...filtered].sort((a, b) =>
+    compareBySearchScore(
+      scoreAnmeldelseMatch(a, q),
+      scoreAnmeldelseMatch(b, q),
+      a.title.localeCompare(b.title, "da")
+    )
+  );
 }
 
 export function hasActiveAnmeldelseFilters(

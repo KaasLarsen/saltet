@@ -3,7 +3,11 @@ import {
   isGrejCategory,
   type GrejCategoryNavSlug,
 } from "./grej-categories";
-import { textMatchesQuery } from "./search-query";
+import {
+  compareBySearchScore,
+  scoreSearchFields,
+  textMatchesQuery,
+} from "./search-query";
 import type { GrejTrack } from "./types";
 
 export const GREJ_TRACKS: { slug: GrejTrack; label: string }[] = [
@@ -40,11 +44,24 @@ export function grejMatchesQuery(item: GrejListItem, query: string): boolean {
   return textMatchesQuery(haystack, query);
 }
 
+export function scoreGrejMatch(item: GrejListItem, query: string): number {
+  return scoreSearchFields(
+    {
+      title: item.title,
+      slug: item.slug,
+      tags: item.tags,
+      description: item.description,
+      extras: [item.track],
+    },
+    query
+  );
+}
+
 export function filterGrej(
   items: GrejListItem[],
   filters: GrejFilterValues
 ): GrejListItem[] {
-  return items.filter((item) => {
+  const filtered = items.filter((item) => {
     if (filters.q && !grejMatchesQuery(item, filters.q)) return false;
     if (filters.spor && item.track !== filters.spor) return false;
     if (
@@ -55,6 +72,17 @@ export function filterGrej(
     }
     return true;
   });
+
+  const q = filters.q?.trim();
+  if (!q) return filtered;
+
+  return [...filtered].sort((a, b) =>
+    compareBySearchScore(
+      scoreGrejMatch(a, q),
+      scoreGrejMatch(b, q),
+      a.title.localeCompare(b.title, "da")
+    )
+  );
 }
 
 export function hasActiveGrejFilters(filters: GrejFilterValues): boolean {

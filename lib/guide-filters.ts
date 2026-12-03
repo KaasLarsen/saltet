@@ -1,4 +1,8 @@
-import { textMatchesQuery } from "./search-query";
+import {
+  compareBySearchScore,
+  scoreSearchFields,
+  textMatchesQuery,
+} from "./search-query";
 import { slugifyTag } from "./slug";
 
 export const TOP_GUIDE_TAG_LIMIT = 8;
@@ -31,11 +35,23 @@ export function guideMatchesQuery(guide: GuideListItem, query: string): boolean 
   return textMatchesQuery(haystack, query);
 }
 
+export function scoreGuideMatch(guide: GuideListItem, query: string): number {
+  return scoreSearchFields(
+    {
+      title: guide.title,
+      slug: guide.slug,
+      tags: guide.tags,
+      description: guide.description,
+    },
+    query
+  );
+}
+
 export function filterGuides(
   guides: GuideListItem[],
   filters: GuideFilterValues
 ): GuideListItem[] {
-  return guides.filter((guide) => {
+  const filtered = guides.filter((guide) => {
     if (filters.q && !guideMatchesQuery(guide, filters.q)) return false;
 
     if (filters.emne) {
@@ -47,6 +63,17 @@ export function filterGuides(
 
     return true;
   });
+
+  const q = filters.q?.trim();
+  if (!q) return filtered;
+
+  return [...filtered].sort((a, b) =>
+    compareBySearchScore(
+      scoreGuideMatch(a, q),
+      scoreGuideMatch(b, q),
+      a.title.localeCompare(b.title, "da")
+    )
+  );
 }
 
 export function getTopTagsForGuides(
