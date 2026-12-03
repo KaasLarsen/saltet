@@ -226,6 +226,7 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Kartoffelpizza med rosmarin, mozzarella og frisk rucola",
         description:
           "En klassisk kombination, hvor rucolaen kommes på lige inden servering.",
+      recipeHref: "/opskrifter/pizzaovn/kartoffelpizza-mozzarella-rucola",
       },
       {
         title: "Pastasalat med rucola, soltørrede tomater, feta og pinjekerner",
@@ -237,6 +238,7 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Omelet eller frittata med rucola, kartoffel og gedeost",
         description:
           "En nem måde at få brugt både en rest kogte kartofler og en pose rucola, der er ved at miste pusten.",
+      recipeHref: "/opskrifter/pande/frittata-rucola-kartoffel-gedeost",
       },
       {
         title: "Rucolasmør med citron og hvidløg",
@@ -248,6 +250,7 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Rugbrødssandwich med parmaskinke, mozzarella og rucola",
         description:
           "En hurtig frokostklassiker, hvor rucolaens pebrede smag giver modspil til den fede ost og salte skinke.",
+      recipeHref: "/opskrifter/palaeg/rugbroedssandwich-parma-rucola",
       },
       {
         title: "Rucola- og kartoffelsuppe",
@@ -259,6 +262,7 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Grillet sandwich med cheddar, æble og rucola",
         description:
           "Varm toast hvor den friske rucola kommes i lige inden servering for at give sprødhed til den smeltede ost.",
+      recipeHref: "/opskrifter/pande/grillet-sandwich-cheddar-aeble-rucola",
       },
       {
         title: "Focaccia med rucola, cherrytomater og oliven",
@@ -286,11 +290,13 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Æggesalat med masser af purløg, skyr og sennep",
         description:
           "En klassiker til frokostbordet eller madpakken, hvor man sagtens kan bruge et stort bundt.",
+      recipeHref: "/opskrifter/palaeg/aeggesalat-purloeg-skyr",
       },
       {
         title: "Kartoffelsalat med purløg, radiser og creme fraiche-dressing",
         description:
           "En sommerfavorit, hvor purløg spiller hovedrollen i smagen.",
+      recipeHref: "/opskrifter/palaeg/kartoffelsalat-purloeg-radiser",
       },
       {
         title: "Purløgsflødeost eller rygeostecreme",
@@ -308,6 +314,7 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Smørrebrød med æggestand og purløg",
         description:
           "En klassisk, dansk frokostfavorit, hvor purløg udgør et generøst grønt lag på toppen.",
+      recipeHref: "/opskrifter/palaeg/smoerrebroed-aeggestand-purloeg",
       },
       {
         title: "Purløgssmør til majs, kartofler eller brød",
@@ -346,11 +353,13 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Risotto med ærter, asparges og parmesan",
         description:
           "En frisk forårs- og sommerret, hvor ærterne giver både sødme og farve.",
+      recipeHref: "/opskrifter/gryde/risotto-aerter-asparges",
       },
       {
         title: "Ærtesuppe med sprød bacon og cremefraiche",
         description:
           "En budgetvenlig og lynhurtig hverdagssuppe, der kan laves på under 20 minutter.",
+      recipeHref: "/opskrifter/gryde/aertesuppe-spraed-bacon",
       },
       {
         title: "Ærtehummus med tahin, hvidløg og spidskommen",
@@ -362,6 +371,7 @@ export const INGREDIENT_IDEAS: readonly IngredientIdeasEntry[] = [
         title: "Pasta med ærter, bacon, fløde og parmesan",
         description:
           "En cremet hverdagsfavorit, hvor de frosne ærter blot vendes i saucen de sidste to minutter.",
+      recipeHref: "/opskrifter/pande/pasta-aerter-bacon-floede",
       },
       {
         title: "Ærtefrikadeller med feta og mynte",
