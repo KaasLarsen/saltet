@@ -24,7 +24,7 @@ export function buildRecipeMetadata(recipe: Recipe): Metadata {
   const url = absoluteUrl(`/opskrifter/${recipe.category}/${recipe.slug}`);
 
   return {
-    title: `${recipe.title} | Saltet`,
+    title: recipe.title,
     description: recipe.description,
     alternates: { canonical: url },
     openGraph: {
@@ -61,7 +61,7 @@ export function buildCategoryMetadata(
   const url = absoluteUrl(`/opskrifter/${categorySlug}`);
 
   return {
-    title: `${headline} | Saltet`,
+    title: headline,
     description,
     alternates: { canonical: url },
     openGraph: {
@@ -83,7 +83,7 @@ export function buildHolidayMetadata(
   const url = absoluteUrl(`/hoejtider/${holidaySlug}`);
 
   return {
-    title: `${headline} | Saltet`,
+    title: headline,
     description,
     alternates: { canonical: url },
     openGraph: {
@@ -105,7 +105,7 @@ export function buildSeasonMetadata(
   const url = absoluteUrl(`/saeson/${seasonSlug}`);
 
   return {
-    title: `${headline} | Saltet`,
+    title: headline,
     description,
     alternates: { canonical: url },
     openGraph: {
@@ -127,7 +127,7 @@ export function buildTopicMetadata(
   const url = absoluteUrl(`/emner/${topicSlug}`);
 
   return {
-    title: `${headline} | Saltet`,
+    title: headline,
     description,
     alternates: { canonical: url },
     openGraph: {
@@ -149,7 +149,7 @@ export function buildIngredientMetadata(
   const url = absoluteUrl(`/raavare-indeks/${ingredientSlug}`);
 
   return {
-    title: `${headline} | Saltet`,
+    title: headline,
     description,
     alternates: { canonical: url },
     openGraph: {
@@ -255,7 +255,7 @@ export function buildGuideMetadata(guide: Guide): Metadata {
   const url = absoluteUrl(`/guides/${guide.slug}`);
 
   return {
-    title: `${guide.title} | Saltet`,
+    title: guide.title,
     description: guide.description,
     alternates: { canonical: url },
     openGraph: {
@@ -319,7 +319,7 @@ export function buildGrejMetadata(item: Grej): Metadata {
   const url = absoluteUrl(`/grej/${item.slug}`);
 
   return {
-    title: `${item.title} | Saltet`,
+    title: item.title,
     description: item.description,
     alternates: { canonical: url },
     openGraph: {
@@ -383,7 +383,7 @@ export function buildAnmeldelseMetadata(item: Anmeldelse): Metadata {
   const url = absoluteUrl(`/anmeldelser/${item.slug}`);
 
   return {
-    title: `${item.title} | Saltet`,
+    title: item.title,
     description: item.description,
     alternates: { canonical: url },
     openGraph: {
@@ -502,7 +502,7 @@ export function buildFejlfindingMetadata(item: Fejlfinding): Metadata {
   const url = absoluteUrl(`/fejlfinding/${item.slug}`);
 
   return {
-    title: `${item.title} | Saltet`,
+    title: item.title,
     description: item.description,
     alternates: { canonical: url },
     openGraph: {

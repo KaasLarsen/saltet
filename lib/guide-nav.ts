@@ -1034,9 +1034,9 @@ export const GUIDE_LINKS: {
   },
   {
     slug: "genopvarmning-af-mad",
-    title: "Genopvarmning af mad: sådan undgår du tørt kød og bløde pommes frites",
+    title: "Genopvarmning af mad: tider til pizza, pommes og stege",
     description:
-      "Pizza, flæskesteg, pomfritter og pulled pork i airfryer, ovn og pande med damp.",
+      "Pizza, pommes og stege i airfryer, ovn og pande — uden gummi og tørre rester.",
     recipes: [
       "airfryer/frosne-pomfritter",
       "airfryer/flaeskesteg",
