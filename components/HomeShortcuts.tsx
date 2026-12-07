@@ -4,7 +4,7 @@ import { getCurrentSeason } from "@/lib/season-nav";
 const BASE_SHORTCUTS = [
   { href: "/opskrifter/airfryer", label: "Airfryer", hint: "Sprødt uden drama" },
   { href: "/opskrifter/stobejern", label: "Støbejern", hint: "Skorpe og varme" },
-  { href: "/opskrifter/grill", label: "Grill", hint: "Røg og flamme" },
+  { href: "/emner/protein", label: "Protein", hint: "Pulver, bagning, teknik" },
   { href: "/emner/keto", label: "Keto", hint: "Fedt, salt, umami" },
 ] as const;
 

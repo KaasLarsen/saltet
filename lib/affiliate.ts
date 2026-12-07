@@ -1604,6 +1604,45 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
     ctaLabel: "Køb proteinpulver",
     variant: "grocery",
   },
+  "med24-casein": {
+    id: "med24-casein",
+    href: partnerAdsProductUrl(
+      MED24_BANNER_ID,
+      MED24_PRODUCTS.caseinCategory
+    ),
+    label: "Kasein / proteinpulver til bagning",
+    merchant: "Med24",
+    description:
+      "Kasein binder væske og giver blødere krumme end whey — skift til konkret SKU når feed lander.",
+    ctaLabel: "Se proteinpulver",
+    variant: "grocery",
+  },
+  "helsebixen-kollagen": {
+    id: "helsebixen-kollagen",
+    href: partnerAdsProductUrl(
+      HELSEBIXEN_BANNER_ID,
+      HELSEBIXEN_PRODUCTS.kollagenCategory
+    ),
+    label: "Kollagen til kaffe og madlavning",
+    merchant: "Helsebixen",
+    description:
+      "Kollagen opløses oftere uden klumper i varme drikke — opdater deep link når partner-SKU er klar.",
+    ctaLabel: "Se kollagen",
+    variant: "grocery",
+  },
+  "oko-bage-alternativer": {
+    id: "oko-bage-alternativer",
+    href: partnerAdsProductUrl(
+      OKO_SUPERMARKED_BANNER_ID,
+      OKO_PRODUCTS.mandelmelCategory
+    ),
+    label: "Mel & bagemix til funktionel bagning",
+    merchant: "Økologisk-Supermarked",
+    description:
+      "Mandelmel, fibre og sødemidler — hvad erstatter hvad, uden brochure-sprog.",
+    ctaLabel: "Se bage-alternativer",
+    variant: "grocery",
+  },
   "med24-elektrolytter": {
     id: "med24-elektrolytter",
     href: partnerAdsProductUrl(

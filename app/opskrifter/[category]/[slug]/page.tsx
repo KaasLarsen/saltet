@@ -10,6 +10,10 @@ import {
   KetoDietCta,
   recipeMatchesKetoDiet,
 } from "@/components/KetoDietCta";
+import {
+  ProteinFunktioneltCta,
+  recipeMatchesProteinFunktionelt,
+} from "@/components/ProteinFunktioneltCta";
 import { PriceRunnerWidget } from "@/components/PriceRunnerWidget";
 import { RecipeCard } from "@/components/RecipeCard";
 import { RecipeEquipmentIcons } from "@/components/RecipeEquipmentIcons";
@@ -252,6 +256,10 @@ export default async function RecipePage({ params }: RecipePageProps) {
 
             {recipeMatchesKetoDiet(recipe.tags) ? (
               <KetoDietCta className="mt-10 mb-0" />
+            ) : null}
+
+            {recipeMatchesProteinFunktionelt(recipe.tags) ? (
+              <ProteinFunktioneltCta className="mt-10 mb-0" />
             ) : null}
 
             <RecipeFaqSection items={recipe.faq} />

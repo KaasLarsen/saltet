@@ -13,6 +13,7 @@ export const GUIDE_CATEGORY_NAV = [
   { slug: "meal-prep", name: "Meal prep" },
   { slug: "fermentering", name: "Fermentering" },
   { slug: "sous-vide", name: "Sous vide" },
+  { slug: "protein", name: "Protein & Funktionelt" },
 ] as const;
 
 export type GuideCategoryNavSlug = (typeof GUIDE_CATEGORY_NAV)[number]["slug"];

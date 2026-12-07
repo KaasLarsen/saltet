@@ -58,6 +58,9 @@ export const GUIDE_NAV = [
   { slug: "skjul-groentsager-kraesne-boern", name: "Skjul grøntsager" },
   { slug: "airfryer-boernemad-15-minutter", name: "Airfryer-børnemad" },
   { slug: "proteiner-uden-koed-boern", name: "Protein uden kød" },
+  { slug: "bage-med-proteinpulver", name: "Bagning med proteinpulver" },
+  { slug: "sunde-bage-alternativer", name: "Sunde bage-alternativer" },
+  { slug: "proteinpulver-til-madlavning", name: "Proteinpulver til madlavning" },
   { slug: "fingermad-snacks-til-turen", name: "Fingermad til turen" },
   { slug: "bloed-mad-taender-boejle", name: "Blød mad til gummer" },
   { slug: "boerenefoedselsdag-paa-budget", name: "Børnefødselsdag på budget" },
@@ -1619,6 +1622,47 @@ export const GUIDE_LINKS: {
       "dips/hummus",
       "airfryer/hytteost-muffins-kalkunbacon",
       "pande/english-muffins-hytteost",
+    ],
+  },
+  {
+    slug: "bage-med-proteinpulver",
+    title: "Bagning med proteinpulver uden tør kage",
+    description:
+      "Whey udtørrer, kasein binder væske — væske, fedt og lavere temperatur.",
+    recipes: [
+      "ovn/kasein-chokoladekage-boenne",
+      "ovn/grove-proteinboller-kerner-hytteost",
+      "pande/proteinpandekager-hytteost",
+      "airfryer/proteinboller-hytteost-havre",
+      "ovn/no-bake-proteinbarer",
+      "gryde/proats-protein-havregroed",
+    ],
+  },
+  {
+    slug: "sunde-bage-alternativer",
+    title: "Sunde bage-alternativer — hvad erstatter hvad?",
+    description:
+      "Mandelmel, pofiber, HUSK og sødemidler uden mærkelig bismag.",
+    recipes: [
+      "ovn/kasein-chokoladekage-boenne",
+      "ovn/no-bake-proteinbarer",
+      "airfryer/keto-madbrod",
+      "ovn/grove-proteinboller-kerner-hytteost",
+      "pande/proteinpandekager-hytteost",
+    ],
+  },
+  {
+    slug: "proteinpulver-til-madlavning",
+    title: "Hvilket proteinpulver til madlavning?",
+    description:
+      "Neutral vs. aromatisert — pandekager, grød og bagværk kontra shaker.",
+    recipes: [
+      "gryde/proats-protein-havregroed",
+      "airfryer/baked-oats-protein-airfryer",
+      "pande/proteinpandekager-hytteost",
+      "gryde/iskaffe-kollagen-vaniljeprotein",
+      "ovn/kasein-chokoladekage-boenne",
+      "sous-vide/protein-cheesecake-patentglas",
     ],
   },
   {

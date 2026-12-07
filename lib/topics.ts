@@ -202,10 +202,10 @@ export const topics: Topic[] = [
   },
   {
     slug: "protein",
-    name: "Protein",
-    headline: "Proteinopskrifter",
+    name: "Protein & Funktionelt",
+    headline: "Protein & Funktionelt",
     description:
-      "Proteinrige retter til træning og hverdag — kød, fisk, æg og vegetar uden tomme kalorier.",
+      "Proteinpulver, hytteost og sunde bage-alternativer uden fitness-brochure — tekstur, mæthed og teknik der faktisk virker.",
   },
   {
     slug: "festmad",

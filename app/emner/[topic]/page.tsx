@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CategoryFilters } from "@/components/CategoryFilters";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { ProteinHubModule } from "@/components/ProteinHubModule";
 import { buildTopicMetadata } from "@/lib/seo";
 import { toRecipeListItem } from "@/lib/recipes";
 import { getTopic, getAllTopicSlugs, getRecipesByTopic } from "@/lib/topics";
@@ -51,6 +52,8 @@ export default async function TopicPage({ params }: TopicPageProps) {
       <p className="mx-auto mt-4 max-w-xl leading-relaxed text-bone/55">
         {topic.description}
       </p>
+
+      {topic.slug === "protein" ? <ProteinHubModule /> : null}
 
       <CategoryFilters
         recipes={recipes}
