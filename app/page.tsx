@@ -46,17 +46,19 @@ export default function HomePage() {
 
   return (
     <>
-      <section className="relative min-h-[88vh] overflow-hidden">
-        <Image
-          src="/brand/hero.jpg"
-          alt="Træbord med jernpande, salt og friske krydderurter"
-          fill
-          className="object-cover animate-fade"
-          sizes="100vw"
-          priority
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-iron via-iron/45 to-iron/20" />
-        <div className="absolute inset-0 bg-[repeating-linear-gradient(-18deg,transparent,transparent_14px,rgba(212,255,0,0.055)_14px,rgba(212,255,0,0.055)_15px)]" />
+      <section className="relative min-h-[88vh]">
+        <div className="absolute inset-0 overflow-hidden">
+          <Image
+            src="/brand/hero.jpg"
+            alt="Træbord med jernpande, salt og friske krydderurter"
+            fill
+            className="object-cover animate-fade"
+            sizes="100vw"
+            priority
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-iron via-iron/45 to-iron/20" />
+          <div className="absolute inset-0 bg-[repeating-linear-gradient(-18deg,transparent,transparent_14px,rgba(212,255,0,0.055)_14px,rgba(212,255,0,0.055)_15px)]" />
+        </div>
 
         <div className="relative mx-auto flex min-h-[88vh] max-w-3xl flex-col items-center justify-end px-5 pb-16 pt-28 text-center md:pb-24">
           <p className="animate-sticker mb-5 inline-flex rotate-[-2deg] rounded-lg border-2 border-iron bg-herb px-3 py-1 text-[11px] font-bold uppercase tracking-[0.18em] text-iron shadow-[3px_3px_0_0_rgba(255,92,57,0.9)]">
