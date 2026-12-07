@@ -231,8 +231,20 @@ export const TOPIC_NAV: readonly TopicNavItem[] = [
   },
   {
     slug: "protein",
-    name: "Protein",
-    matchTagSlugs: ["protein", "hojprotein", "proteinrig"],
+    name: "Protein & Funktionelt",
+    matchTagSlugs: [
+      "protein",
+      "proteinrig",
+      "proats",
+      "proteinpandekager",
+      "proteinboller",
+      "proteinpulver",
+      "whey",
+      "kasein",
+      "kollagen",
+      "funktionel-bagning",
+      "protein-bark",
+    ],
   },
   {
     slug: "festmad",

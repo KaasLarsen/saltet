@@ -82,6 +82,9 @@ export const OKO_PRODUCTS = {
   plantforceSynergyVanilje: `${OKO}/shop/protein-vanilje-400-22159p.html`,
   plantforceSynergyNeutral: `${OKO}/shop/protein-80%25-neutral-22160p.html`,
   hampProtein: `${OKO}/shop/hamp-protein-pulver-8625p.html`,
+  /** Bage-alternativer — opdater deep links når nyt feed lander */
+  mandelmelCategory: `${OKO}/shop/mel-og-bagemix-511c1.html`,
+  soedemiddelCategory: `${OKO}/shop/soedme-516c1.html`,
 } as const;
 
 /** Med24 — whey og elektrolytter */
@@ -91,17 +94,47 @@ export const MED24_PRODUCTS = {
     "https://www.med24.dk/slank-og-fitness/sportsernaering/proteinpulver",
   bodylabWheyVanilla:
     "https://www.med24.dk/slank-og-fitness/sportsernaering/proteinpulver/bodylab-whey-100-vanilla-milkshake-400-g",
+  /** Kasein — kategori indtil konkret SKU fra feed */
+  caseinCategory:
+    "https://www.med24.dk/slank-og-fitness/sportsernaering/proteinpulver",
+  kollagenCategory:
+    "https://www.med24.dk/kosttilskud/kollagen",
   elektrolytter:
     "https://www.med24.dk/kosttilskud/mineraler/sammensatte-mineraler/natur-drogeriet-elektrolytter-100-ml",
 } as const;
 
-/** Helsebixen — MCT og elektrolytter til keto */
+/** Helsebixen — MCT, elektrolytter, kollagen */
 export const HELSEBIXEN_PRODUCTS = {
   shop: "https://www.helsebixen.dk/",
   mctOlie:
     "https://www.helsebixen.dk/shop/livets-olie-mct-olie-o-500-ml.html",
   elektrolytFix:
     "https://www.helsebixen.dk/shop/viridian-elektrolyt-fix-flydende-100-ml.html",
+  /** Kollagen-kategori — skift til konkret SKU når partner-feed lander */
+  kollagenCategory: "https://www.helsebixen.dk/kollagen",
+} as const;
+
+/**
+ * Muscle Supplements DK — feed 117096/4337.
+ * Hero-SKU’er til Protein & Funktionelt (instock ved feed-import).
+ */
+export const MUSCLE_SUPPLEMENTS_PRODUCTS = {
+  shop: "https://musclesupplements.dk/",
+  /** Neutral whey til madlavning/bagning */
+  nutrendWheyCoreUnflavoured:
+    "https://musclesupplements.dk/product/nutrend-whey-core-unflavoured-900g-2/",
+  /** Vanilje-whey til proats, pandekager, baked oats */
+  nutrendWheyCoreVanilla:
+    "https://musclesupplements.dk/product/nutrend-whey-core-vanilla-900g/",
+  /** Kasein til muffins/kage */
+  appliedCaseinVanilla:
+    "https://musclesupplements.dk/product/applied-nutrition-100-casein-protein-vaniljecreme-900g/",
+  /** Usødet kollagen til kaffe */
+  appliedCollagenUnflavoured:
+    "https://musclesupplements.dk/product/applied-nutrition-collagen-peptides-unflavoured-300g/",
+  /** Planteprotein vanilje */
+  allnutritionVeganVanilla:
+    "https://musclesupplements.dk/product/allnutrition-vegan-protein-vanilla-500g/",
 } as const;
 
 /** Rito.dk — kun sylteglas (ikke garn/hobby-resten af sortimentet). */
@@ -239,12 +272,15 @@ export type GroceryLandingKind =
 
 export type SupplementLandingKind =
   | "whey"
+  | "casein"
+  | "collagen"
   | "plant"
   | "mct"
-  | "electrolyte";
+  | "electrolyte"
+  | "baking_alt";
 
 /**
- * Proteinpulver / MCT / elektrolyt — prioritet over generisk pantry.
+ * Proteinpulver / MCT / elektrolyt / bage-alternativer — prioritet over generisk pantry.
  * Returnerer null når opskriften ikke signalerer supplement.
  */
 export function detectSupplementLanding(
@@ -253,13 +289,20 @@ export function detectSupplementLanding(
 ): { kind: SupplementLandingKind; offerId: string; hint: string } | null {
   const text = ingredients.join(" ").toLowerCase();
   const tagText = tags.join(" ").toLowerCase();
+  const combined = `${text} ${tagText}`;
 
   const plantPowder =
     /ærteprotein|aerteprotein|risprotein|hamp.?protein|planteprotein|vegansk.?protein|ærte.?protein/.test(
       text
     );
+  const caseinPowder = /kasein|casein/.test(combined);
+  const collagen = /kollagen|collagen/.test(combined);
   const dairyPowder =
-    /proteinpulver|whey|vallepulver|valle.?protein|isolate|kasein/.test(text);
+    /proteinpulver|whey|vallepulver|valle.?protein|isolate/.test(text);
+  const bakingAlt =
+    /mandelmel|pofiber|loppefrø|loppefroe|husk\b|psyllium|erythritol|sukrin|stevia|monk.?fruit/.test(
+      text
+    );
   const mct = /\bmct\b/.test(text);
   const electrolyteIngredient = /elektrolyt/.test(text);
   /** Kun keto-flu-tag — ikke bare “elektrolyt” (bone broth m.m.). */
@@ -268,15 +311,36 @@ export function detectSupplementLanding(
   if (plantPowder) {
     return {
       kind: "plant",
-      offerId: "oko-plantforce",
-      hint: "Planteprotein til retten — Plantforce hos Økologisk-Supermarked.",
+      offerId: "ms-plant-vanilla",
+      hint: "Planteprotein til retten — Allnutrition Vegansk Protein hos Muscle Supplements.",
+    };
+  }
+  if (caseinPowder) {
+    return {
+      kind: "casein",
+      offerId: "ms-casein",
+      hint: "Kasein til bagværk — blødere krumme end whey. Applied Nutrition hos Muscle Supplements.",
+    };
+  }
+  if (collagen) {
+    return {
+      kind: "collagen",
+      offerId: "ms-kollagen",
+      hint: "Usødet kollagen til kaffe og drikke — Applied Nutrition hos Muscle Supplements.",
     };
   }
   if (dairyPowder) {
     return {
       kind: "whey",
-      offerId: "med24-whey",
-      hint: "Proteinpulver til retten — Bodylab Whey hos Med24.",
+      offerId: "ms-whey-vanilla",
+      hint: "Whey til retten — Nutrend Whey Core vanilje hos Muscle Supplements.",
+    };
+  }
+  if (bakingAlt) {
+    return {
+      kind: "baking_alt",
+      offerId: "oko-bage-alternativer",
+      hint: "Mandelmel, fibre og sødemidler til funktionel bagning — Økologisk-Supermarked.",
     };
   }
   if (mct) {

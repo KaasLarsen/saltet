@@ -96,6 +96,13 @@ export const MED24_BANNER_ID = "42807";
 export const MED24_SHOP_URL = "https://www.med24.dk/";
 
 /**
+ * Muscle Supplements DK — proteinpulver, kasein, kollagen.
+ * Feed + tracking: bannerid=117096 feedid=4337.
+ */
+export const MUSCLE_SUPPLEMENTS_BANNER_ID = "117096";
+export const MUSCLE_SUPPLEMENTS_SHOP_URL = "https://musclesupplements.dk/";
+
+/**
  * Køge Kafferisteri — bønner + Hario/Aeropress.
  * Feed: bannerid=79640 feedid=1878. Display-banner: 79633.
  */
