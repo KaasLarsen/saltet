@@ -14,6 +14,7 @@ import {
   PROSHOP_PRODUCTS,
   RITO_PRODUCTS,
   WINTHER_PRODUCTS,
+  SABLEN_PRODUCTS,
   detectGroceryLanding,
   detectSupplementLanding,
 } from "@/lib/affiliate-products";
@@ -30,6 +31,7 @@ import {
   DH_WINES_SHOP_URL,
   FREDSTONE_BANNER_ID,
   WINTHER_BANNER_ID,
+  SABLEN_BANNER_ID,
   FREEHAND_BANNER_ID,
   HELLOFRESH_TRACKING,
   HELSEBIXEN_BANNER_ID,
@@ -1528,6 +1530,29 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
       "Cava, crémant og prosecco til forret og snacks — gem den dyre champagne til kl. 24.",
     ctaLabel: "Se mousserende",
     variant: "wine",
+  },
+  sablen: {
+    id: "sablen",
+    href: partnerAdsProductUrl(SABLEN_BANNER_ID, SABLEN_PRODUCTS.shop),
+    label: "Sablen.dk",
+    merchant: "Sablen.dk",
+    description:
+      "Personligt graverede champagnesabler — sabrage til midnatsskålen i stedet for en kedelig prop.",
+    ctaLabel: "Se champagnesabler",
+    variant: "grej",
+  },
+  "sablen-champagnesabler": {
+    id: "sablen-champagnesabler",
+    href: partnerAdsProductUrl(
+      SABLEN_BANNER_ID,
+      SABLEN_PRODUCTS.champagnesabler
+    ),
+    label: "Champagnesabler med gravering",
+    merchant: "Sablen.dk",
+    description:
+      "Fox, Laguiole og Splendore — vælg sabel, få den graveret, og åbn boblerne med stil nytårsaften.",
+    ctaLabel: "Bestil sabel",
+    variant: "grej",
   },
   "okologisk-supermarked": {
     id: "okologisk-supermarked",

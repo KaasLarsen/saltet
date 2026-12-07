@@ -79,6 +79,11 @@ export const AFFILIATE_FEED_IMAGES: Record<string, string> = {
   "dh-yves-loison-champagne":
     "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/yves-loison-champagne-clovis-brut-118493.jpg?v=1779433275",
 
+  // Sablen.dk — ingen Partner-ads-feed; lokal banner + Shopify CDN
+  sablen: "/affiliate/sablen/banner-110928.png",
+  "sablen-champagnesabler":
+    "https://sablen.dk/cdn/shop/files/shutterstocksmall_b1555b35-1528-4fe2-a5a8-af8d61bd9d17.png?crop=center&height=1200&v=1777439120&width=1200",
+
   // Økologisk-Supermarked — feed 99972/2863
   "oko-hvedemel":
     "https://www.okologisk-supermarked.dk/images/produkter/1467.jpg",

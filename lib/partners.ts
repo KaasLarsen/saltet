@@ -38,6 +38,13 @@ export const DH_WINES_SHOP_URL = "https://dhwines.dk/";
 export const WINTHER_BANNER_ID = "76692";
 export const WINTHER_SHOP_URL = "https://winthervin.dk/";
 
+/**
+ * Sablen.dk — personligt graverede champagnesabler.
+ * Display-banner 110928; intet produktfeed endnu — shop/collection-URL’er.
+ */
+export const SABLEN_BANNER_ID = "110928";
+export const SABLEN_SHOP_URL = "https://sablen.dk/";
+
 /** Fredstone pizza- og bagesten — deep link via htmlurl=produktlink */
 export const FREDSTONE_BANNER_ID = "109380";
 export const FREDSTONE_SHOP_URL = "https://fredstone.dk/";
@@ -179,6 +186,13 @@ export const wintherBanner: PartnerBannerConfig = {
   alt: "Winther Vin — bland vin fra hele webshoppen og opnå rabat",
 };
 
+/** Sablen.dk — display-banner (110928), lokal creative */
+export const sablenBanner: PartnerBannerConfig = {
+  href: `https://www.partner-ads.com/dk/klikbanner.php?partnerid=${PARTNER_ADS_PARTNER_ID}&bannerid=${SABLEN_BANNER_ID}`,
+  imgSrc: "/affiliate/sablen/banner-110928.png",
+  alt: "Sablen.dk — personligt graverede champagnesabler. Bestil din her",
+};
+
 /**
  * Lookup til MDX: `<PartnerBanner bannerId="betterfeast" />`
  * Forside bruger stadig `banner={oaterBanner}` direkte.
@@ -192,6 +206,7 @@ export const PARTNER_BANNERS: Record<string, PartnerBannerConfig> = {
   koege: koegeBanner,
   "dh-wines": dhWinesBanner,
   winther: wintherBanner,
+  sablen: sablenBanner,
 };
 
 export function getPartnerBanner(

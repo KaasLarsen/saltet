@@ -43,6 +43,13 @@ export const WINTHER_PRODUCTS = {
   mousserende: "https://winthervin.dk/vare-kategori/vine/mousserende-vin/",
 } as const;
 
+/** Sablen.dk — champagnesabler (intet produktfeed endnu) */
+export const SABLEN_PRODUCTS = {
+  shop: "https://sablen.dk/",
+  champagnesabler: "https://sablen.dk/collections/champagnesabler",
+  pakker: "https://sablen.dk/collections/pakker",
+} as const;
+
 export const FREDSTONE_PRODUCTS = {
   shop: "https://fredstone.dk/",
   catalog: "https://fredstone.dk/shop/10-pizza--bagesten-til-grill/",
