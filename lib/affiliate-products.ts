@@ -12,6 +12,35 @@ export const DH_WINES_PRODUCTS = {
     "https://dhwines.dk/products/simonsig-chenin-blanc-stellenbosch-2024",
   proteaChenin:
     "https://dhwines.dk/products/anthonij-rupert-protea-chenin-blanc-2025",
+  /** Juleaften — konkrete flasker fra Partner-ads feed 108173/3461 */
+  laVillettePinot:
+    "https://dhwines.dk/products/la-villette-pinot-noir-2023",
+  casaliBarbera:
+    "https://dhwines.dk/products/casali-del-barone-barbera-150-1-piemonte-2024",
+  vinaMarroRioja:
+    "https://dhwines.dk/products/vina-marro-rioja-crianza-bodegas-domeco-de-jarauta-2023",
+  gsmVillette: "https://dhwines.dk/products/gsm-maison-de-la-villette-2022",
+  paulJaboulet:
+    "https://dhwines.dk/products/paul-jaboulet-parallele-45-2023-oko",
+  /** Nytår — bobler */
+  vegaCavaBrut:
+    "https://dhwines.dk/products/vega-medien-cava-brut-uveste-valencia-oko",
+  simonsigVonkel:
+    "https://dhwines.dk/products/simonsig-kaapse-vonkel-brut-stellenbosch-2023",
+  lormarinsBrut:
+    "https://dhwines.dk/products/anthonij-rupert-lormarins-brut-classique",
+  cremantBourgogne:
+    "https://dhwines.dk/products/cremant-de-bourgogne-brut-cave-de-bissey",
+  yvesLoisonChampagne:
+    "https://dhwines.dk/products/yves-loison-champagne-clovis-brut",
+} as const;
+
+/** Winther Vin — kategori-deep links (intet produktfeed endnu) */
+export const WINTHER_PRODUCTS = {
+  shop: "https://winthervin.dk/",
+  rodvin: "https://winthervin.dk/vare-kategori/vine/roedvin/",
+  champagne: "https://winthervin.dk/vare-kategori/vine/champagne/",
+  mousserende: "https://winthervin.dk/vare-kategori/vine/mousserende-vin/",
 } as const;
 
 export const FREDSTONE_PRODUCTS = {

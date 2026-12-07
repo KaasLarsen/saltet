@@ -58,6 +58,26 @@ export const AFFILIATE_FEED_IMAGES: Record<string, string> = {
     "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/quinta-sebastiao-syrah-tinta-roriz-2021-816937.jpg?v=1779433030",
   "dh-wines":
     "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Simonsig-Chenin-Blanc.jpg?v=1754387339",
+  "dh-la-villette-pinot":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/la-villette-pinot-noir-2022-379039.jpg?v=1779433552",
+  "dh-casali-barbera":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Casali-del-Barone-Barbera-150_1-Piemonte-2024.jpg?v=1758011628",
+  "dh-vina-marro-rioja":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Vina-Marro.jpg?v=1769449456",
+  "dh-gsm-villette":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/gsm-maison-de-la-villette-2022-941697.jpg?v=1779434370",
+  "dh-paul-jaboulet":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/paul-jaboulet-parallele-45-2023-oko-801509.jpg?v=1779433442",
+  "dh-cava-vega-brut":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Vega-Medien-Cava-brut.jpg?v=1751275105",
+  "dh-simonsig-vonkel":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Simonsig-Kaapse-Vonkel-Brut-Stellenbosch-2023.jpg?v=1777029013",
+  "dh-lormarins-brut":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/anthonij-rupert-lormarins-brut-classique-710225.png?v=1779433033",
+  "dh-cremant-bourgogne":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/cremant-de-bourgogne-brut-cave-de-bissey-365022.jpg?v=1779433796",
+  "dh-yves-loison-champagne":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/yves-loison-champagne-clovis-brut-118493.jpg?v=1779433275",
 
   // Økologisk-Supermarked — feed 99972/2863
   "oko-hvedemel":

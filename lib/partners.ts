@@ -27,7 +27,16 @@ export const SKAGENFOOD_TRACKING =
 
 /** DH Wines — deep link via htmlurl=produktlink */
 export const DH_WINES_BANNER_ID = "108257";
+/** DH Wines — display-banner (Partner-ads creative 108310) */
+export const DH_WINES_DISPLAY_BANNER_ID = "108310";
 export const DH_WINES_SHOP_URL = "https://dhwines.dk/";
+
+/**
+ * Winther Vin — display + deep link via htmlurl=.
+ * Intet produktfeed i PARTNER_ADS_FEEDS endnu — brug kategori-/shop-URL’er.
+ */
+export const WINTHER_BANNER_ID = "76692";
+export const WINTHER_SHOP_URL = "https://winthervin.dk/";
 
 /** Fredstone pizza- og bagesten — deep link via htmlurl=produktlink */
 export const FREDSTONE_BANNER_ID = "109380";
@@ -156,6 +165,20 @@ export const koegeBanner: PartnerBannerConfig = {
   alt: "Køge Kafferisteri — hele Danmarks mikroristeri. Friskristet i Køge",
 };
 
+/** DH Wines — display-banner (108310), lokal creative */
+export const dhWinesBanner: PartnerBannerConfig = {
+  href: `https://www.partner-ads.com/dk/klikbanner.php?partnerid=${PARTNER_ADS_PARTNER_ID}&bannerid=${DH_WINES_DISPLAY_BANNER_ID}`,
+  imgSrc: "/affiliate/dh-wines/banner-108310.png",
+  alt: "DH Wines — eksklusive vine fra hele verden. Sublim service og hurtig levering",
+};
+
+/** Winther Vin — display-banner (76692), lokal creative */
+export const wintherBanner: PartnerBannerConfig = {
+  href: `https://www.partner-ads.com/dk/klikbanner.php?partnerid=${PARTNER_ADS_PARTNER_ID}&bannerid=${WINTHER_BANNER_ID}`,
+  imgSrc: "/affiliate/winther/banner-76692.png",
+  alt: "Winther Vin — bland vin fra hele webshoppen og opnå rabat",
+};
+
 /**
  * Lookup til MDX: `<PartnerBanner bannerId="betterfeast" />`
  * Forside bruger stadig `banner={oaterBanner}` direkte.
@@ -167,6 +190,8 @@ export const PARTNER_BANNERS: Record<string, PartnerBannerConfig> = {
   "betterfeast-alt": betterfeastBannerAlt,
   hellofresh: hellofreshBanner,
   koege: koegeBanner,
+  "dh-wines": dhWinesBanner,
+  winther: wintherBanner,
 };
 
 export function getPartnerBanner(

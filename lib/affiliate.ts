@@ -13,6 +13,7 @@ import {
   OKO_PRODUCTS,
   PROSHOP_PRODUCTS,
   RITO_PRODUCTS,
+  WINTHER_PRODUCTS,
   detectGroceryLanding,
   detectSupplementLanding,
 } from "@/lib/affiliate-products";
@@ -28,6 +29,7 @@ import {
   DH_WINES_BANNER_ID,
   DH_WINES_SHOP_URL,
   FREDSTONE_BANNER_ID,
+  WINTHER_BANNER_ID,
   FREEHAND_BANNER_ID,
   HELLOFRESH_TRACKING,
   HELSEBIXEN_BANNER_ID,
@@ -1352,6 +1354,179 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
     description:
       "Du må aldrig koge rødvinssauce på en vin, du ikke vil drikke. Find den her i 100–200 kr-klassen.",
     ctaLabel: "Se rødvine",
+    variant: "wine",
+  },
+  "dh-la-villette-pinot": {
+    id: "dh-la-villette-pinot",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.laVillettePinot
+    ),
+    label: "La Villette Pinot Noir 2023",
+    merchant: "DH Wines",
+    description:
+      "Syre og kirsebær til andesteg — mellemfyldig Pinot der ikke knuser juleanden. Ca. 129 kr.",
+    ctaLabel: "Køb Pinot til anden",
+    variant: "wine",
+  },
+  "dh-casali-barbera": {
+    id: "dh-casali-barbera",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.casaliBarbera
+    ),
+    label: "Casali del Barone Barbera 2024",
+    merchant: "DH Wines",
+    description:
+      "Budget-juleaften med syre: Barbera fra Piemonte — én flaske der klarer både and og flæskesteg. Ca. 99 kr.",
+    ctaLabel: "Køb Barbera",
+    variant: "wine",
+  },
+  "dh-vina-marro-rioja": {
+    id: "dh-vina-marro-rioja",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.vinaMarroRioja
+    ),
+    label: "Viña Marro Rioja Crianza 2023",
+    merchant: "DH Wines",
+    description:
+      "Klassisk Rioja til flæskesteg — kirsebær, blød tannin og nok krop til svær og sovs. Ca. 129 kr.",
+    ctaLabel: "Køb Rioja til flæskestegen",
+    variant: "wine",
+  },
+  "dh-gsm-villette": {
+    id: "dh-gsm-villette",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.gsmVillette
+    ),
+    label: "GSM Maison de La Villette 2022",
+    merchant: "DH Wines",
+    description:
+      "Grenache/Syrah/Mourvèdre — krydderi og varme til flæskesteg, rødkål og andesovs. Ca. 129 kr.",
+    ctaLabel: "Køb Rhône-blend",
+    variant: "wine",
+  },
+  "dh-paul-jaboulet": {
+    id: "dh-paul-jaboulet",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.paulJaboulet
+    ),
+    label: "Paul Jaboulet Parallèle 45 ØKO",
+    merchant: "DH Wines",
+    description:
+      "Økologisk Côtes-du-Rhône med krop til julebordet — solid default når stegen er svin. Ca. 139 kr.",
+    ctaLabel: "Køb Jaboulet",
+    variant: "wine",
+  },
+  "dh-cava-vega-brut": {
+    id: "dh-cava-vega-brut",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.vegaCavaBrut
+    ),
+    label: "Vega Medien Cava Brut ØKO",
+    merchant: "DH Wines",
+    description:
+      "Tør øko-cava til forret, butterdej og det meste af nytårsaften — før I åbner champagne. Ca. 119 kr.",
+    ctaLabel: "Køb cava",
+    variant: "wine",
+  },
+  "dh-simonsig-vonkel": {
+    id: "dh-simonsig-vonkel",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.simonsigVonkel
+    ),
+    label: "Simonsig Kaapse Vonkel Brut 2023",
+    merchant: "DH Wines",
+    description:
+      "Sydafrikansk méthode cap classique — traditionel metode, brut, til midnat uden Champagne-pris. Ca. 199 kr.",
+    ctaLabel: "Køb Kaapse Vonkel",
+    variant: "wine",
+  },
+  "dh-lormarins-brut": {
+    id: "dh-lormarins-brut",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.lormarinsBrut
+    ),
+    label: "L'Ormarins Brut Classique",
+    merchant: "DH Wines",
+    description:
+      "Anthonij Rupert MCC brut — finere bobler til skaldyr og skål, stadig under Champagne-budget. Ca. 199 kr.",
+    ctaLabel: "Køb L'Ormarins",
+    variant: "wine",
+  },
+  "dh-cremant-bourgogne": {
+    id: "dh-cremant-bourgogne",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.cremantBourgogne
+    ),
+    label: "Crémant de Bourgogne Brut",
+    merchant: "DH Wines",
+    description:
+      "Cave de Bissey — fransk crémant på traditionel metode til forret og midnat. Ca. 219 kr.",
+    ctaLabel: "Køb crémant",
+    variant: "wine",
+  },
+  "dh-yves-loison-champagne": {
+    id: "dh-yves-loison-champagne",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.yvesLoisonChampagne
+    ),
+    label: "Yves Loison Champagne Clovis Brut",
+    merchant: "DH Wines",
+    description:
+      "Ægte champagne til midnatsskålen — én god flaske slår tre middelmådige. Ca. 399 kr.",
+    ctaLabel: "Køb champagne",
+    variant: "wine",
+  },
+  winther: {
+    id: "winther",
+    href: partnerAdsProductUrl(WINTHER_BANNER_ID, WINTHER_PRODUCTS.shop),
+    label: "Winther Vin",
+    merchant: "Winther Vin",
+    description:
+      "Bland selv 6 flasker fra hele shoppen og få rabat — rødvin, champagne og mousserende til festbordet.",
+    ctaLabel: "Shop Winther Vin",
+    variant: "wine",
+  },
+  "winther-rodvin": {
+    id: "winther-rodvin",
+    href: partnerAdsProductUrl(WINTHER_BANNER_ID, WINTHER_PRODUCTS.rodvin),
+    label: "Rødvin hos Winther",
+    merchant: "Winther Vin",
+    description:
+      "Kig rødvinskategorien — bland med resten af julekassen og spar på 6 flasker.",
+    ctaLabel: "Se rødvin",
+    variant: "wine",
+  },
+  "winther-champagne": {
+    id: "winther-champagne",
+    href: partnerAdsProductUrl(WINTHER_BANNER_ID, WINTHER_PRODUCTS.champagne),
+    label: "Champagne hos Winther",
+    merchant: "Winther Vin",
+    description:
+      "Champagne-hylden til midnatsskålen — bland med cava/crémant fra mousserende hvis budgettet er stramt.",
+    ctaLabel: "Se champagne",
+    variant: "wine",
+  },
+  "winther-mousserende": {
+    id: "winther-mousserende",
+    href: partnerAdsProductUrl(
+      WINTHER_BANNER_ID,
+      WINTHER_PRODUCTS.mousserende
+    ),
+    label: "Mousserende hos Winther",
+    merchant: "Winther Vin",
+    description:
+      "Cava, crémant og prosecco til forret og snacks — gem den dyre champagne til kl. 24.",
+    ctaLabel: "Se mousserende",
     variant: "wine",
   },
   "okologisk-supermarked": {
