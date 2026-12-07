@@ -1,22 +1,26 @@
-# Protein & Funktionelt — partner-feed checklist
+# Protein & Funktionelt — partner-feed
 
-Når produktfeeds og bannere er klar, wire dem ind her (manuelt som øvrige grocery-offers):
+## Live: Muscle Supplements DK
 
-1. **Partner-ads** `bannerid` + `feedid` → [`lib/partner-ads-feeds.ts`](../lib/partner-ads-feeds.ts) hvis nyt feed
-2. Deep links → [`lib/affiliate-products.ts`](../lib/affiliate-products.ts) (`MED24_PRODUCTS`, `HELSEBIXEN_PRODUCTS`, `OKO_PRODUCTS`)
-3. Offers → [`lib/affiliate.ts`](../lib/affiliate.ts) (`med24-casein`, `helsebixen-kollagen`, `oko-bage-alternativer`, …)
-4. Feed-billeder → [`lib/affiliate-images.ts`](../lib/affiliate-images.ts)
-5. Display-bannere → [`lib/partners.ts`](../lib/partners.ts) `PARTNER_BANNERS` + evt. PNG under `public/affiliate/`
-6. Hub: [`components/ProteinHubModule.tsx`](../components/ProteinHubModule.tsx) — tilføj `<PartnerBanner bannerId="…" />` når creative findes
+- Feed: `bannerid=117096` `feedid=4337`
+- Tracking-banner: samme `117096`
+- Shop: https://musclesupplements.dk/
+- Registry: [`lib/partner-ads-feeds.ts`](../lib/partner-ads-feeds.ts) (`muscle-supplements`)
 
-## Placeholders allerede live
+### Hero-offers
 
-| Offer id | Status |
+| Offer id | Produkt |
 | --- | --- |
-| `med24-whey` | Konkret Bodylab-SKU |
-| `med24-casein` | Kategori-URL indtil kasein-SKU |
-| `helsebixen-kollagen` | Kategori-URL indtil kollagen-SKU |
-| `oko-bage-alternativer` | Mel/bagemix-kategori |
-| `oko-plantforce` / `oko-hamp-protein` | Live |
+| `ms-whey-neutral` | Nutrend Whey Core usmagssat 900g |
+| `ms-whey-vanilla` | Nutrend Whey Core vanilje 900g |
+| `ms-casein` | Applied Nutrition 100% Casein vanilje 900g |
+| `ms-kollagen` | Applied Nutrition Collagen Peptides usmagssat 300g |
+| `ms-plant-vanilla` | Allnutrition Vegansk Protein vanilje 500g |
 
-`detectSupplementLanding()` mapper kasein, kollagen, whey, planteprotein og bage-alternativer (mandelmel, HUSK, erythritol, …) automatisk.
+`detectSupplementLanding()` mapper whey/kasein/kollagen/planteprotein til `ms-*` offers.
+
+Bage-alternativer (mandelmel, HUSK, erythritol) ligger stadig på `oko-bage-alternativer` (Øko) — findes ikke i Muscle Supplements-feedet.
+
+## Bannere
+
+Display-creatives mangler stadig. Når I har banner-PNG eller Partner-ads display-ID: tilføj i [`lib/partners.ts`](../lib/partners.ts) `PARTNER_BANNERS` og wire på hubben.

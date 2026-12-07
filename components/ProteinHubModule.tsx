@@ -28,7 +28,8 @@ interface ProteinHubModuleProps {
  * Intro + teknik-guides + soft partner-CTA på /emner/protein.
  */
 export function ProteinHubModule({ className = "" }: ProteinHubModuleProps) {
-  const wheyOffer = getAffiliateOffer("med24-whey");
+  const wheyOffer = getAffiliateOffer("ms-whey-neutral");
+  const caseinOffer = getAffiliateOffer("ms-casein");
 
   return (
     <section
@@ -62,11 +63,10 @@ export function ProteinHubModule({ className = "" }: ProteinHubModuleProps) {
         ))}
       </div>
 
-      {wheyOffer ? (
-        <div className="mt-8">
-          <AffiliateCta offer={wheyOffer} />
-        </div>
-      ) : null}
+      <div className="mt-8 space-y-4">
+        {wheyOffer ? <AffiliateCta offer={wheyOffer} /> : null}
+        {caseinOffer ? <AffiliateCta offer={caseinOffer} /> : null}
+      </div>
     </section>
   );
 }

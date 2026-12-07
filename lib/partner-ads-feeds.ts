@@ -97,6 +97,12 @@ export const PARTNER_ADS_FEEDS: readonly PartnerAdsFeed[] = [
     feedId: "3795",
     merchant: "Matchacha",
   },
+  {
+    id: "muscle-supplements",
+    bannerId: "117096",
+    feedId: "4337",
+    merchant: "Muscle Supplements DK",
+  },
 ] as const;
 
 export function partnerAdsFeedUrl(

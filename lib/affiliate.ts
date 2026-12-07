@@ -10,6 +10,7 @@ import {
   KOEGE_PRODUCTS,
   MATCHACHA_PRODUCTS,
   MED24_PRODUCTS,
+  MUSCLE_SUPPLEMENTS_PRODUCTS,
   OKO_PRODUCTS,
   PROSHOP_PRODUCTS,
   RITO_PRODUCTS,
@@ -38,6 +39,7 @@ import {
   KOEGE_BANNER_ID,
   MATCHACHA_BANNER_ID,
   MED24_BANNER_ID,
+  MUSCLE_SUPPLEMENTS_BANNER_ID,
   OKO_SUPERMARKED_BANNER_ID,
   PROSHOP_BANNER_ID,
   RITO_BANNER_ID,
@@ -1604,30 +1606,97 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
     ctaLabel: "Køb proteinpulver",
     variant: "grocery",
   },
+  "ms-whey-vanilla": {
+    id: "ms-whey-vanilla",
+    href: partnerAdsProductUrl(
+      MUSCLE_SUPPLEMENTS_BANNER_ID,
+      MUSCLE_SUPPLEMENTS_PRODUCTS.nutrendWheyCoreVanilla
+    ),
+    label: "Nutrend Whey Core vanilje 900g",
+    merchant: "Muscle Supplements",
+    description:
+      "Vanilje-whey til proats, pandekager og baked oats — rør i uden for blusset.",
+    ctaLabel: "Køb whey",
+    variant: "grocery",
+  },
+  "ms-whey-neutral": {
+    id: "ms-whey-neutral",
+    href: partnerAdsProductUrl(
+      MUSCLE_SUPPLEMENTS_BANNER_ID,
+      MUSCLE_SUPPLEMENTS_PRODUCTS.nutrendWheyCoreUnflavoured
+    ),
+    label: "Nutrend Whey Core usmagssat 900g",
+    merchant: "Muscle Supplements",
+    description:
+      "Smagsneutralt whey til madlavning og bagning — uden dessert-aroma i saltet bagværk.",
+    ctaLabel: "Køb neutral whey",
+    variant: "grocery",
+  },
+  "ms-casein": {
+    id: "ms-casein",
+    href: partnerAdsProductUrl(
+      MUSCLE_SUPPLEMENTS_BANNER_ID,
+      MUSCLE_SUPPLEMENTS_PRODUCTS.appliedCaseinVanilla
+    ),
+    label: "Applied Nutrition 100% Casein vanilje 900g",
+    merchant: "Muscle Supplements",
+    description:
+      "Kasein binder væske og giver blødere krumme end whey — muffins, kage og cheesecake-agtigt.",
+    ctaLabel: "Køb kasein",
+    variant: "grocery",
+  },
+  "ms-kollagen": {
+    id: "ms-kollagen",
+    href: partnerAdsProductUrl(
+      MUSCLE_SUPPLEMENTS_BANNER_ID,
+      MUSCLE_SUPPLEMENTS_PRODUCTS.appliedCollagenUnflavoured
+    ),
+    label: "Applied Nutrition Collagen Peptides usmagssat 300g",
+    merchant: "Muscle Supplements",
+    description:
+      "Usødet kollagen til iskaffe og latte — opløses oftere uden klumper end whey i varme.",
+    ctaLabel: "Køb kollagen",
+    variant: "grocery",
+  },
+  "ms-plant-vanilla": {
+    id: "ms-plant-vanilla",
+    href: partnerAdsProductUrl(
+      MUSCLE_SUPPLEMENTS_BANNER_ID,
+      MUSCLE_SUPPLEMENTS_PRODUCTS.allnutritionVeganVanilla
+    ),
+    label: "Allnutrition Vegansk Protein vanilje 500g",
+    merchant: "Muscle Supplements",
+    description:
+      "Planteprotein til grød, budding og brød — kompenser med ekstra fedt og væske i bagværk.",
+    ctaLabel: "Køb planteprotein",
+    variant: "grocery",
+  },
+  /** @deprecated Prefer ms-casein — beholdt for gamle MDX-links */
   "med24-casein": {
     id: "med24-casein",
     href: partnerAdsProductUrl(
-      MED24_BANNER_ID,
-      MED24_PRODUCTS.caseinCategory
+      MUSCLE_SUPPLEMENTS_BANNER_ID,
+      MUSCLE_SUPPLEMENTS_PRODUCTS.appliedCaseinVanilla
     ),
-    label: "Kasein / proteinpulver til bagning",
-    merchant: "Med24",
+    label: "Applied Nutrition 100% Casein vanilje 900g",
+    merchant: "Muscle Supplements",
     description:
-      "Kasein binder væske og giver blødere krumme end whey — skift til konkret SKU når feed lander.",
-    ctaLabel: "Se proteinpulver",
+      "Kasein binder væske og giver blødere krumme end whey — muffins, kage og cheesecake-agtigt.",
+    ctaLabel: "Køb kasein",
     variant: "grocery",
   },
+  /** @deprecated Prefer ms-kollagen — beholdt for gamle MDX-links */
   "helsebixen-kollagen": {
     id: "helsebixen-kollagen",
     href: partnerAdsProductUrl(
-      HELSEBIXEN_BANNER_ID,
-      HELSEBIXEN_PRODUCTS.kollagenCategory
+      MUSCLE_SUPPLEMENTS_BANNER_ID,
+      MUSCLE_SUPPLEMENTS_PRODUCTS.appliedCollagenUnflavoured
     ),
-    label: "Kollagen til kaffe og madlavning",
-    merchant: "Helsebixen",
+    label: "Applied Nutrition Collagen Peptides usmagssat 300g",
+    merchant: "Muscle Supplements",
     description:
-      "Kollagen opløses oftere uden klumper i varme drikke — opdater deep link når partner-SKU er klar.",
-    ctaLabel: "Se kollagen",
+      "Usødet kollagen til iskaffe og latte — opløses oftere uden klumper end whey i varme.",
+    ctaLabel: "Køb kollagen",
     variant: "grocery",
   },
   "oko-bage-alternativer": {

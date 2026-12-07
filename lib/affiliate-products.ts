@@ -107,6 +107,29 @@ export const HELSEBIXEN_PRODUCTS = {
   kollagenCategory: "https://www.helsebixen.dk/kollagen",
 } as const;
 
+/**
+ * Muscle Supplements DK — feed 117096/4337.
+ * Hero-SKU’er til Protein & Funktionelt (instock ved feed-import).
+ */
+export const MUSCLE_SUPPLEMENTS_PRODUCTS = {
+  shop: "https://musclesupplements.dk/",
+  /** Neutral whey til madlavning/bagning */
+  nutrendWheyCoreUnflavoured:
+    "https://musclesupplements.dk/product/nutrend-whey-core-unflavoured-900g-2/",
+  /** Vanilje-whey til proats, pandekager, baked oats */
+  nutrendWheyCoreVanilla:
+    "https://musclesupplements.dk/product/nutrend-whey-core-vanilla-900g/",
+  /** Kasein til muffins/kage */
+  appliedCaseinVanilla:
+    "https://musclesupplements.dk/product/applied-nutrition-100-casein-protein-vaniljecreme-900g/",
+  /** Usødet kollagen til kaffe */
+  appliedCollagenUnflavoured:
+    "https://musclesupplements.dk/product/applied-nutrition-collagen-peptides-unflavoured-300g/",
+  /** Planteprotein vanilje */
+  allnutritionVeganVanilla:
+    "https://musclesupplements.dk/product/allnutrition-vegan-protein-vanilla-500g/",
+} as const;
+
 /** Rito.dk — kun sylteglas (ikke garn/hobby-resten af sortimentet). */
 export const RITO_PRODUCTS = {
   shop: "https://rito.dk/",
@@ -281,29 +304,29 @@ export function detectSupplementLanding(
   if (plantPowder) {
     return {
       kind: "plant",
-      offerId: "oko-plantforce",
-      hint: "Planteprotein til retten — Plantforce hos Økologisk-Supermarked.",
+      offerId: "ms-plant-vanilla",
+      hint: "Planteprotein til retten — Allnutrition Vegansk Protein hos Muscle Supplements.",
     };
   }
   if (caseinPowder) {
     return {
       kind: "casein",
-      offerId: "med24-casein",
-      hint: "Kasein til bagværk — blødere krumme end whey. Se proteinpulver hos Med24.",
+      offerId: "ms-casein",
+      hint: "Kasein til bagværk — blødere krumme end whey. Applied Nutrition hos Muscle Supplements.",
     };
   }
   if (collagen) {
     return {
       kind: "collagen",
-      offerId: "helsebixen-kollagen",
-      hint: "Kollagen til kaffe og drikke — opløses oftere uden klumper. Find det hos Helsebixen.",
+      offerId: "ms-kollagen",
+      hint: "Usødet kollagen til kaffe og drikke — Applied Nutrition hos Muscle Supplements.",
     };
   }
   if (dairyPowder) {
     return {
       kind: "whey",
-      offerId: "med24-whey",
-      hint: "Proteinpulver til retten — Bodylab Whey hos Med24.",
+      offerId: "ms-whey-vanilla",
+      hint: "Whey til retten — Nutrend Whey Core vanilje hos Muscle Supplements.",
     };
   }
   if (bakingAlt) {

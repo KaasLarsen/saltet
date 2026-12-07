@@ -94,18 +94,30 @@ export const AFFILIATE_FEED_IMAGES: Record<string, string> = {
   // Med24 — feed 42807/522
   "med24-whey":
     "https://www.med24.dk/imgsrv/2025-01-28/22103722/1/bodylab-whey-100-vanilla-milkshake-400-g-85849.jpg?c=IOCAei",
-  "med24-casein":
-    "https://www.med24.dk/imgsrv/2025-01-28/22103722/1/bodylab-whey-100-vanilla-milkshake-400-g-85849.jpg?c=IOCAei",
   "med24-elektrolytter":
     "https://www.med24.dk/imgsrv/2026-02-26/26010462/1/natur-drogeriet-elektrolytter-100-ml-4161.jpg?c=Irw6rL",
+
+  // Muscle Supplements DK — feed 117096/4337
+  "ms-whey-vanilla":
+    "https://musclesupplements.dk/wp-content/uploads/2026/06/Nutrend-Whey-Core-Vanilla-900g.webp",
+  "ms-whey-neutral":
+    "https://musclesupplements.dk/wp-content/uploads/2026/06/Nutrend-Whey-Core-Unflavoured-900g.jpg",
+  "ms-casein":
+    "https://musclesupplements.dk/wp-content/uploads/2026/06/Applied-Nutrition-100-Casein-Protein-Vanilla-Cream-900g.jpg",
+  "ms-kollagen":
+    "https://musclesupplements.dk/wp-content/uploads/2026/06/Applied-Nutrition-Collagen-Peptides-Unflavoured-300g.jpg",
+  "ms-plant-vanilla":
+    "https://musclesupplements.dk/wp-content/uploads/2026/06/Allnutrition-Vegan-Protein-Vanilla-500g.jpg",
+  "med24-casein":
+    "https://musclesupplements.dk/wp-content/uploads/2026/06/Applied-Nutrition-100-Casein-Protein-Vanilla-Cream-900g.jpg",
+  "helsebixen-kollagen":
+    "https://musclesupplements.dk/wp-content/uploads/2026/06/Applied-Nutrition-Collagen-Peptides-Unflavoured-300g.jpg",
 
   // Helsebixen — feed 28715/181
   "helsebixen-mct":
     "https://cdn.helsebixen.dk/cdn-cgi/image/width=1600,format=auto/public/media/8c/45/af/1779364677/123321_p.png",
   "helsebixen-elektrolyt":
     "https://cdn.helsebixen.dk/cdn-cgi/image/width=1600,format=auto/public/media/b8/1b/15/1780519711/124731_p.png",
-  "helsebixen-kollagen":
-    "https://cdn.helsebixen.dk/cdn-cgi/image/width=1600,format=auto/public/media/8c/45/af/1779364677/123321_p.png",
 
   // Øko — bage-alternativer (genbrug mel-thumb indtil feed-SKU)
   "oko-bage-alternativer":
