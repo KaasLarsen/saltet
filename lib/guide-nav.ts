@@ -120,6 +120,30 @@ export const GUIDE_NAV = [
   { slug: "sylte-hoest", name: "Sylte-høst" },
   { slug: "mortensaften", name: "Mortensaften" },
   { slug: "aebler-i-saeson", name: "Æbler i sæson" },
+  {
+    slug: "flaeskesteg-sous-vide-airfryer",
+    name: "Flæskesteg SV + airfryer",
+  },
+  {
+    slug: "and-og-flaeskesteg-sous-vide-airfryer",
+    name: "And + flæskesteg SV/AF",
+  },
+  { slug: "sous-vide-julefrokost", name: "Sous vide julefrokost" },
+  { slug: "julemiddag-i-airfryer", name: "Julemiddag i airfryer" },
+  {
+    slug: "genopvarmning-julemad-airfryer",
+    name: "Genopvarm julemad i AF",
+  },
+  {
+    slug: "airfryer-stoerrelsesguide-julemad",
+    name: "AF-størrelse julemad",
+  },
+  { slug: "sovs-af-sous-vide-posesaft", name: "Sovs af posesaft" },
+  { slug: "optoening-frossen-juleand", name: "Optø frossen juleand" },
+  {
+    slug: "julemad-paa-grill-rotisseri",
+    name: "Julemad på grill",
+  },
 ] as const;
 
 export type GuideNavSlug = (typeof GUIDE_NAV)[number]["slug"];
@@ -2009,6 +2033,129 @@ export const GUIDE_LINKS: {
       "pande/medister-groenkaal-aeble",
       "sylte/aeblechutney",
       "sylte/syltede-aebler-kanel",
+    ],
+  },
+  {
+    slug: "flaeskesteg-sous-vide-airfryer",
+    title: "Flæskesteg i sous vide med sprød svær i airfryer",
+    description:
+      "Saftigt kamsteg fra vandbadet, fejlfri knasende svær i airfryer — uden at udtørre stegen.",
+    recipes: [
+      "sous-vide/flaeskesteg-sous-vide",
+      "airfryer/flaeskesteg",
+      "ovn/gammeldags-flaeskesteg-sproede-svaer",
+      "pande/flaeskestegssovs",
+      "airfryer/flaeskesvaer-raa-svinehud",
+    ],
+  },
+  {
+    slug: "and-og-flaeskesteg-sous-vide-airfryer",
+    title: "And og flæskesteg samtidig med sous vide og airfryer",
+    description:
+      "Aflast ovnen: and eller flæskesteg i vandbad, finish og tilbehør i airfryer.",
+    recipes: [
+      "sous-vide/hel-and-sous-vide",
+      "sous-vide/flaeskesteg-sous-vide",
+      "airfryer/andesteg-airfryer",
+      "airfryer/flaeskesteg",
+      "airfryer/brunede-kartofler-airfryer",
+      "airfryer/roedkaal-airfryer",
+      "pande/flaeskestegssovs",
+      "dips/andesovs",
+    ],
+  },
+  {
+    slug: "sous-vide-julefrokost",
+    title: "Sous vide til julefrokosten: sylte, rullepølse og andelår",
+    description:
+      "Prep-guide — tunge udskæringer i vandbad dage i forvejen, brun af før servering.",
+    recipes: [
+      "palaeg/julesylte",
+      "sous-vide/rullepoelse-sous-vide",
+      "sous-vide/andelaar-sous-vide",
+      "sous-vide/andebryst-sous-vide",
+      "palaeg/leverpostej",
+      "palaeg/sildesalat",
+    ],
+  },
+  {
+    slug: "julemiddag-i-airfryer",
+    title: "Komplet julemiddag i airfryer: tidsplan og kurve-logistik",
+    description:
+      "Køreplan til and, brunede og rødkål i airfryer — enkeltkurv og dobbeltskuffe.",
+    recipes: [
+      "airfryer/andesteg-airfryer",
+      "airfryer/flaeskesteg",
+      "airfryer/brunede-kartofler-airfryer",
+      "airfryer/roedkaal-airfryer",
+      "airfryer/medisterpoelser-airfryer",
+      "dips/andesovs",
+    ],
+  },
+  {
+    slug: "genopvarmning-julemad-airfryer",
+    title: "Sådan varmer du julemaden op i airfryer",
+    description:
+      "1. juledag: temperaturer til and, flæskesteg, medister og æbleskiver uden tør bryst.",
+    recipes: [
+      "airfryer/andesteg-airfryer",
+      "airfryer/flaeskesteg",
+      "airfryer/medisterpoelser-airfryer",
+      "airfryer/aebleskiver-airfryer",
+      "airfryer/brunede-kartofler-airfryer",
+      "pande/flaeskestegssovs",
+    ],
+  },
+  {
+    slug: "airfryer-stoerrelsesguide-julemad",
+    title: "Størrelsesguide: julemad i airfryer",
+    description:
+      "Liter, and 3 kg, flæskesteg 2 kg og fad brunede — hvornår kurven er for lille.",
+    recipes: [
+      "airfryer/andesteg-airfryer",
+      "airfryer/flaeskesteg",
+      "airfryer/brunede-kartofler-airfryer",
+      "ovn/sproedstegt-andesteg-aebler-svesker",
+      "ovn/gammeldags-flaeskesteg-sproede-svaer",
+    ],
+  },
+  {
+    slug: "sovs-af-sous-vide-posesaft",
+    title: "Sovs på posesaft fra sous vide (and og flæskesteg)",
+    description:
+      "Skum fedt, reducer skyen, undgå salt og skilt sovs fra vakuumposen.",
+    recipes: [
+      "sous-vide/hel-and-sous-vide",
+      "sous-vide/flaeskesteg-sous-vide",
+      "pande/flaeskestegssovs",
+      "dips/andesovs",
+      "dips/andesky",
+    ],
+  },
+  {
+    slug: "optoening-frossen-juleand",
+    title: "Optøning af frossen juleand",
+    description:
+      "Døgn i køleskab for 3–3,5 kg and plus nødplan med koldt vand eller sous vide.",
+    recipes: [
+      "ovn/sproedstegt-andesteg-aebler-svesker",
+      "airfryer/andesteg-airfryer",
+      "sous-vide/hel-and-sous-vide",
+      "grill/andesteg-paa-grill",
+    ],
+  },
+  {
+    slug: "julemad-paa-grill-rotisseri",
+    title: "Julemad på grill og rotisseri",
+    description:
+      "Vinterguide: and eller flæskesteg på gas-/kuglegrill — zoner, vind og kernetemp.",
+    recipes: [
+      "grill/andesteg-paa-grill",
+      "grill/and-rotisseri",
+      "grill/flaeskesteg-rotisseri",
+      "grill/flaeskesteg-paa-grill",
+      "grill/julegaas-rotisseri",
+      "ovn/gammeldags-flaeskesteg-sproede-svaer",
     ],
   },
 ];
