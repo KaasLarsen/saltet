@@ -92,8 +92,10 @@ export const GUIDE_NAV = [
   { slug: "julemenu-sammensaetning", name: "Julemenu" },
   { slug: "juleaften-tidsplan", name: "Juleaften-tidsplan" },
   { slug: "julemiddag-prep", name: "Julemiddag-prep" },
+  { slug: "roedvin-til-juleaften", name: "Rødvin til juleaften" },
   { slug: "nytaarsaften-tidsplan", name: "Nytårsaften-tidsplan" },
   { slug: "nytaarsmiddag-prep", name: "Nytårsmiddag-prep" },
+  { slug: "champagne-til-nytaarsaften", name: "Champagne til nytår" },
   { slug: "en-ovn-to-stege-juleaften", name: "Én ovn, to stege" },
   { slug: "kolde-salater-julebordet", name: "Kolde julesalater" },
   { slug: "danske-klassikere-guide", name: "Danske klassikere" },
@@ -1385,6 +1387,24 @@ export const GUIDE_LINKS: {
     ],
   },
   {
+    slug: "roedvin-til-juleaften",
+    title: "Rødvin til juleaften — vælg flaske til and og flæskesteg",
+    description:
+      "Praktisk rødvin til juleaften: flæskesteg, and, én flaske til begge, budget og servering.",
+    recipes: [
+      "ovn/gammeldags-flaeskesteg-sproede-svaer",
+      "airfryer/flaeskesteg",
+      "ovn/sproedstegt-andesteg-aebler-svesker",
+      "airfryer/andesteg-airfryer",
+      "dips/andesovs",
+      "dips/andesky",
+      "dips/roedvinssauce",
+      "pande/flaeskestegssovs",
+      "sylte/klassisk-roedkaal-andefedt",
+      "gryde/hjemmelavet-roedkaal",
+    ],
+  },
+  {
     slug: "nytaarsaften-tidsplan",
     title: "Nytårsaften uden panik: Tidsplan time for time (30.–31. december)",
     description:
@@ -1427,6 +1447,26 @@ export const GUIDE_LINKS: {
       "ovn/kransekagetarn",
       "ovn/butterdejssnacks-nytaar",
       "gryde/fransk-75",
+    ],
+  },
+  {
+    slug: "champagne-til-nytaarsaften",
+    title: "Champagne til nytårsaften — vælg bobler til midnat og middagen",
+    description:
+      "Champagne, cava, crémant eller prosecco til forret, mørbrad, torsk og midnatsskålen.",
+    recipes: [
+      "gryde/fransk-75",
+      "ovn/champagnebombe",
+      "gryde/hummerbisque",
+      "palaeg/rejecocktail-klassisk",
+      "ovn/helstegt-oksemoerbrad",
+      "sous-vide/oksemoerbrad-sous-vide",
+      "gryde/torsk-sennepssauce",
+      "ovn/bagt-torsk-sennep-bacon",
+      "ovn/butterdejssnacks-nytaar",
+      "ovn/kransekagetarn",
+      "dips/champagnesauce",
+      "dips/champagne-vinaigrette",
     ],
   },
   {
