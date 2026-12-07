@@ -148,7 +148,7 @@ export function SearchForm({
       <label htmlFor="recipe-search" className="sr-only">
         Søg efter opskrift, guide eller grej
       </label>
-      <div ref={wrapRef} className="relative w-full">
+      <div ref={wrapRef} className="relative z-30 w-full">
         <div
           className={`flex overflow-hidden rounded-2xl border-2 ${
             isHero
@@ -199,7 +199,7 @@ export function SearchForm({
           <ul
             id={listId}
             role="listbox"
-            className={`absolute left-0 right-0 z-20 mt-2 overflow-hidden rounded-2xl border-2 ${
+            className={`absolute left-0 right-0 z-40 mt-2 overflow-hidden rounded-2xl border-2 ${
               isHero
                 ? "border-bone/40 bg-iron/95 shadow-[4px_4px_0_0_rgba(212,255,0,0.55)]"
                 : "border-bone/25 bg-ash shadow-[3px_3px_0_0_rgba(255,92,57,0.4)]"
