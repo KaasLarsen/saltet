@@ -11,12 +11,12 @@ const GUIDE_CARDS = [
   {
     href: "/grej/maelkeskummer-mikroskum",
     title: "Mælkeskummer & mikroskum",
-    hint: "Teknik og grej til latte, dirty chai og iskaffe med ordentlig skum.",
+    hint: "Teknik til saltet latte, dirty chai og matcha — mikroskum under 65 °C.",
   },
   {
     href: "/opskrifter/drikke",
     title: "Alle drikke",
-    hint: "Kaffe, gløgg, shakes og cocktails samlet under metoden Drikke.",
+    hint: "Shakerato, espresso tonic, sirup, gløgg og cocktails under metoden Drikke.",
   },
 ] as const;
 
