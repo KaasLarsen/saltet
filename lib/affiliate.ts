@@ -7,7 +7,6 @@ import {
   HOMESHOP_PRODUCTS,
   KITCHENONE_PRODUCTS,
   BOLIGCENTER_PRODUCTS,
-  KOEGE_PRODUCTS,
   MATCHACHA_PRODUCTS,
   MED24_PRODUCTS,
   MUSCLE_SUPPLEMENTS_PRODUCTS,
@@ -38,7 +37,6 @@ import {
   HELSEBIXEN_BANNER_ID,
   HOMESHOP_BANNER_ID,
   KITCHENONE_BANNER_ID,
-  KOEGE_BANNER_ID,
   MATCHACHA_BANNER_ID,
   MED24_BANNER_ID,
   MUSCLE_SUPPLEMENTS_BANNER_ID,
@@ -1914,97 +1912,6 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
     ctaLabel: "Søg priser",
     variant: "grej",
     grejSlugs: ["maelkeskummer-mikroskum"],
-  },
-
-  // --- Kaffe: Køge Kafferisteri (bønner + Hario/Aeropress) ---
-  "koege-finest-selection": {
-    id: "koege-finest-selection",
-    href: partnerAdsProductUrl(
-      KOEGE_BANNER_ID,
-      KOEGE_PRODUCTS.finestSelection4pak
-    ),
-    label: "Finest Selection 4-pak",
-    merchant: "Køge Kafferisteri",
-    description:
-      "Fire single origins i én smagepakke — til gæsterne efter grill, eller til kaffe-rubben.",
-    ctaLabel: "Se smagepakken",
-    variant: "grocery",
-    grejSlugs: ["espresso-vs-moccamaster", "maelkeskummer-mikroskum"],
-  },
-  "koege-essential-roast": {
-    id: "koege-essential-roast",
-    href: partnerAdsProductUrl(
-      KOEGE_BANNER_ID,
-      KOEGE_PRODUCTS.essentialTheRoast
-    ),
-    label: "Essential Coffee — The Roast",
-    merchant: "Køge Kafferisteri",
-    description:
-      "Hverdagsristning fra Køge — klar til filterkanden, når risten er ryddet.",
-    ctaLabel: "Køb The Roast",
-    variant: "grocery",
-    grejSlugs: ["espresso-vs-moccamaster"],
-  },
-  "koege-espresso-oeko": {
-    id: "koege-espresso-oeko",
-    href: partnerAdsProductUrl(KOEGE_BANNER_ID, KOEGE_PRODUCTS.espressoOeko),
-    label: "Espresso — økologisk",
-    merchant: "Køge Kafferisteri",
-    description:
-      "Finmalet til rub og shots — mørk rist uden sukkerkaffe. Til brisket, steaks og affogato.",
-    ctaLabel: "Køb espresso",
-    variant: "grocery",
-    grejSlugs: ["espresso-vs-moccamaster", "maelkeskummer-mikroskum"],
-  },
-  "koege-aeropress": {
-    id: "koege-aeropress",
-    href: partnerAdsProductUrl(KOEGE_BANNER_ID, KOEGE_PRODUCTS.aeropress),
-    label: "Aeropress sæt",
-    merchant: "Køge Kafferisteri",
-    description:
-      "Én kop, lidt opvask — filterkaffe uden Moccamaster-kanden, når I er få ved bordet.",
-    ctaLabel: "Se Aeropress",
-    variant: "grej",
-    grejSlugs: ["espresso-vs-moccamaster"],
-  },
-  "koege-hario-dripper": {
-    id: "koege-hario-dripper",
-    href: partnerAdsProductUrl(
-      KOEGE_BANNER_ID,
-      KOEGE_PRODUCTS.harioDripperHvid
-    ),
-    label: "Hario V60 dripper — hvid keramik",
-    merchant: "Køge Kafferisteri",
-    description:
-      "Manuel filter til 1–2 kopper. Klarhed uden espresso-setup — til dig, ikke til ti gæster.",
-    ctaLabel: "Se Hario-dripper",
-    variant: "grej",
-    grejSlugs: ["espresso-vs-moccamaster"],
-  },
-  "koege-hario-bryggekit": {
-    id: "koege-hario-bryggekit",
-    href: partnerAdsProductUrl(KOEGE_BANNER_ID, KOEGE_PRODUCTS.harioBryggekit),
-    label: "Hario V60 bryggekit i glas",
-    merchant: "Køge Kafferisteri",
-    description:
-      "Dripper, kande og filtre i ét sæt — startpakke til filter uden barista-kursus.",
-    ctaLabel: "Se bryggekit",
-    variant: "grej",
-    grejSlugs: ["espresso-vs-moccamaster"],
-  },
-  "koege-hario-kvaern": {
-    id: "koege-hario-kvaern",
-    href: partnerAdsProductUrl(
-      KOEGE_BANNER_ID,
-      KOEGE_PRODUCTS.harioKvaernCompact
-    ),
-    label: "Hario Compact elektrisk kaffekværn",
-    merchant: "Køge Kafferisteri",
-    description:
-      "Friskmalet til filter og Aeropress — kværnen er halvdelen af smagen, maskinen den anden.",
-    ctaLabel: "Se kværnen",
-    variant: "grej",
-    grejSlugs: ["espresso-vs-moccamaster"],
   },
 
   // --- Freehand Coffee Club (1 kg bønner) ---

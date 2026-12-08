@@ -11,7 +11,7 @@ import { SearchForm } from "@/components/SearchForm";
 import { SeasonalProduceTeaser } from "@/components/SeasonalProduceTeaser";
 import { getAllGrej } from "@/lib/grej";
 import { getAllGuides } from "@/lib/guides";
-import { barsetBanner, koegeBanner, oaterBanner } from "@/lib/partners";
+import { barsetBanner, oaterBanner } from "@/lib/partners";
 import { getFeaturedRecipes, toRecipeListItem } from "@/lib/recipes";
 import { getCurrentSeason } from "@/lib/season-nav";
 import { getSeason, getSeasonRecipesForHome } from "@/lib/seasons";
@@ -183,8 +183,6 @@ export default function HomePage() {
           </CardCarousel>
         </section>
       ) : null}
-
-      <PartnerBanner banner={koegeBanner} />
 
       <PartnerBanner banner={barsetBanner} />
 

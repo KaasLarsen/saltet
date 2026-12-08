@@ -80,12 +80,6 @@ export const PARTNER_ADS_FEEDS: readonly PartnerAdsFeed[] = [
     merchant: "Med24",
   },
   {
-    id: "koege-kafferisteri",
-    bannerId: "79640",
-    feedId: "1878",
-    merchant: "Køge Kafferisteri",
-  },
-  {
     id: "freehand-coffee",
     bannerId: "106500",
     feedId: "3312",

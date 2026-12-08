@@ -128,22 +128,6 @@ export const AFFILIATE_FEED_IMAGES: Record<string, string> = {
   "oko-bage-alternativer":
     "https://www.okologisk-supermarked.dk/images/produkter/10603.jpg",
 
-  // Køge Kafferisteri — feed 79640/1878
-  "koege-finest-selection":
-    "https://koegekafferisteri.dk/wp-content/uploads/2026/11/kaffepakke-37637-14f83e9df20c.jpg",
-  "koege-essential-roast":
-    "https://koegekafferisteri.dk/wp-content/uploads/2025/01/ESSENTIAL-COFFEE- - -The-Roast.png",
-  "koege-espresso-oeko":
-    "https://koegekafferisteri.dk/wp-content/uploads/2025/04/espresso-oekologisk-kaffe.webp",
-  "koege-aeropress":
-    "https://koegekafferisteri.dk/wp-content/uploads/2020/07/microfiltrering-aeropress-kaffe-koege.png",
-  "koege-hario-dripper":
-    "https://koegekafferisteri.dk/wp-content/uploads/2024/11/hario_250022_v60-dripper_white_ceramic-02_large.png",
-  "koege-hario-bryggekit":
-    "https://koegekafferisteri.dk/wp-content/uploads/2018/08/Hario_250213_Craft-Coffee-Maker-Kit_02.png",
-  "koege-hario-kvaern":
-    "https://koegekafferisteri.dk/wp-content/uploads/2026/05/evcn-8.jpg",
-
   // Freehand Coffee Club — feed 106500/3312
   "freehand-buono":
     "https://cdn.shopify.com/s/files/1/0775/6765/6264/files/freehandbuonokaffebonner.webp?v=1775647250",

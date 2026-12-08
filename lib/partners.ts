@@ -102,14 +102,6 @@ export const MED24_SHOP_URL = "https://www.med24.dk/";
 export const MUSCLE_SUPPLEMENTS_BANNER_ID = "117096";
 export const MUSCLE_SUPPLEMENTS_SHOP_URL = "https://musclesupplements.dk/";
 
-/**
- * Køge Kafferisteri — bønner + Hario/Aeropress.
- * Feed: bannerid=79640 feedid=1878. Display-banner: 79633.
- */
-export const KOEGE_BANNER_ID = "79640";
-export const KOEGE_DISPLAY_BANNER_ID = "79633";
-export const KOEGE_SHOP_URL = "https://koegekafferisteri.dk/";
-
 /** Freehand Coffee Club — 1 kg bønner/filter (feed 106500/3312) */
 export const FREEHAND_BANNER_ID = "106500";
 export const FREEHAND_SHOP_URL = "https://freehandcoffeeclub.dk/";
@@ -172,13 +164,6 @@ export const hellofreshBanner: PartnerBannerConfig = {
   alt: "HelloFresh — måltidskasse med friske råvarer og opskrift",
 };
 
-/** Køge Kafferisteri — display-banner (79633) */
-export const koegeBanner: PartnerBannerConfig = {
-  href: `https://www.partner-ads.com/dk/klikbanner.php?partnerid=${PARTNER_ADS_PARTNER_ID}&bannerid=${KOEGE_DISPLAY_BANNER_ID}`,
-  imgSrc: `https://www.partner-ads.com/dk/visbanner.php?partnerid=${PARTNER_ADS_PARTNER_ID}&bannerid=${KOEGE_DISPLAY_BANNER_ID}`,
-  alt: "Køge Kafferisteri — hele Danmarks mikroristeri. Friskristet i Køge",
-};
-
 /** DH Wines — display-banner (108310), lokal creative */
 export const dhWinesBanner: PartnerBannerConfig = {
   href: `https://www.partner-ads.com/dk/klikbanner.php?partnerid=${PARTNER_ADS_PARTNER_ID}&bannerid=${DH_WINES_DISPLAY_BANNER_ID}`,
@@ -210,7 +195,6 @@ export const PARTNER_BANNERS: Record<string, PartnerBannerConfig> = {
   betterfeast: betterfeastBanner,
   "betterfeast-alt": betterfeastBannerAlt,
   hellofresh: hellofreshBanner,
-  koege: koegeBanner,
   "dh-wines": dhWinesBanner,
   winther: wintherBanner,
   sablen: sablenBanner,
