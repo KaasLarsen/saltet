@@ -651,7 +651,7 @@ export function Header() {
             sectionOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"
           } transition-[grid-template-rows] duration-300 ease-out`}
         >
-          <ul className="overflow-hidden">
+          <ul className={sectionOpen ? "min-h-0" : "overflow-hidden"}>
             {allChild ? (
               <li>
                 {renderMobileChildLink(
@@ -698,7 +698,11 @@ export function Header() {
                           groupOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"
                         } transition-[grid-template-rows] duration-300 ease-out`}
                       >
-                        <ul className="overflow-hidden pl-1">
+                        <ul
+                          className={
+                            groupOpen ? "min-h-0 pl-1" : "overflow-hidden pl-1"
+                          }
+                        >
                           {group.hubHref && group.hubLabel ? (
                             <li>
                               {renderMobileChildLink(
@@ -758,7 +762,7 @@ export function Header() {
 
   return (
     <header
-      className={`relative isolate z-50 flex flex-col border-b-2 border-bone/15 ${
+      className={`isolate z-50 flex flex-col border-b-2 border-bone/15 ${
         open
           ? "fixed inset-0 bg-iron md:sticky md:inset-auto md:top-0 md:bg-iron/95 md:backdrop-blur-sm"
           : "sticky top-0 bg-iron/95 backdrop-blur-sm"
