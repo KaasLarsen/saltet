@@ -61,6 +61,8 @@ export const TOPIC_NAV: readonly TopicNavItem[] = [
       "latte",
       "shakerato",
       "sirup",
+      "irish-coffee",
+      "french-press",
     ],
   },
   {

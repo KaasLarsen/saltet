@@ -16,7 +16,7 @@ const GUIDE_CARDS = [
   {
     href: "/opskrifter/drikke",
     title: "Alle drikke",
-    hint: "Shakerato, espresso tonic, sirup, gløgg og cocktails under metoden Drikke.",
+    hint: "Filter med salt, Irish coffee, shakerato og cold brew under metoden Drikke.",
   },
 ] as const;
 
