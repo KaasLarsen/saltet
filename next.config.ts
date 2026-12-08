@@ -82,6 +82,20 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       ...topicRedirects,
+      // Drikke flyttet fra gryde/sous-vide til /opskrifter/drikke
+      ...[
+        ["gryde", "gloegg"],
+        ["gryde", "hvid-gloegg"],
+        ["gryde", "iskaffe-kollagen-vaniljeprotein"],
+        ["gryde", "kir-royal"],
+        ["gryde", "fransk-75"],
+        ["gryde", "spansk-hot-chocolate"],
+        ["sous-vide", "koldbryg-kaffe-sous-vide"],
+      ].map(([fromCat, slug]) => ({
+        source: `/opskrifter/${fromCat}/${slug}`,
+        destination: `/opskrifter/drikke/${slug}`,
+        permanent: true,
+      })),
       // Produktanmeldelser flyttet fra /grej til /anmeldelser
       ...[
         "ninja-flexdrawer-af500",

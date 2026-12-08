@@ -222,6 +222,14 @@ export const MATCHACHA_PRODUCTS = {
     "https://matchacha.dk/products/begynder-matcha-saet?variant=57929674326348",
 } as const;
 
+/** Kaffekoncept — bønner/kontorkaffe (feed 114884/4098) */
+export const KAFFE_KONCEPT_PRODUCTS = {
+  shop: "https://kaffekoncept.dk/",
+  kaffe80GourmetHb: "https://kaffekoncept.dk/kaffe-80-gourmet-hb",
+  kaffe80GourmetEspresso: "https://kaffekoncept.dk/kaffe-80-gourmet-hb-espresso",
+  italianoDark: "https://kaffekoncept.dk/italiano-dark",
+} as const;
+
 /** Boligcenter.dk — kogegrej */
 export const BOLIGCENTER_PRODUCTS = {
   shop: "https://www.boligcenter.dk/",

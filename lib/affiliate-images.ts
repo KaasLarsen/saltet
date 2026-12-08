@@ -143,4 +143,22 @@ export const AFFILIATE_FEED_IMAGES: Record<string, string> = {
     "https://cdn.shopify.com/s/files/1/0634/4851/4787/files/50g_matcha_fra_matchacha.jpg?v=1764080859",
   "matchacha-begynder-saet":
     "https://cdn.shopify.com/s/files/1/0634/4851/4787/files/begyndersaet_matcha_0c7c9601-2254-4cda-80c4-582991b11738.jpg?v=1764075575",
+
+  // Kaffekoncept — feed 114884/4098
+  "kaffekoncept-shop":
+    "https://kaffekoncept.dk/media/catalog/product/8/0/80_1000.png",
+  "kaffekoncept-80-gourmet":
+    "https://kaffekoncept.dk/media/catalog/product/8/0/80_1000.png",
+  "kaffekoncept-80-espresso":
+    "https://kaffekoncept.dk/media/catalog/product/8/0/80_esp.png",
+
+  // Kaffepro — Adtraction feed pfid=2557
+  kaffepro:
+    "https://cdn.shopify.com/s/files/1/0273/6491/7331/files/KaffeproGoldenHarvest-1kgKaffebonner.jpg?v=1732117091",
+  "kaffepro-golden-harvest":
+    "https://cdn.shopify.com/s/files/1/0273/6491/7331/files/KaffeproGoldenHarvest-1kgKaffebonner.jpg?v=1732117091",
+  "kaffepro-morning-bloom":
+    "https://cdn.shopify.com/s/files/1/0273/6491/7331/files/KaffeproMorningBloom-1kgKaffebonner.jpg?v=1732117244",
+  "kaffepro-nordic-dawn":
+    "https://cdn.shopify.com/s/files/1/0273/6491/7331/files/Kaffepro_Nordic_Dusk_-_500g_Kaffebonner_side.jpg?v=1792506940",
 };

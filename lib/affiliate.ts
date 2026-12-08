@@ -13,6 +13,7 @@ import {
   OKO_PRODUCTS,
   PROSHOP_PRODUCTS,
   RITO_PRODUCTS,
+  KAFFE_KONCEPT_PRODUCTS,
   WINTHER_PRODUCTS,
   SABLEN_PRODUCTS,
   detectGroceryLanding,
@@ -36,6 +37,9 @@ import {
   HELLOFRESH_TRACKING,
   HELSEBIXEN_BANNER_ID,
   HOMESHOP_BANNER_ID,
+  KAFFE_KONCEPT_BANNER_ID,
+  KAFFE_KONCEPT_SHOP_URL,
+  KAFFEPRO_TRACKING,
   KITCHENONE_BANNER_ID,
   MATCHACHA_BANNER_ID,
   MED24_BANNER_ID,
@@ -1986,6 +1990,93 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
       "Matcha, bambuspiskeris og ske — klar til at røre i grøden uden at købe tre ting.",
     ctaLabel: "Se begynder-sæt",
     variant: "grocery",
+  },
+
+  // --- Kaffekoncept (Partner-ads feed 114884/4098) ---
+  "kaffekoncept-shop": {
+    id: "kaffekoncept-shop",
+    href: partnerAdsProductUrl(
+      KAFFE_KONCEPT_BANNER_ID,
+      KAFFE_KONCEPT_SHOP_URL
+    ),
+    label: "Kaffekoncept — kaffe & maskiner",
+    merchant: "Kaffekoncept",
+    description:
+      "Bønner, kontorkaffe og maskiner — fra hverdagsfilter til erhverv.",
+    ctaLabel: "Se Kaffekoncept",
+    variant: "grocery",
+    grejSlugs: ["espresso-vs-moccamaster"],
+  },
+  "kaffekoncept-80-gourmet": {
+    id: "kaffekoncept-80-gourmet",
+    href: partnerAdsProductUrl(
+      KAFFE_KONCEPT_BANNER_ID,
+      KAFFE_KONCEPT_PRODUCTS.kaffe80GourmetHb
+    ),
+    label: "Kaffe 80 Gourmet HB",
+    merchant: "Kaffekoncept",
+    description: "Hele bønner til filter og kande — kontorklassiker med kant.",
+    ctaLabel: "Køb Gourmet HB",
+    variant: "grocery",
+    grejSlugs: ["espresso-vs-moccamaster"],
+  },
+  "kaffekoncept-80-espresso": {
+    id: "kaffekoncept-80-espresso",
+    href: partnerAdsProductUrl(
+      KAFFE_KONCEPT_BANNER_ID,
+      KAFFE_KONCEPT_PRODUCTS.kaffe80GourmetEspresso
+    ),
+    label: "Kaffe 80 Gourmet Espresso",
+    merchant: "Kaffekoncept",
+    description: "Espresso-ristning til shots, tonic og dirty chai.",
+    ctaLabel: "Køb Espresso HB",
+    variant: "grocery",
+    grejSlugs: ["espresso-vs-moccamaster", "maelkeskummer-mikroskum"],
+  },
+
+  // --- Kaffepro (Adtraction) ---
+  kaffepro: {
+    id: "kaffepro",
+    href: KAFFEPRO_TRACKING.shop,
+    label: "Kaffepro — kaffebønner",
+    merchant: "Kaffepro",
+    description:
+      "Danske ristninger til filter, espresso og cold brew — start i shoppen.",
+    ctaLabel: "Se Kaffepro",
+    variant: "grocery",
+    grejSlugs: ["espresso-vs-moccamaster"],
+  },
+  "kaffepro-golden-harvest": {
+    id: "kaffepro-golden-harvest",
+    href: KAFFEPRO_TRACKING.goldenHarvest1kg,
+    label: "Kaffepro Golden Harvest — 1 kg",
+    merchant: "Kaffepro",
+    description:
+      "Afbalanceret Arabica med kakao og appelsin — 1 kg til filter og mælkedrikke.",
+    ctaLabel: "Køb Golden Harvest 1 kg",
+    variant: "grocery",
+    grejSlugs: ["espresso-vs-moccamaster"],
+  },
+  "kaffepro-morning-bloom": {
+    id: "kaffepro-morning-bloom",
+    href: KAFFEPRO_TRACKING.morningBloom1kg,
+    label: "Kaffepro Morning Bloom — 1 kg",
+    merchant: "Kaffepro",
+    description: "Lysere morgenristning til filterkaffe og cold brew.",
+    ctaLabel: "Køb Morning Bloom 1 kg",
+    variant: "grocery",
+    grejSlugs: ["espresso-vs-moccamaster"],
+  },
+  "kaffepro-nordic-dawn": {
+    id: "kaffepro-nordic-dawn",
+    href: KAFFEPRO_TRACKING.nordicDawn500g,
+    label: "Kaffepro Nordic Dawn — 500 g",
+    merchant: "Kaffepro",
+    description:
+      "Mørkere ristning med kakao og karamel — til espresso, bulletproof og tonic.",
+    ctaLabel: "Køb Nordic Dawn 500 g",
+    variant: "grocery",
+    grejSlugs: ["espresso-vs-moccamaster"],
   },
 
   // --- Måltidskasser (Adtraction) ---

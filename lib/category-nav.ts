@@ -11,6 +11,7 @@ export const CATEGORY_NAV = [
   { slug: "ovn", name: "Ovn" },
   { slug: "sylte", name: "Sylte" },
   { slug: "dips", name: "Dips" },
+  { slug: "drikke", name: "Drikke" },
   { slug: "sous-vide", name: "Sous Vide" },
   { slug: "trykkoger", name: "Trykkoger" },
   { slug: "dehydrator", name: "Dehydrator" },

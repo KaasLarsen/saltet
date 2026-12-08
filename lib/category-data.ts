@@ -73,6 +73,13 @@ export const categories: Category[] = [
     headline: "Dips & saucer",
   },
   {
+    slug: "drikke",
+    name: "Drikke",
+    description:
+      "Kaffe, gløgg, shakes og cocktails med fokus på temperatur, udtræk og grej — ikke café-menu, men teknik med kant.",
+    headline: "Drikkeopskrifter",
+  },
+  {
     slug: "sous-vide",
     name: "Sous Vide",
     description:

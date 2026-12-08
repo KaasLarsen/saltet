@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CategoryFilters } from "@/components/CategoryFilters";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { KaffeHubModule } from "@/components/KaffeHubModule";
 import { ProteinHubModule } from "@/components/ProteinHubModule";
 import { buildTopicMetadata } from "@/lib/seo";
 import { toRecipeListItem } from "@/lib/recipes";
@@ -54,6 +55,7 @@ export default async function TopicPage({ params }: TopicPageProps) {
       </p>
 
       {topic.slug === "protein" ? <ProteinHubModule /> : null}
+      {topic.slug === "kaffe" ? <KaffeHubModule /> : null}
 
       <CategoryFilters
         recipes={recipes}

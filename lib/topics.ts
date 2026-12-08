@@ -33,6 +33,13 @@ export const topics: Topic[] = [
       "Dessert, is og chokolade — sødt til sidst, uanset om du bager, steger eller køler ned.",
   },
   {
+    slug: "kaffe",
+    name: "Kaffe",
+    headline: "Kaffeopskrifter",
+    description:
+      "Kaffe med kant — koldbryg, espresso tonic, bulletproof og iskaffe. Fokus på temperatur, kværn, udtræk og grej, ikke café-menu.",
+  },
+  {
     slug: "mad-med-kaffe",
     name: "Mad med kaffe",
     headline: "Opskrifter med kaffe",

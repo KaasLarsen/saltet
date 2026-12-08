@@ -143,6 +143,12 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "termokande-til-mad",
     "roegpistol-smoking-gun",
   ],
+  drikke: [
+    "espresso-vs-moccamaster",
+    "maelkeskummer-mikroskum",
+    "termokande-til-mad",
+    "koekkenvaegt-vs-maalebaeger",
+  ],
   pande: [
     "belaegning-teflon-keramik-staal",
     "kobbergryder",

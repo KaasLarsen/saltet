@@ -1426,7 +1426,7 @@ export const GUIDE_LINKS: {
       "ovn/kransekagetarn",
       "ovn/champagnebombe",
       "pande/romfromage",
-      "gryde/fransk-75",
+      "drikke/fransk-75",
       "ovn/butterdejssnacks-nytaar",
     ],
   },
@@ -1449,7 +1449,7 @@ export const GUIDE_LINKS: {
       "pande/romfromage",
       "ovn/kransekagetarn",
       "ovn/butterdejssnacks-nytaar",
-      "gryde/fransk-75",
+      "drikke/fransk-75",
     ],
   },
   {
@@ -1458,7 +1458,7 @@ export const GUIDE_LINKS: {
     description:
       "Champagne, cava, crémant eller prosecco til forret, mørbrad, torsk og midnatsskålen.",
     recipes: [
-      "gryde/fransk-75",
+      "drikke/fransk-75",
       "ovn/champagnebombe",
       "gryde/hummerbisque",
       "palaeg/rejecocktail-klassisk",
@@ -1660,7 +1660,7 @@ export const GUIDE_LINKS: {
       "gryde/proats-protein-havregroed",
       "airfryer/baked-oats-protein-airfryer",
       "pande/proteinpandekager-hytteost",
-      "gryde/iskaffe-kollagen-vaniljeprotein",
+      "drikke/iskaffe-kollagen-vaniljeprotein",
       "ovn/kasein-chokoladekage-boenne",
       "sous-vide/protein-cheesecake-patentglas",
     ],

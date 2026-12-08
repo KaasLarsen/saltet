@@ -46,11 +46,26 @@ export const TOPIC_NAV: readonly TopicNavItem[] = [
     matchTagSlugs: ["dessert", "is", "chokolade"],
   },
   {
-    slug: "mad-med-kaffe",
-    name: "Mad med kaffe",
+    slug: "kaffe",
+    name: "Kaffe",
     matchTagSlugs: [
       "kaffe",
       "espresso",
+      "koldbryg",
+      "iskaffe",
+      "cold-brew",
+      "bulletproof",
+      "dirty-chai",
+      "espresso-tonic",
+      "filterkaffe",
+      "latte",
+    ],
+  },
+  {
+    slug: "mad-med-kaffe",
+    name: "Mad med kaffe",
+    matchTagSlugs: [
+      "mad-med-kaffe",
       "affogato",
       "tiramisu",
       "coffee-rub",

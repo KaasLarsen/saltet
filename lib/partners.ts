@@ -111,6 +111,29 @@ export const MATCHACHA_BANNER_ID = "112117";
 export const MATCHACHA_SHOP_URL = "https://matchacha.dk/";
 
 /**
+ * Kaffekoncept (KaffeImperiet) — kontor/kaffe + bønner (feed 114884/4098).
+ * Tracking-banner = feed-banner.
+ */
+export const KAFFE_KONCEPT_BANNER_ID = "114884";
+export const KAFFE_KONCEPT_SHOP_URL = "https://kaffekoncept.dk/";
+
+/**
+ * Kaffepro via Adtraction — bønner (product feed pfid=2557).
+ * Tracking-program a=1772052715, site as=2106259690.
+ */
+export const KAFFEPRO_TRACKING = {
+  shop: "https://to.kaffepro.dk/t/t?a=1772052715&as=2106259690&t=2&tk=1",
+  goldenHarvest1kg:
+    "https://to.kaffepro.dk/t/t?a=1772052715&as=2106259690&t=2&tk=1&cupa_sku=50876607201611&fid=2557&url=https://kaffepro.dk/products/kaffepro-golden-harvest-1kg-kaffebonner?variant=50876607201611",
+  morningBloom1kg:
+    "https://to.kaffepro.dk/t/t?a=1772052715&as=2106259690&t=2&tk=1&cupa_sku=50876609036619&fid=2557&url=https://kaffepro.dk/products/kaffepro-morning-bloom-1kg-kaffebonner?variant=50876609036619",
+  arcticShine1kg:
+    "https://to.kaffepro.dk/t/t?a=1772052715&as=2106259690&t=2&tk=1&cupa_sku=50876606873931&fid=2557&url=https://kaffepro.dk/products/kaffepro-artic-shine-1kg-kaffebonner?variant=50876606873931",
+  nordicDawn500g:
+    "https://to.kaffepro.dk/t/t?a=1772052715&as=2106259690&t=2&tk=1&cupa_sku=50876609364299&fid=2557&url=https://kaffepro.dk/products/kaffepro-nordic-dawn-500g-kaffebonner?variant=50876609364299",
+} as const;
+
+/**
  * Partner-ads produktlink:
  * klikbanner.php?partnerid=…&bannerid=…&htmlurl=PRODUKTLINK
  */

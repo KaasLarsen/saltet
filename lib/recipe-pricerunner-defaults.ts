@@ -13,6 +13,7 @@ const RECIPE_PRICERUNNER_DEFAULTS: Record<string, string> = {
   ovn: "bagestål pizza 6 mm",
   sylte: "patentglas",
   dips: "stavblender",
+  drikke: "Sage Barista Express",
   "sous-vide": "Anova sous vide",
   trykkoger: "Instant Pot trykkoger",
   dehydrator: "dehydrator skuffer",

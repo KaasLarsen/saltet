@@ -92,6 +92,12 @@ export const PARTNER_ADS_FEEDS: readonly PartnerAdsFeed[] = [
     merchant: "Matchacha",
   },
   {
+    id: "kaffekoncept",
+    bannerId: "114884",
+    feedId: "4098",
+    merchant: "Kaffekoncept",
+  },
+  {
     id: "muscle-supplements",
     bannerId: "117096",
     feedId: "4337",

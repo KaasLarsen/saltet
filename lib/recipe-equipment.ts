@@ -53,6 +53,7 @@ const CATEGORY_EQUIPMENT: Record<string, EquipmentId> = {
   baalmad: "baal",
   dehydrator: "dehydrator",
   dips: "gryde",
+  drikke: "gryde",
   fermentering: "fermentering",
   grill: "grill",
   gryde: "gryde",
