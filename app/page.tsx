@@ -12,9 +12,20 @@ import { SeasonalProduceTeaser } from "@/components/SeasonalProduceTeaser";
 import { getAllGrej } from "@/lib/grej";
 import { getAllGuides } from "@/lib/guides";
 import { barsetBanner, oaterBanner } from "@/lib/partners";
+import { getHighlightedHoliday } from "@/lib/holiday-nav";
+import { getHoliday, getHolidayRecipesForHome } from "@/lib/holidays";
 import { getFeaturedRecipes, toRecipeListItem } from "@/lib/recipes";
 import { getCurrentSeason } from "@/lib/season-nav";
 import { getSeason, getSeasonRecipesForHome } from "@/lib/seasons";
+
+const HERO_STICKERS: Record<string, string> = {
+  jul: "Julebord · Flæskesteg til risalamande",
+  nytaar: "Nytår · Festmad til midnat",
+  paaske: "Påskebord · Lam og sild",
+  sommerhoejtider: "Sommerhøjtid · Grill og koldskål",
+  halloween: "Halloween · Græskar med kant",
+  mortensaften: "Mortensaften · Andesteg den 10.",
+};
 
 export default function HomePage() {
   const featuredRecipes = getFeaturedRecipes(8).map(toRecipeListItem);
@@ -23,6 +34,21 @@ export default function HomePage() {
   const seasonRecipes = getSeasonRecipesForHome(currentSeasonNav.slug, 8).map(
     toRecipeListItem
   );
+  const highlighted = getHighlightedHoliday();
+  const activeHoliday =
+    highlighted.status === "now"
+      ? getHoliday(highlighted.holiday.slug)
+      : undefined;
+  const holidayRecipes = activeHoliday
+    ? getHolidayRecipesForHome(activeHoliday.slug, 8).map(toRecipeListItem)
+    : [];
+  const heroSticker = activeHoliday
+    ? (HERO_STICKERS[activeHoliday.slug] ?? "Kitchen session · Airfryer til grill")
+    : "Kitchen session · Airfryer til grill";
+  const nextHolidayTeaser =
+    activeHoliday?.slug === "jul"
+      ? { href: "/hoejtider/nytaar", label: "Efter jul: Nytår" }
+      : null;
   const latestGuides = getAllGuides()
     .slice(0, 8)
     .map((guide) => ({
@@ -62,7 +88,7 @@ export default function HomePage() {
 
         <div className="relative mx-auto flex min-h-[88vh] max-w-3xl flex-col items-center justify-end px-5 pb-16 pt-28 text-center md:pb-24">
           <p className="animate-sticker mb-5 inline-flex rotate-[-2deg] rounded-lg border-2 border-iron bg-herb px-3 py-1 text-[11px] font-bold uppercase tracking-[0.18em] text-iron shadow-[3px_3px_0_0_rgba(255,92,57,0.9)]">
-            Kitchen session · Airfryer til grill
+            {heroSticker}
           </p>
           <h1 className="animate-rise delay-1 font-serif text-6xl uppercase leading-[0.95] tracking-wide text-bone drop-shadow-[4px_4px_0_rgba(255,92,57,0.95)] md:text-8xl md:leading-[0.92]">
             Saltet
@@ -78,6 +104,45 @@ export default function HomePage() {
       </section>
 
       <HomeShortcuts />
+
+      {activeHoliday && holidayRecipes.length > 0 ? (
+        <section className="mx-auto max-w-5xl px-5 py-16 md:px-8 md:py-20">
+          <div className="mb-10 flex flex-col items-center gap-3 text-center">
+            <p className="inline-flex rotate-[-1.5deg] rounded-lg border-2 border-iron bg-herb px-3 py-1 text-[11px] font-bold uppercase tracking-[0.16em] text-iron">
+              Højtid · Nu
+            </p>
+            <h2 className="font-serif text-3xl uppercase tracking-wide text-bone md:text-4xl">
+              {activeHoliday.name} lige nu
+            </h2>
+            <p className="max-w-md text-sm text-bone/50">
+              {activeHoliday.description}
+            </p>
+            <div className="flex flex-wrap items-center justify-center gap-2">
+              <Link
+                href={`/hoejtider/${activeHoliday.slug}`}
+                className="rounded-lg border-2 border-wood/60 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.14em] text-wood transition-colors hover:bg-wood hover:text-bone"
+              >
+                Se {activeHoliday.headline.toLowerCase()}
+              </Link>
+              {nextHolidayTeaser ? (
+                <Link
+                  href={nextHolidayTeaser.href}
+                  className="rounded-lg border-2 border-bone/25 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.14em] text-bone/55 transition-colors hover:border-herb hover:text-herb"
+                >
+                  {nextHolidayTeaser.label}
+                </Link>
+              ) : null}
+            </div>
+          </div>
+          <CardCarousel label={`${activeHoliday.name} opskrifter`}>
+            {holidayRecipes.map((recipe) => (
+              <CarouselSlide key={`holiday-${recipe.category}-${recipe.slug}`}>
+                <RecipeCard recipe={recipe} />
+              </CarouselSlide>
+            ))}
+          </CardCarousel>
+        </section>
+      ) : null}
 
       {seasonRecipes.length > 0 && currentSeason ? (
         <section className="mx-auto max-w-5xl px-5 py-16 md:px-8 md:py-20">

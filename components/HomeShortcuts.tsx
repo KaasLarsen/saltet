@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { getHighlightedHoliday } from "@/lib/holiday-nav";
 import { getCurrentSeason } from "@/lib/season-nav";
 
 const BASE_SHORTCUTS = [
@@ -15,10 +16,32 @@ const SEASON_HINTS: Record<string, string> = {
   vinter: "Braiser og varme",
 };
 
+const HOLIDAY_HINTS: Record<string, string> = {
+  jul: "Julebordet nu",
+  nytaar: "Festmad til midnat",
+  paaske: "Lam og påskebord",
+  sommerhoejtider: "Grill og koldskål",
+  halloween: "Græskar og snacks",
+  mortensaften: "Andesteg den 10.",
+};
+
 export function HomeShortcuts() {
   const season = getCurrentSeason();
+  const highlighted = getHighlightedHoliday();
+  const activeHoliday =
+    highlighted.status === "now" ? highlighted.holiday : undefined;
+
   const shortcuts = [
     ...BASE_SHORTCUTS,
+    ...(activeHoliday
+      ? [
+          {
+            href: `/hoejtider/${activeHoliday.slug}`,
+            label: activeHoliday.name,
+            hint: HOLIDAY_HINTS[activeHoliday.slug] ?? "Højtidens mad",
+          },
+        ]
+      : []),
     {
       href: `/saeson/${season.slug}`,
       label: season.name,
@@ -26,12 +49,21 @@ export function HomeShortcuts() {
     },
   ];
 
+  const columnsClass =
+    shortcuts.length >= 6
+      ? "md:grid-cols-6"
+      : shortcuts.length === 5
+        ? "md:grid-cols-5"
+        : "md:grid-cols-4";
+
   return (
     <section
       className="border-y border-bone/10 bg-ash/50"
       aria-label="Hurtige genveje"
     >
-      <div className="mx-auto grid max-w-5xl grid-cols-2 gap-3 px-5 py-8 md:grid-cols-5 md:gap-4 md:px-8 md:py-10">
+      <div
+        className={`mx-auto grid max-w-5xl grid-cols-2 gap-3 px-5 py-8 md:gap-4 md:px-8 md:py-10 ${columnsClass}`}
+      >
         {shortcuts.map((item, index) => (
           <Link
             key={item.href}

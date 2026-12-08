@@ -74,6 +74,22 @@ export function getRecipesByHoliday(slug: string): Recipe[] {
   );
 }
 
+/** Featured først, ellers nyeste — til forsiden. */
+export function getHolidayRecipesForHome(
+  slug: string,
+  limit = 8
+): Recipe[] {
+  const matching = getRecipesByHoliday(slug);
+  const featured = matching.filter((r) => r.featured);
+  const pool = featured.length > 0 ? featured : matching;
+  return [...pool]
+    .sort(
+      (a, b) =>
+        new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
+    )
+    .slice(0, limit);
+}
+
 export function getHolidayCounts(): { holiday: Holiday; count: number }[] {
   const recipes = getAllRecipes();
   return holidays.map((holiday) => ({
