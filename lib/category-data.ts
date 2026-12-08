@@ -77,7 +77,7 @@ export const categories: Category[] = [
     name: "Drikke",
     description:
       "Kaffe, gløgg, shakes og cocktails med fokus på temperatur, udtræk og grej — ikke café-menu, men teknik med kant.",
-    headline: "Drikkeopskrifter",
+    headline: "Drikke opskrifter",
   },
   {
     slug: "sous-vide",
