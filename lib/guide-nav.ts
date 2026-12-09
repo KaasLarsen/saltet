@@ -102,6 +102,10 @@ export const GUIDE_NAV = [
   { slug: "en-ovn-to-stege-juleaften", name: "Én ovn, to stege" },
   { slug: "kolde-salater-julebordet", name: "Kolde julesalater" },
   { slug: "danske-klassikere-guide", name: "Danske klassikere" },
+  {
+    slug: "mest-googlede-opskrifter-2026",
+    name: "Mest googlede opskrifter 2026",
+  },
   { slug: "groen-groed", name: "Grøn grød" },
   { slug: "kul-under-rund-plancha", name: "Kul under rund plancha" },
   {
@@ -1556,6 +1560,20 @@ export const GUIDE_LINKS: {
       "pande/frikadeller-pande",
       "airfryer/frikadeller",
       "ovn/ovnstegte-frikadeller",
+    ],
+  },
+  {
+    slug: "mest-googlede-opskrifter-2026",
+    title: "Top 6 mest googlede opskrifter i 2026",
+    description:
+      "Dot Cake, japansk ostekage, Beef Broth Bowl, Dirty Spaghetti, Dirty Cabbage og Pickle Dip — Googles virale 2026-liste.",
+    recipes: [
+      "ovn/dot-cake",
+      "ovn/japansk-ostekage",
+      "gryde/beef-broth-bowl",
+      "pande/dirty-spaghetti",
+      "gryde/dirty-cabbage",
+      "dips/pickle-dip",
     ],
   },
   {
