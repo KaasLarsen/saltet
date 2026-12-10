@@ -1564,16 +1564,21 @@ export const GUIDE_LINKS: {
   },
   {
     slug: "mest-googlede-opskrifter-2026",
-    title: "Top 6 mest googlede opskrifter i 2026",
+    title: "Top 10 mest googlede opskrifter i 2026",
     description:
-      "Dot Cake, japansk ostekage, Beef Broth Bowl, Dirty Spaghetti, Dirty Cabbage og Pickle Dip — Googles virale 2026-liste.",
+      "Dot Cake, japansk ostekage, Beef Broth Bowl, Dirty Spaghetti, Dirty Cabbage, Blanket Dumplings, Yellow Cake, Raspberry Danish Latte, Pickle Dip og Dumpling Lasagna.",
     recipes: [
       "ovn/dot-cake",
+      "gryde/japansk-ostekage-no-bake",
       "ovn/japansk-ostekage",
       "gryde/beef-broth-bowl",
       "pande/dirty-spaghetti",
       "gryde/dirty-cabbage",
+      "pande/blanket-dumplings",
+      "ovn/yellow-cake-chokolade-frosting",
+      "drikke/raspberry-danish-latte",
       "dips/pickle-dip",
+      "ovn/dumpling-lasagna",
     ],
   },
   {
