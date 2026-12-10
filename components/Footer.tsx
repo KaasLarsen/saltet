@@ -1,5 +1,6 @@
 import Link from "next/link";
 
+import { FacebookGroupLink } from "@/components/FacebookGroupLink";
 import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { siteConfig } from "@/lib/seo";
 
@@ -30,6 +31,10 @@ export function Footer() {
         <div className="mt-8">
           <NewsletterSignup />
         </div>
+        <p className="mt-6 text-sm leading-relaxed text-bone/55">
+          Snak mad med andre salt-nørder i vores{" "}
+          <FacebookGroupLink variant="cta" />.
+        </p>
         <nav
           aria-label="Sidefod"
           className="mt-8 flex flex-wrap items-center justify-center gap-2"

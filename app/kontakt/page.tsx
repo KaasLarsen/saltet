@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { FacebookGroupLink } from "@/components/FacebookGroupLink";
 import { absoluteUrl, siteConfig } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Kontakt",
-  description: `Kontakt ${siteConfig.name} på ${siteConfig.email}.`,
+  description: `Kontakt ${siteConfig.name} på ${siteConfig.email} eller i Facebook-gruppen.`,
   alternates: { canonical: absoluteUrl("/kontakt") },
 };
 
@@ -28,6 +29,10 @@ export default function ContactPage() {
           >
             {siteConfig.email}
           </a>
+        </p>
+        <p>
+          Vil du snakke mad med andre salt-nørder? Kom ind i vores{" "}
+          <FacebookGroupLink variant="cta" />.
         </p>
       </div>
     </div>

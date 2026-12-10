@@ -10,6 +10,8 @@ export const siteConfig = {
   name: "Saltet",
   url: siteUrl,
   email: "info@saltet.dk",
+  /** Offentlig Facebook-gruppe — brug til footer, kontakt og header. */
+  facebookGroupUrl: "https://www.facebook.com/share/19yEsD3QiV/",
   description:
     "Salt på maden. Opskrifter med kant til airfryer, grill, bålmad, røg, plancha, gryde, pande, sylte, dips, sous vide, trykkoger, dehydrator, røremaskine, pizzaovn, støbejern, fermentering og pålæg — enkelt, sprødt og med smag.",
   locale: "da_DK",
@@ -474,6 +476,12 @@ export function buildWebsiteJsonLd(): object {
     url: siteConfig.url,
     description: siteConfig.description,
     inLanguage: "da-DK",
+    publisher: {
+      "@type": "Organization",
+      name: siteConfig.name,
+      url: siteConfig.url,
+      sameAs: [siteConfig.facebookGroupUrl],
+    },
   };
 }
 

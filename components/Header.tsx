@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useId, useRef, useState } from "react";
 import { usePathname, useSearchParams } from "next/navigation";
+import { FacebookGroupLink } from "@/components/FacebookGroupLink";
 import { useFavorites } from "@/components/FavoritesProvider";
 import { SaltShakerMark } from "@/components/SaltShakerMark";
 import { ANMELDELSE_NAV } from "@/lib/anmeldelse-nav";
@@ -788,6 +789,8 @@ export function Header() {
             {navItems.map((item) => renderDesktopDropdown(item))}
             {renderDesktopDropdown(sosNav, true)}
           </nav>
+
+          <FacebookGroupLink variant="icon" onClick={closeMenu} />
 
           <Link
             href="/favoritter"
