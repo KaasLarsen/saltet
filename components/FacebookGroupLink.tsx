@@ -1,4 +1,4 @@
-import { siteConfig } from "@/lib/seo";
+import { siteConfig } from "@/lib/site-config";
 
 type FacebookGroupLinkProps = {
   /** `icon` til header, `text` til footer-nav, `cta` til kontakt/footer-blok. */

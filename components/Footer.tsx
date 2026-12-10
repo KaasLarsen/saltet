@@ -2,7 +2,7 @@ import Link from "next/link";
 
 import { FacebookGroupLink } from "@/components/FacebookGroupLink";
 import { NewsletterSignup } from "@/components/NewsletterSignup";
-import { siteConfig } from "@/lib/seo";
+import { siteConfig } from "@/lib/site-config";
 
 const footerLinks = [
   { href: "/fejlfinding", label: "SOS: Red min mad" },
