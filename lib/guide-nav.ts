@@ -106,6 +106,10 @@ export const GUIDE_NAV = [
     slug: "mest-googlede-opskrifter-2026",
     name: "Mest googlede opskrifter 2026",
   },
+  {
+    slug: "viral-allrecipes-2026",
+    name: "Allrecipes-virale hits 2026",
+  },
   { slug: "groen-groed", name: "Grøn grød" },
   { slug: "kul-under-rund-plancha", name: "Kul under rund plancha" },
   {
@@ -1577,6 +1581,22 @@ export const GUIDE_LINKS: {
       "pande/blanket-dumplings",
       "ovn/yellow-cake-chokolade-frosting",
       "drikke/raspberry-danish-latte",
+      "dips/pickle-dip",
+      "ovn/dumpling-lasagna",
+    ],
+  },
+  {
+    slug: "viral-allrecipes-2026",
+    title: "6 virale Allrecipes-hits fra 2026",
+    description:
+      "Onion Boil, Buldak Burrito, kylling au poivre, rotisserie-pose, Takis-peberfrugter og Pepperoni Pickle Tacos.",
+    recipes: [
+      "ovn/onion-boil",
+      "pande/buldak-burrito",
+      "ovn/kylling-au-poivre",
+      "ovn/rotisserie-kylling-pose",
+      "ovn/takis-fyldte-peberfrugter",
+      "pande/pepperoni-pickle-tacos",
       "dips/pickle-dip",
       "ovn/dumpling-lasagna",
     ],
