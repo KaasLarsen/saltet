@@ -121,14 +121,16 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "bedste-trykkoger",
     "trykkoger-vs-slowcooker",
   ],
-  dehydrator: ["dehydrator-koebsguide"],
+  dehydrator: ["vaelg-dehydrator", "dehydrator-koebsguide"],
   fermentering: [
+    "vaelg-fermentering",
     "fermenteringsglas",
     "toerreposer-umi-bags",
     "lage-sproejte-vs-toersaltning",
     "poelseroer-vs-poelsestopper",
   ],
   palaeg: [
+    "vaelg-palaegsmaskine",
     "palaegsmaskine-pro-vs-billig",
     "rullepoelsepresser-trae-vs-staal",
     "poelseroer-vs-poelsestopper",

@@ -12,7 +12,10 @@ export type GrejDecisionId =
   | "stegetermometer"
   | "gasgrill"
   | "sousvide"
-  | "kaffe";
+  | "kaffe"
+  | "dehydrator"
+  | "fermentering"
+  | "palaegsmaskine";
 
 export interface DecisionChoice {
   id: string;
@@ -827,6 +830,195 @@ const KAFFE: GrejDecisionConfig = {
   ],
 };
 
+const DEHYDRATOR: GrejDecisionConfig = {
+  id: "dehydrator",
+  title: "Vælg dehydrator",
+  intro: "Ét spørgsmål. Skuffer til jerky — eller runde bakker til urter og chips.",
+  startStepId: "job",
+  steps: [
+    {
+      id: "job",
+      question: "Hvad skal I primært tørre?",
+      choices: [
+        {
+          id: "jerky",
+          label: "Jerky / mængde",
+          hint: "Kg kød, færre rotationer",
+          outcomeId: "skuffer",
+        },
+        {
+          id: "herbs",
+          label: "Urter, chips, frugt",
+          hint: "Billigere indgang — roter bakker",
+          outcomeId: "rund",
+        },
+      ],
+    },
+  ],
+  outcomes: [
+    {
+      id: "skuffer",
+      title: "Steba ED 8 (skuffer)",
+      summary:
+        "Skuffer med blæser: jævnere luft, mindre rotation. Til jerky i mængde og nat-kørsler med timer.",
+      buy: "I tørrer jerky eller flere bakker samtidigt og vil undgå at bytte bakker hver anden time.",
+      skip: "I kun tørrer en håndfuld urter — så er airfryer eller en billigere rund stak nok.",
+      query: "dehydrator skuffer",
+      label: "Steba ED 8",
+      guideHref: "/grej/dehydrator-koebsguide",
+      guideLabel: "Hele dehydrator-guiden",
+    },
+    {
+      id: "rund",
+      title: "Excalibur / rund bakke-type",
+      summary:
+        "Lavere indgangspris. Varme i bund betyder: roter bakker. Fint til urter, æblechips og frugt.",
+      buy: "I tørrer urter og chips, accepterer rotation, og vil ikke betale skuffe-præmie endnu.",
+      skip: "I laver jerky i kg — så vinder skuffer med bagblæser.",
+      query: "dehydrator rund bakker",
+      label: "Excalibur 4926T",
+      guideHref: "/grej/dehydrator-koebsguide",
+      guideLabel: "Hele dehydrator-guiden",
+    },
+  ],
+};
+
+const FERMENTERING: GrejDecisionConfig = {
+  id: "fermentering",
+  title: "Vælg fermenteringsgrej",
+  intro: "To spørgsmål. Patentglas, gærlås eller vakuum — med aktuelle priser.",
+  startStepId: "scale",
+  steps: [
+    {
+      id: "scale",
+      question: "Hvad gærer I?",
+      choices: [
+        {
+          id: "small-test",
+          label: "Små chili-tests",
+          hint: "Pose, hold øje med gas",
+          outcomeId: "vacuum",
+        },
+        {
+          id: "proper",
+          label: "Kål / chili i glas",
+          hint: "Sauerkraut, kimchi, hot sauce",
+          nextStepId: "glas-type",
+        },
+      ],
+    },
+    {
+      id: "glas-type",
+      question: "Vil I bøvse selv — eller have gærlås?",
+      choices: [
+        {
+          id: "burp",
+          label: "Patentglas (jeg bøvser)",
+          hint: "Billigt, disciplin første dage",
+          outcomeId: "patent",
+        },
+        {
+          id: "airlock",
+          label: "Glas med gærlås",
+          hint: "CO₂ ud, luft ude — mindre drama",
+          outcomeId: "airlock",
+        },
+      ],
+    },
+  ],
+  outcomes: [
+    {
+      id: "patent",
+      title: "Weck patentglas 0,85 L",
+      summary:
+        "Billigt, tæt gummi. Du bøvser: åbn kort, tryk vægt ned. Fint til første sauerkraut hvis du husker daglig luftning.",
+      buy: "I starter med kål, vil lære at bøvse, og vil ikke købe et sæt I aldrig bruger.",
+      skip: "I gærer ofte chili/lange forløb og glemmer at åbne — så er gærlås mere tilgivende.",
+      query: "patentglas fermentering",
+      label: "Weck patentglas 0,85 L",
+      guideHref: "/grej/fermenteringsglas",
+      guideLabel: "Fermenteringsglas-guiden",
+    },
+    {
+      id: "airlock",
+      title: "Kilner fermenteringssæt med gærlås",
+      summary:
+        "Hæld vand i låsen. Den bøvser selv. Bedst til chili og lange kålforløb — mindre kahm, mindre drama.",
+      buy: "I gærer ofte og vil have CO₂ ud uden daglig babying.",
+      skip: "I laver ét glas sauerkraut om året — start med patentglas.",
+      query: "gærlås fermentering glas",
+      label: "Kilner Fermenteringssæt 1 L",
+      guideHref: "/grej/fermenteringsglas",
+      guideLabel: "Fermenteringsglas-guiden",
+    },
+    {
+      id: "vacuum",
+      title: "OBH Nordica Season Pro (vakuum)",
+      summary:
+        "Lidt lage, vakuum, hold øje med gas. Godt til små chili-tests — ikke til 5 kg kimchi.",
+      buy: "I tester små batches og kan huske at tømme gas når posen spiler.",
+      skip: "I laver hele kålhøsten — så er glas med vægt det rigtige kar.",
+      query: "vakuumpakker",
+      label: "OBH Nordica Season Pro 7941",
+      guideHref: "/grej/fermenteringsglas",
+      guideLabel: "Fermenteringsglas-guiden",
+    },
+  ],
+};
+
+const PALAEGSMASKINE: GrejDecisionConfig = {
+  id: "palaegsmaskine",
+  title: "Vælg pålægsmaskine",
+  intro: "Ét spørgsmål. Semi-pro metal til ugentlig rullepølse — eller billig plast til weekend-ost.",
+  startStepId: "freq",
+  steps: [
+    {
+      id: "freq",
+      question: "Hvor ofte skærer I?",
+      choices: [
+        {
+          id: "weekly",
+          label: "Hver uge / jul-sæson",
+          hint: "Rullepølse, sprængt bryst, bacon",
+          outcomeId: "pro",
+        },
+        {
+          id: "rare",
+          label: "Sjældent / weekend",
+          hint: "Ost og fast koldt pålæg",
+          outcomeId: "budget",
+        },
+      ],
+    },
+  ],
+  outcomes: [
+    {
+      id: "pro",
+      title: "Semi-pro metal (Graef-klassen)",
+      summary:
+        "Tung, stabil, kraftig motor. Papirtyndt sprængt oksebryst og rullepølse uden at flå fibrene.",
+      buy: "I salter, presser og skærer hele vinteren — rullepølse, bryst, bacon.",
+      skip: "I skærer pålæg to gange om året og har pladsproblemer.",
+      query: "pålægsmaskine professionel",
+      label: "Graef Master M90",
+      guideHref: "/grej/palaegsmaskine-pro-vs-billig",
+      guideLabel: "Pålægsmaskine-duellen",
+    },
+    {
+      id: "budget",
+      title: "Billig plast / husholdning",
+      summary:
+        "Fin til ost, brød og fast koldt pålæg én gang om måneden. Ikke til ugentlig rullepølse-produktion.",
+      buy: "I skærer sjældent og vil have noget billigt der kan mere end en kniv.",
+      skip: "I laver julesylte og rullepølse i sæson — så opgrader til metal.",
+      query: "pålægsmaskine",
+      label: "TriStar EM-2099",
+      guideHref: "/grej/palaegsmaskine-pro-vs-billig",
+      guideLabel: "Pålægsmaskine-duellen",
+    },
+  ],
+};
+
 export const GREJ_DECISIONS: Record<GrejDecisionId, GrejDecisionConfig> = {
   airfryer: AIRFRYER,
   stoebjernspande: STOEBJERNSPANDE,
@@ -837,6 +1029,9 @@ export const GREJ_DECISIONS: Record<GrejDecisionId, GrejDecisionConfig> = {
   gasgrill: GASGRILL,
   sousvide: SOUSVIDE,
   kaffe: KAFFE,
+  dehydrator: DEHYDRATOR,
+  fermentering: FERMENTERING,
+  palaegsmaskine: PALAEGSMASKINE,
 };
 
 export function getGrejDecision(

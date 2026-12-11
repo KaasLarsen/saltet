@@ -39,10 +39,24 @@ export function GrejDecisionClient({
     : undefined;
 
   const stepIndex = Math.max(0, history.length - 1);
-  const totalSteps = 2;
+  const maxSteps = useMemo(() => {
+    const stepMap = new Map(decision.steps.map((s) => [s.id, s]));
+    function depth(stepId: string): number {
+      const step = stepMap.get(stepId);
+      if (!step) return 0;
+      let maxChild = 0;
+      for (const choice of step.choices) {
+        if (choice.nextStepId) {
+          maxChild = Math.max(maxChild, depth(choice.nextStepId));
+        }
+      }
+      return 1 + maxChild;
+    }
+    return depth(decision.startStepId);
+  }, [decision]);
   const progressLabel = outcome
     ? "Dit valg"
-    : `Spørgsmål ${Math.min(stepIndex + 1, totalSteps)} af ${totalSteps}`;
+    : `Spørgsmål ${stepIndex + 1} af ${maxSteps}`;
 
   function reset() {
     setStepId(decision.startStepId);
