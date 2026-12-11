@@ -3,7 +3,13 @@
  * der findes i PRICERUNNER_PRODUCTS.
  */
 
-export type GrejDecisionId = "airfryer" | "stoebjernspande" | "trykkoger";
+export type GrejDecisionId =
+  | "airfryer"
+  | "stoebjernspande"
+  | "trykkoger"
+  | "plancha"
+  | "pizzaovn"
+  | "stegetermometer";
 
 export interface DecisionChoice {
   id: string;
@@ -320,10 +326,262 @@ const TRYKKOGER: GrejDecisionConfig = {
   ],
 };
 
+const PLANCHA: GrejDecisionConfig = {
+  id: "plancha",
+  title: "Vælg din plancha",
+  intro: "To spørgsmål. Så får du bord-gas, have-plancha eller grill-indsats — med priser.",
+  startStepId: "setup",
+  steps: [
+    {
+      id: "setup",
+      question: "Har I allerede en gasgrill ude?",
+      choices: [
+        {
+          id: "has-grill",
+          label: "Ja — grillen står klar",
+          hint: "Smash uden én maskine mere",
+          outcomeId: "napoleon",
+        },
+        {
+          id: "no-grill",
+          label: "Nej — vi skal have plade",
+          hint: "Dedikeret plancha",
+          nextStepId: "size",
+        },
+      ],
+    },
+    {
+      id: "size",
+      question: "Bord/smash eller have/gæster?",
+      choices: [
+        {
+          id: "tabletop",
+          label: "Bord-gas til smash",
+          hint: "Streetfood, tacos, sliders",
+          outcomeId: "blackstone",
+        },
+        {
+          id: "garden",
+          label: "Have-plancha til flere",
+          hint: "Bøf + grønt samtidigt",
+          outcomeId: "cozze",
+        },
+      ],
+    },
+  ],
+  outcomes: [
+    {
+      id: "blackstone",
+      title: "Blackstone 2144EU",
+      summary:
+        "Bord-gas, rå stålplade, to brændere. Bygget til smash og streetfood — ikke til emalje-nemhed.",
+      buy: "Smash er ugens rytme, og I har gas + udendørs plads til en tabletop.",
+      skip: "I vil have emalje-nemhed, kun el på altanen, eller smash 2× om året på støbejern.",
+      query: "Blackstone 2144EU",
+      label: "Blackstone 2144EU tabletop plancha",
+      guideHref: "/grej/bedste-plancha",
+      guideLabel: "Hele plancha-guiden",
+    },
+    {
+      id: "cozze",
+      title: "Cozze G-800 Plancha",
+      summary:
+        "Mere plade, mere have. Når I steger til gæster og vil have plads til bøf + grønt samtidigt.",
+      buy: "I steger til flere, har haveplads, og vil have mere end en mini-tabletop.",
+      skip: "Altan/mikro-setup — så er Blackstone tabletop eller grill-indsats mere realistisk.",
+      query: "Cozze G-800 Plancha",
+      label: "Cozze G-800 Plancha",
+      guideHref: "/grej/bedste-plancha",
+      guideLabel: "Hele plancha-guiden",
+    },
+    {
+      id: "napoleon",
+      title: "Napoleon reversibel plancha",
+      summary:
+        "Plade til gasgrill I allerede har. Smash uden at købe en hel Blackstone-station.",
+      buy: "Gasgrillen står allerede ude, og I vil have smash uden én maskine mere.",
+      skip: "I steger smash hver uge og vil have dedikeret plade + fedthåndtering.",
+      query: "Napoleon Reversible Griddle 56426",
+      label: "Napoleon reversibel plancha 56426",
+      guideHref: "/grej/bedste-plancha",
+      guideLabel: "Hele plancha-guiden",
+    },
+  ],
+};
+
+const PIZZAOVN: GrejDecisionConfig = {
+  id: "pizzaovn",
+  title: "Vælg din pizzaovn",
+  intro: "To spørgsmål. Så får du Koda, Karu eller Roccbox — med aktuelle priser.",
+  startStepId: "fuel",
+  steps: [
+    {
+      id: "fuel",
+      question: "Kun gas — eller vil I også have røg/træ?",
+      choices: [
+        {
+          id: "gas-only",
+          label: "Kun gas",
+          hint: "Tænd, 20 minutter, pizza",
+          nextStepId: "gas-level",
+        },
+        {
+          id: "flex-fuel",
+          label: "Gas + træ/piller-fleks",
+          hint: "Røg nogle fredage",
+          outcomeId: "karu",
+        },
+      ],
+    },
+    {
+      id: "gas-level",
+      question: "Fredagsgadget eller hobby-station?",
+      choices: [
+        {
+          id: "everyday",
+          label: "Hurtig indsteg",
+          hint: "Mindst drama, 12 tommer",
+          outcomeId: "koda",
+        },
+        {
+          id: "serious",
+          label: "Robust station",
+          hint: "Pizza er en vane",
+          outcomeId: "gozney",
+        },
+      ],
+    },
+  ],
+  outcomes: [
+    {
+      id: "koda",
+      title: "Ooni Koda 12",
+      summary:
+        "Gas, tænd, 20 minutter, margherita. Mindst drama for leopardpletter i baghaven.",
+      buy: "I vil have pizza fredag uden brændsels-projekt, og 12 tommer er nok.",
+      skip: "I kræver røg hver gang, eller I vil have en tungere hobby-station.",
+      query: "Ooni Koda gas pizzaovn",
+      label: "Ooni Koda 12",
+      guideHref: "/grej/hvilken-pizzaovn",
+      guideLabel: "Hele pizzaovn-guiden",
+    },
+    {
+      id: "karu",
+      title: "Ooni Karu 12",
+      summary:
+        "Samme 12\"-klasse, men mulighed for mere brændsels-fleks. Til dig der vil røg nogle fredage — ikke hver gang.",
+      buy: "I vil skifte mellem gas-hverdag og træ-fredag i samme ovn.",
+      skip: "I ved allerede at gas er nok — så spar Karu-præmien og køb Koda.",
+      query: "Ooni Karu pizzaovn",
+      label: "Ooni Karu 12",
+      guideHref: "/grej/hvilken-pizzaovn",
+      guideLabel: "Hele pizzaovn-guiden",
+    },
+    {
+      id: "gozney",
+      title: "Gozney Roccbox",
+      summary:
+        "Tungere, mere «jeg mener det»-ovn. Når pizza er hobby, ikke gadget.",
+      buy: "Pizza er en vane, ikke et impuls-køb — og I vil have en robust 12-tommer station.",
+      skip: "I tester hobbyen første gang med stramt budget — start Koda.",
+      query: "Gozney pizzaovn",
+      label: "Gozney Roccbox",
+      guideHref: "/grej/hvilken-pizzaovn",
+      guideLabel: "Hele pizzaovn-guiden",
+    },
+  ],
+};
+
+const STEGETERMOMETER: GrejDecisionConfig = {
+  id: "stegetermometer",
+  title: "Vælg dit stegetermometer",
+  intro: "To spørgsmål. Instant-read eller trådløs leave-in — med priser under anbefalingen.",
+  startStepId: "job",
+  steps: [
+    {
+      id: "job",
+      question: "Hvad skal termometret primært kunne?",
+      choices: [
+        {
+          id: "instant",
+          label: "Hurtige tjek",
+          hint: "Steak, and, culotte — stik og luk",
+          nextStepId: "instant-budget",
+        },
+        {
+          id: "leave-in",
+          label: "Lang steg uden at åbne",
+          hint: "Grill/ovn i timer + alarm",
+          outcomeId: "meater",
+        },
+      ],
+    },
+    {
+      id: "instant-budget",
+      question: "Steger du kød ofte?",
+      choices: [
+        {
+          id: "often",
+          label: "Ja — hver uge",
+          hint: "Hastighed og holdbarhed",
+          outcomeId: "thermapen",
+        },
+        {
+          id: "rarely",
+          label: "Sjældent / budget først",
+          hint: "Godt nok med kalibrering",
+          outcomeId: "budget",
+        },
+      ],
+    },
+  ],
+  outcomes: [
+    {
+      id: "thermapen",
+      title: "ETI Thermapen ONE",
+      summary:
+        "Under få sekunder til stabil aflæsning. Foldbar sonde, solidt hængsel. Til dig der åbner grillen, stikker, lukker — uden at stå og vente.",
+      buy: "Du steger steak, culotte og kylling jævnligt — og hader at holde låget åbent.",
+      skip: "Du steger kød et par gange om året, eller budgettet skal gå til bedre kød først.",
+      query: "Thermapen ONE",
+      label: "ETI Thermapen ONE",
+      guideHref: "/grej/thermapen-vs-billigt-stegetermometer",
+      guideLabel: "Thermapen vs. billigt",
+    },
+    {
+      id: "budget",
+      title: "Billigt digitalt stegetermometer",
+      summary:
+        "Display, sonde, pris under en flaske vin. Virker til andesteg to gange om året — hvis du kalibrerer og accepterer langsommere tal.",
+      buy: "Du skal bruge et termometer nu, steger sjældent, og vil bruge pengene på kød.",
+      skip: "Du steger hver uge og allerede irriterer dig over langsomme, sjaskede stik.",
+      query: "billigt instant-read termometer",
+      label: "Dangrill digitalt stegetermometer",
+      guideHref: "/grej/thermapen-vs-billigt-stegetermometer",
+      guideLabel: "Thermapen vs. billigt",
+    },
+    {
+      id: "meater",
+      title: "MEATER Plus",
+      summary:
+        "Trådløs leave-in med base uden for grillen. Til lang steg, alarm og graf — ikke til hurtige steak-stik.",
+      buy: "I laver lange grill-/ovnsessioner og vil have alarm uden at åbne låget hvert tiende minut.",
+      skip: "I kun laver hurtige steaks — så er instant-read det rigtige værktøj.",
+      query: "trådløst stegetermometer",
+      label: "MEATER Plus",
+      guideHref: "/grej/tradlost-stegetermometer",
+      guideLabel: "Trådløst stegetermometer",
+    },
+  ],
+};
+
 export const GREJ_DECISIONS: Record<GrejDecisionId, GrejDecisionConfig> = {
   airfryer: AIRFRYER,
   stoebjernspande: STOEBJERNSPANDE,
   trykkoger: TRYKKOGER,
+  plancha: PLANCHA,
+  pizzaovn: PIZZAOVN,
+  stegetermometer: STEGETERMOMETER,
 };
 
 export function getGrejDecision(

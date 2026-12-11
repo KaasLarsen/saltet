@@ -38,6 +38,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "knivslibning-for-noerdere",
   ],
   plancha: [
+    "vaelg-plancha",
     "bedste-plancha",
     "plancha-vs-stobejern",
     "stoebejern-vs-carbonstaal",
@@ -46,6 +47,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "gas-plancha-vs-kul-grill",
   ],
   pizzaovn: [
+    "vaelg-pizzaovn",
     "hvilken-pizzaovn",
     "bagestaal-vs-bagesten",
     "infrared-termometer-pizza",
@@ -63,6 +65,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "koekkenvaegt-vs-maalebaeger",
     "haevekasser-pizzadej",
     "koedsnore-og-koednaale",
+    "vaelg-stegetermometer",
     "thermapen-vs-billigt-stegetermometer",
     "termometer-til-andesteg",
   ],
@@ -80,6 +83,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "traekul-og-briketter-i-indkoebskurven",
     "rotisseri-til-grillen",
     "rygesmuld-flis-og-chunks",
+    "vaelg-stegetermometer",
     "tradlost-stegetermometer",
     "thermapen-vs-billigt-stegetermometer",
     "instant-read-vs-bluetooth-termometer",

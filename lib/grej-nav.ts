@@ -4,6 +4,7 @@ export const GREJ_NAV = [
   { slug: "stoebjern-rene-skole", name: "Støbejerns-rene-skole" },
   { slug: "vaelg-stoebjernspande", name: "Vælg støbejernspande" },
   { slug: "bedste-stoebjernspande", name: "Bedste støbejernspande" },
+  { slug: "vaelg-plancha", name: "Vælg din plancha" },
   { slug: "bedste-plancha", name: "Bedste plancha" },
   { slug: "plancha-vs-stobejern", name: "Plancha vs. støbejern" },
   { slug: "stoebejern-vs-carbonstaal", name: "Støbejern vs. carbonstål" },
@@ -20,6 +21,7 @@ export const GREJ_NAV = [
   { slug: "traekul-og-briketter-i-indkoebskurven", name: "Trækul og briketter" },
   { slug: "rygesmuld-flis-og-chunks", name: "Rygesmuld og chunks" },
   { slug: "rotisseri-til-grillen", name: "Rotisseri" },
+  { slug: "vaelg-pizzaovn", name: "Vælg din pizzaovn" },
   { slug: "hvilken-pizzaovn", name: "Hvilken pizzaovn" },
   { slug: "bagestaal-vs-bagesten", name: "Bagestål vs. sten" },
   { slug: "baalgrej-til-baghaven", name: "Bålgrej til baghaven" },
@@ -42,6 +44,7 @@ export const GREJ_NAV = [
   { slug: "tarteletjern-vs-koebte-skaller", name: "Tarteletjern" },
   { slug: "slibesten-vs-strygestaal", name: "Slibesten og stål" },
   { slug: "knivslibning-for-noerdere", name: "Knivslibning for nørder" },
+  { slug: "vaelg-stegetermometer", name: "Vælg stegetermometer" },
   { slug: "tradlost-stegetermometer", name: "Trådløst stegetermometer" },
   { slug: "instant-read-vs-bluetooth-termometer", name: "Kernetermometre i test" },
   {
