@@ -6,7 +6,6 @@ import { GuideCard } from "@/components/GuideCard";
 import { HomeShortcuts } from "@/components/HomeShortcuts";
 import { PartnerBanner } from "@/components/PartnerBanner";
 import { RecipeCard } from "@/components/RecipeCard";
-import { SaltlageBeregner } from "@/components/SaltlageBeregner";
 import { SearchForm } from "@/components/SearchForm";
 import { SeasonalProduceTeaser } from "@/components/SeasonalProduceTeaser";
 import { getAllGrej } from "@/lib/grej";
@@ -26,6 +25,23 @@ const HERO_STICKERS: Record<string, string> = {
   halloween: "Halloween · Græskar med kant",
   mortensaften: "Mortensaften · Andesteg den 10.",
 };
+
+const HOME_VAELG_LINKS = [
+  { href: "/grej/vaelg-airfryer", label: "Airfryer", hint: "Kompakt til FlexDrawer" },
+  {
+    href: "/grej/vaelg-stoebjernspande",
+    label: "Støbejern",
+    hint: "Pande, carbon eller gryde",
+  },
+  { href: "/grej/vaelg-gasgrill", label: "Gasgrill", hint: "Spirit, Genesis, value" },
+  { href: "/grej/vaelg-plancha", label: "Plancha", hint: "Smash og streetfood" },
+  {
+    href: "/grej/vaelg-stegetermometer",
+    label: "Stegetermometer",
+    hint: "Instant-read eller leave-in",
+  },
+  { href: "/grej/vaelg-pizzaovn", label: "Pizzaovn", hint: "Koda, Karu, Roccbox" },
+] as const;
 
 export default function HomePage() {
   const featuredRecipes = getFeaturedRecipes(8).map(toRecipeListItem);
@@ -197,27 +213,52 @@ export default function HomePage() {
 
       <PartnerBanner banner={oaterBanner} />
 
-      <section className="border-y-2 border-wood/40 bg-stone">
-        <div className="mx-auto max-w-3xl px-5 py-16 md:px-8 md:py-20">
-          <div className="mb-8 text-center">
+      <section
+        className="border-y-2 border-wood/40 bg-stone"
+        aria-labelledby="vaelg-grej-heading"
+      >
+        <div className="mx-auto max-w-5xl px-5 py-16 md:px-8 md:py-20">
+          <div className="mb-10 text-center">
             <p className="mb-3 inline-flex rotate-[-1.5deg] rounded-lg border-2 border-iron bg-wood px-3 py-1 text-[11px] font-bold uppercase tracking-[0.16em] text-bone shadow-[3px_3px_0_0_rgba(212,255,0,0.75)]">
-              Hurtigt værktøj
+              30 sekunder
             </p>
-            <h2 className="font-serif text-3xl uppercase tracking-wide text-bone md:text-4xl">
-              Saltlage på 5 sekunder
+            <h2
+              id="vaelg-grej-heading"
+              className="font-serif text-3xl uppercase tracking-wide text-bone md:text-4xl"
+            >
+              Vælg grej på 30 sekunder
             </h2>
             <p className="mx-auto mt-3 max-w-md text-sm text-bone/55">
-              Liter vand × procent = gram fint salt. Klar til sprængning,
-              fermentering og sild.
+              To spørgsmål — ét konkret bud med aktuelle priser. Ingen
+              brochure-roman først.
             </p>
           </div>
-          <SaltlageBeregner className="my-0" />
-          <p className="mt-6 text-center">
+          <div className="grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-4">
+            {HOME_VAELG_LINKS.map((item, index) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="group animate-rise relative flex flex-col justify-between overflow-hidden rounded-2xl border-2 border-bone/20 bg-iron px-4 py-5 shadow-[4px_4px_0_0_rgba(255,92,57,0.45)] transition-[transform,border-color,box-shadow] duration-300 hover:-translate-y-1 hover:border-herb hover:shadow-[6px_6px_0_0_rgba(212,255,0,0.65)]"
+                style={{ animationDelay: `${index * 60}ms` }}
+              >
+                <span className="pointer-events-none absolute -right-2 -top-3 font-serif text-6xl leading-none text-bone/[0.06] transition-colors group-hover:text-herb/15">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <span className="relative font-serif text-xl uppercase tracking-wide text-bone transition-colors group-hover:text-herb md:text-2xl">
+                  {item.label}
+                </span>
+                <span className="relative mt-3 text-[11px] font-bold uppercase tracking-[0.14em] text-smoke group-hover:text-bone/70">
+                  {item.hint}
+                </span>
+              </Link>
+            ))}
+          </div>
+          <p className="mt-8 text-center">
             <Link
-              href="/guides/saltguide"
+              href="/grej"
               className="text-[12px] font-bold uppercase tracking-[0.14em] text-pool transition-colors hover:text-herb"
             >
-              Læs saltguiden →
+              Se alle grej-valg →
             </Link>
           </p>
         </div>
