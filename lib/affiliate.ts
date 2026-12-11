@@ -190,7 +190,11 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
       "Tungt låg, jævn varme — det der gør grydebrød og langtidssimrede gryderetter til bageri-kvalitet.",
     ctaLabel: "Se aktuel pris",
     variant: "grej",
-    grejSlugs: ["stoebjernsgryde-storrelsesguide", "stoebjern-rene-skole"],
+    grejSlugs: [
+      "vaelg-stoebjernsgryde",
+      "stoebjernsgryde-storrelsesguide",
+      "stoebjern-rene-skole",
+    ],
     categories: ["stobejern"],
   },
   "petromax-dutch-oven": {

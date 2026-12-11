@@ -22,6 +22,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
   ],
   stobejern: [
     "vaelg-stoebjernspande",
+    "vaelg-stoebjernsgryde",
     "bedste-stoebjernspande",
     "stoebjern-rene-skole",
     "plancha-vs-stobejern",
@@ -39,10 +40,12 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
   ],
   plancha: [
     "vaelg-plancha",
+    "vaelg-koedhakker",
     "bedste-plancha",
     "plancha-vs-stobejern",
     "stoebejern-vs-carbonstaal",
     "smashburger-grej",
+    "koedhakkere",
     "stoebjern-rene-skole",
     "gas-plancha-vs-kul-grill",
   ],
@@ -70,6 +73,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "termometer-til-andesteg",
   ],
   baalmad: [
+    "vaelg-stoebjernsgryde",
     "baalgrej-til-baghaven",
     "baaltang-log-lifter",
     "stoebjernsgryde-storrelsesguide",
@@ -105,6 +109,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
   ],
   "sous-vide": [
     "vaelg-sous-vide",
+    "vaelg-vakuumpakker",
     "sous-vide-stave",
     "vakuumpakkere",
     "chiffonflaske-sifon",
@@ -112,6 +117,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "termokande-til-mad",
   ],
   roeremaskine: [
+    "vaelg-koedhakker",
     "koedhakkere",
     "spiral-vs-planetarisk-roeremaskine",
     "poelseroer-vs-poelsestopper",
@@ -150,6 +156,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
   ],
   sylte: ["sildekrukker-patentglas", "fermenteringsglas"],
   dips: [
+    "vaelg-stavblender",
     "stavblender",
     "chiffonflaske-sifon",
     "espresso-vs-moccamaster",
@@ -179,6 +186,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "maelkeskummer-mikroskum",
   ],
   gryde: [
+    "vaelg-stoebjernsgryde",
     "kobbergryder",
     "stoebjernsgryde-storrelsesguide",
     "koekkensakse-fjerkrae-saks",

@@ -15,7 +15,11 @@ export type GrejDecisionId =
   | "kaffe"
   | "dehydrator"
   | "fermentering"
-  | "palaegsmaskine";
+  | "palaegsmaskine"
+  | "vakuumpakker"
+  | "koedhakker"
+  | "stoebjernsgryde"
+  | "stavblender";
 
 export interface DecisionChoice {
   id: string;
@@ -1019,6 +1023,248 @@ const PALAEGSMASKINE: GrejDecisionConfig = {
   ],
 };
 
+const VAKUUMPAKKER: GrejDecisionConfig = {
+  id: "vakuumpakker",
+  title: "Vælg vakuumpakker",
+  intro: "Ét spørgsmål. Kanal til tørt kød — eller kammer når marinade og væske er hverdag.",
+  startStepId: "liquid",
+  steps: [
+    {
+      id: "liquid",
+      question: "Pakker I ofte med marinade eller væske?",
+      choices: [
+        {
+          id: "dry",
+          label: "Nej — mest tørt kød",
+          hint: "Steak, meal prep, lange bade",
+          outcomeId: "channel",
+        },
+        {
+          id: "wet",
+          label: "Ja — sauce, marinade, suppe",
+          hint: "Væske i svejsen dræber kanal",
+          outcomeId: "chamber",
+        },
+      ],
+    },
+  ],
+  outcomes: [
+    {
+      id: "channel",
+      title: "OBH Nordica Season Pro (kanal)",
+      summary:
+        "Billig kanalmaskine. Elsker tørt kød. Frys marinade til slush hvis du endelig skal svejse væske — ellers dør fugen.",
+      buy: "I vakuumer steak, bacon og meal prep uden søl i posen.",
+      skip: "I pakker ofte andelaar i sauce eller pulled pork i lage — så vinder kammer.",
+      query: "vakuumpakker",
+      label: "OBH Nordica Season Pro 7941",
+      guideHref: "/grej/vakuumpakkere",
+      guideLabel: "Vakuumpakker-guiden",
+    },
+    {
+      id: "chamber",
+      title: "Caso VacuChef 70 (kammer)",
+      summary:
+        "Hele kassen går i vakuum. Væske bliver i posen. Restaurenten i kælderen — støj, plads, pris.",
+      buy: "I kører marinade, confit og mange poser og hader at tørre rillen hver gang.",
+      skip: "I kun laver tør steak én gang om ugen — start med kanal.",
+      query: "kammervakuum",
+      label: "Caso VacuChef 70",
+      guideHref: "/grej/vakuumpakkere",
+      guideLabel: "Vakuumpakker-guiden",
+    },
+  ],
+};
+
+const KOEDHAKKER: GrejDecisionConfig = {
+  id: "koedhakker",
+  title: "Vælg kødhakker",
+  intro: "Ét spørgsmål. Stand-alone til smash-religion — eller tilbehør hvis røremaskinen allerede står der.",
+  startStepId: "setup",
+  steps: [
+    {
+      id: "setup",
+      question: "Hvad er setuppet?",
+      choices: [
+        {
+          id: "volume",
+          label: "Kg fars / smash er religion",
+          hint: "Egen motor, tung snekke",
+          outcomeId: "standalone",
+        },
+        {
+          id: "mixer",
+          label: "Vi har røremaskine",
+          hint: "800 g om ugen er nok",
+          outcomeId: "attachment",
+        },
+      ],
+    },
+  ],
+  outcomes: [
+    {
+      id: "standalone",
+      title: "Bosch ProPower (stand-alone)",
+      summary:
+        "Egen motor, tung snekke, hurtigere igennem. Nemmere at holde koldt når smash er religion — uden at slide dej-maskinen.",
+      buy: "I hakker kg chuck til smash, medister eller kebab og vil have metal der ikke bliver lunken.",
+      skip: "I har allerede KitchenAid/Ankarsrum og kun hakker 800 g i weekenden.",
+      query: "kødhakker",
+      label: "Bosch ProPower MFW68660",
+      guideHref: "/grej/koedhakkere",
+      guideLabel: "Kødhakker-guiden",
+    },
+    {
+      id: "attachment",
+      title: "KitchenAid-hakker-tilbehør",
+      summary:
+        "Metalhus på den motor I allerede har. Fint til burger og kebab én aften — ikke til 3 kg chuck i træk.",
+      buy: "Røremaskinen står der, I hakker koldt i små batches, og I vil ikke købe endnu en motor.",
+      skip: "Smash er ugentlig religion i kg — så køb stand-alone.",
+      query: "kødhakker tilbehør røremaskine",
+      label: "KitchenAid 5KSMFGA hakker-tilbehør",
+      guideHref: "/grej/koedhakkere",
+      guideLabel: "Kødhakker-guiden",
+    },
+  ],
+};
+
+const STOEBJERNSGRYDE: GrejDecisionConfig = {
+  id: "stoebjernsgryde",
+  title: "Vælg støbejernsgryde",
+  intro: "To spørgsmål. Komfur/ovn uden fødder — eller bålgryde med fødder i den rigtige liter.",
+  startStepId: "where",
+  steps: [
+    {
+      id: "where",
+      question: "Hvor skal gryden primært stå?",
+      choices: [
+        {
+          id: "kitchen",
+          label: "Komfur / ovn",
+          hint: "Flad bund, induktion, grydebrød",
+          outcomeId: "lodge",
+        },
+        {
+          id: "fire",
+          label: "Bål / gløder",
+          hint: "Fødder + kul på låg",
+          nextStepId: "fire-size",
+        },
+      ],
+    },
+    {
+      id: "fire-size",
+      question: "Hvor stor skal bålgryden være?",
+      choices: [
+        {
+          id: "small",
+          label: "Lille / to portioner",
+          hint: "Sauce, lille grydebrød",
+          outcomeId: "feet-small",
+        },
+        {
+          id: "large",
+          label: "Gæster / bolognese",
+          hint: "7–9 L-klassen",
+          outcomeId: "feet-large",
+        },
+      ],
+    },
+  ],
+  outcomes: [
+    {
+      id: "lodge",
+      title: "Lodge Dutch Oven 26 cm / 4,7 L",
+      summary:
+        "Flad bund til komfur og ovn. 4–6 L til klassisk grydebrød og hverdags-simre. Ingen fødder — induktion elsker den.",
+      buy: "I bager grydebrød eller simmer pulled pork i ovnen og vil have tæt låg.",
+      skip: "Gryden skal stå i gløder med kul på låget — så skal I have fødder.",
+      query: "dutch oven støbejern",
+      label: "Lodge Dutch Oven 26 cm / 4,7 L",
+      guideHref: "/grej/stoebjernsgryde-storrelsesguide",
+      guideLabel: "Dutch Oven-størrelsesguiden",
+    },
+    {
+      id: "feet-small",
+      title: "Petromax Dutch Oven ft3 (med fødder)",
+      summary:
+        "Fødder = luft under bunden og kul på låg. Lille størrelse til to portioner og sauce ude — ikke til induktion.",
+      buy: "I laver bålmad til to og vil have gløder under og på låg.",
+      skip: "I skal have 8 liter til gæster, eller gryden skal også kunne induktion.",
+      query: "dutch oven med fødder",
+      label: "Petromax Dutch Oven ft3",
+      guideHref: "/grej/stoebjernsgryde-storrelsesguide",
+      guideLabel: "Dutch Oven-størrelsesguiden",
+    },
+    {
+      id: "feet-large",
+      title: "Petromax Dutch Oven ft18 (8 L)",
+      summary:
+        "Gæster, bål-bolognese, pulled pork ude. Tung. Fødder til gløder — ikke til glat induktion derhjemme.",
+      buy: "I lager bålmad til flere og accepterer vægten.",
+      skip: "I kun bager ét landbrød i ovnen — så er Lodge uden fødder nok.",
+      query: "Dutch Oven støbejern 8 liter",
+      label: "Petromax Dutch Oven ft18",
+      guideHref: "/grej/stoebjernsgryde-storrelsesguide",
+      guideLabel: "Dutch Oven-størrelsesguiden",
+    },
+  ],
+};
+
+const STAVBLENDER: GrejDecisionConfig = {
+  id: "stavblender",
+  title: "Vælg stavblender",
+  intro: "Ét spørgsmål. Emulsion og aioli — eller watt til grydesuppe.",
+  startStepId: "job",
+  steps: [
+    {
+      id: "job",
+      question: "Hvad er det primære job?",
+      choices: [
+        {
+          id: "soup",
+          label: "Suppe / puré i gryden",
+          hint: "Watt + klokke der ikke sprøjter",
+          outcomeId: "classic",
+        },
+        {
+          id: "mayo",
+          label: "Mayonnaise / aioli",
+          hint: "Tæt klokke, emulsion i glas",
+          outcomeId: "swiss",
+        },
+      ],
+    },
+  ],
+  outcomes: [
+    {
+      id: "classic",
+      title: "Bamix Classic 140W",
+      summary:
+        "Klokke + kniv der klarer grydesuppe uden tsunami. Watt er loft — kontinuerlig brug i gryden betyder mere end peak på æsken.",
+      buy: "I blender jordskokkesuppe og puré i gryden og vil have noget der holder til hverdag.",
+      skip: "Aioli og mayo er hovedjobbet — så vælg SwissLine med tættere emulsion-setup.",
+      query: "stavblender",
+      label: "Bamix Classic 140W",
+      guideHref: "/grej/stavblender",
+      guideLabel: "Stavblender-guiden",
+    },
+    {
+      id: "swiss",
+      title: "Bamix SwissLine 200W",
+      summary:
+        "Tæt klokke der suger olie ned i æggeblommen. Til aioli og mayo i højt glas — uden stænk og brudt emulsion.",
+      buy: "I laver aioli, mayo og hollandaise-finish og vil have klokke der faktisk tætner.",
+      skip: "I kun kører kartoffelsuppe — Classic er nok.",
+      query: "stavblender mayonnaise",
+      label: "Bamix SwissLine 200W",
+      guideHref: "/grej/stavblender",
+      guideLabel: "Stavblender-guiden",
+    },
+  ],
+};
+
 export const GREJ_DECISIONS: Record<GrejDecisionId, GrejDecisionConfig> = {
   airfryer: AIRFRYER,
   stoebjernspande: STOEBJERNSPANDE,
@@ -1032,6 +1278,10 @@ export const GREJ_DECISIONS: Record<GrejDecisionId, GrejDecisionConfig> = {
   dehydrator: DEHYDRATOR,
   fermentering: FERMENTERING,
   palaegsmaskine: PALAEGSMASKINE,
+  vakuumpakker: VAKUUMPAKKER,
+  koedhakker: KOEDHAKKER,
+  stoebjernsgryde: STOEBJERNSGRYDE,
+  stavblender: STAVBLENDER,
 };
 
 export function getGrejDecision(
