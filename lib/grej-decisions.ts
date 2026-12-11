@@ -23,7 +23,11 @@ export type GrejDecisionId =
   | "maelkeskummer"
   | "kulgrill"
   | "bagestaal"
-  | "roeremaskine";
+  | "roeremaskine"
+  | "koldroegning"
+  | "ismaskine"
+  | "mandolin"
+  | "rotisseri";
 
 export interface DecisionChoice {
   id: string;
@@ -1511,6 +1515,248 @@ const ROEREMASKINE: GrejDecisionConfig = {
   ],
 };
 
+const KOLDROEGNING: GrejDecisionConfig = {
+  id: "koldroegning",
+  title: "Vælg koldrøg-grej",
+  intro: "Ét spørgsmål. Labyrint-bakke til timer på laks — eller røgpistol til mayo på to minutter.",
+  startStepId: "job",
+  steps: [
+    {
+      id: "job",
+      question: "Hvad skal røges?",
+      choices: [
+        {
+          id: "hours",
+          label: "Laks / bacon / timer",
+          hint: "Tynd røg under 25 °C",
+          outcomeId: "bakke",
+        },
+        {
+          id: "minutes",
+          label: "Mayo / ost / dip",
+          hint: "Overfladerøg på 1–3 minutter",
+          outcomeId: "pistol",
+        },
+      ],
+    },
+  ],
+  outcomes: [
+    {
+      id: "bakke",
+      title: "Koldrøgningsbakke (labyrint)",
+      summary:
+        "Stållunte med fint smuld i kuglegrillen. Timer under 25 °C til laks, bacon og salt — ikke et offset-røgeri, men det billige svar.",
+      buy: "I koldrøger fisk eller bacon i timer og har grill med låg.",
+      skip: "I kun vil have røgpift i mayo eller flødeost — så er pistolen det rigtige værktøj.",
+      query: "koldrøgningsgenerator grill",
+      label: "Mustang Cold Smoke Generator",
+      guideHref: "/grej/koldroegningsbakke",
+      guideLabel: "Koldrøgningsbakke-guiden",
+    },
+    {
+      id: "pistol",
+      title: "Røgpistol / Smoking Gun",
+      summary:
+        "Røg-pen til fedt under klokke eller i pose. 60–180 sekunder. Erstatter ikke bakken til laks — den vinder på dips og bord-show.",
+      buy: "I vil give mayo, ost eller tunsalat et røgpift uden at tænde grillen.",
+      skip: "I skal røge en lakseside i timer — køb labyrint-bakken.",
+      query: "røgpistol",
+      label: "Steba Smoking Box Smoke Gun",
+      guideHref: "/grej/roegpistol-smoking-gun",
+      guideLabel: "Røgpistol-testen",
+    },
+  ],
+};
+
+const ISMASKINE: GrejDecisionConfig = {
+  id: "ismaskine",
+  title: "Vælg ismaskine",
+  intro: "Ét spørgsmål. Kompressor til jævn kulde og batch to — eller fryse-skål når det er én vanilje om året.",
+  startStepId: "freq",
+  steps: [
+    {
+      id: "freq",
+      question: "Hvor ofte laver I is?",
+      choices: [
+        {
+          id: "often",
+          label: "Ofte / flere batches",
+          hint: "Sommer, dessert, batch to med det samme",
+          outcomeId: "compressor",
+        },
+        {
+          id: "rare",
+          label: "Sjældent / én gang",
+          hint: "Nytår, én vanilje, fryserplads",
+          outcomeId: "bowl",
+        },
+      ],
+    },
+  ],
+  outcomes: [
+    {
+      id: "compressor",
+      title: "Ismaskine med kompressor",
+      summary:
+        "Mini-fryser med motor. Holder kulden hele vejen — mindre krystaller, batch to uden 24 timer i fryseren. Dyr, tung, larmer.",
+      buy: "I laver is mere end tre gange om sommeren og hader at vente på en fryse-skål.",
+      skip: "Det er én batch om året — så er skål-maskinen nok.",
+      query: "ismaskine kompressor",
+      label: "Magimix Gelato Expert",
+      guideHref: "/grej/ismaskine-kompressor-vs-fryseelement",
+      guideLabel: "Kompressor vs. fryse-skål",
+    },
+    {
+      id: "bowl",
+      title: "Ismaskine med fryse-skål",
+      summary:
+        "Skål 24 timer i fryseren, én batch, så i fryseren igen. Billig. Glemmer I skålen, får I milkshake.",
+      buy: "I laver is sjældent og har plads til skålen i fryseren et døgn i forvejen.",
+      skip: "I vil køre batch to med det samme — kompressor vinder.",
+      query: "ismaskine fryseelement",
+      label: "Wilfa ICM-C15",
+      guideHref: "/grej/ismaskine-kompressor-vs-fryseelement",
+      guideLabel: "Kompressor vs. fryse-skål",
+    },
+  ],
+};
+
+const MANDOLIN: GrejDecisionConfig = {
+  id: "mandolin",
+  title: "Vælg mandolinjern",
+  intro: "To spørgsmål. Benriner til tempo — eller slede når sikkerhed betyder mere end sekunder.",
+  startStepId: "priority",
+  steps: [
+    {
+      id: "priority",
+      question: "Hvad er vigtigst?",
+      choices: [
+        {
+          id: "speed",
+          label: "Skarpest og hurtigst",
+          hint: "Åben klinge + handske",
+          outcomeId: "benriner",
+        },
+        {
+          id: "safety",
+          label: "Slede / begynder-sikkerhed",
+          hint: "Fingrene væk fra klingen",
+          nextStepId: "sled-type",
+        },
+      ],
+    },
+    {
+      id: "sled-type",
+      question: "Simpel slede eller V-skærer med indsatser?",
+      choices: [
+        {
+          id: "simple",
+          label: "Simpel slede (OXO-type)",
+          hint: "Færre dele, nem start",
+          outcomeId: "oxo",
+        },
+        {
+          id: "vtype",
+          label: "V-skærer + indsatser",
+          hint: "Allround, fylder mere",
+          outcomeId: "borner",
+        },
+      ],
+    },
+  ],
+  outcomes: [
+    {
+      id: "benriner",
+      title: "Benriner Super",
+      summary:
+        "Japansk åben mandolin: skarpest, hurtigst, udskiftelige blade. Ærlig risiko — brug skærehandske når sleden slipper.",
+      buy: "I skærer fennikel, kartoffel og kål ofte og vil have restaurant-tempo.",
+      skip: "I nægter åben klinge — så vælg OXO eller Börner med slede.",
+      query: "mandolinjern",
+      label: "Benriner Super mandolinjern",
+      guideHref: "/grej/mandolinjern",
+      guideLabel: "Mandolin-typeguiden",
+    },
+    {
+      id: "oxo",
+      title: "OXO Good Grips Mandolin",
+      summary:
+        "Slede + håndtag. God til begyndere der faktisk bruger sleden. Langsommere end Benriner — fingrene takker.",
+      buy: "I vil have sikkerhed først og skærer i hverdagen uden restaurant-tempo.",
+      skip: "I vil have skarpest muligt og accepterer handske — Benriner vinder.",
+      query: "OXO mandolin",
+      label: "OXO Good Grips Mandolinjern",
+      guideHref: "/grej/mandolinjern",
+      guideLabel: "Mandolin-typeguiden",
+    },
+    {
+      id: "borner",
+      title: "Börner V3 Mandolin",
+      summary:
+        "V-skærer med slede og indsatser. Allround til julienne og tynde skiver — flere dele at vaske, mere skab-plads.",
+      buy: "I vil have slede + flere snitmønstre og accepterer mere opvask.",
+      skip: "I vil have færrest dele — OXO — eller maksimal skarphed — Benriner.",
+      query: "Börner mandolin",
+      label: "Börner V3 Mandolin",
+      guideHref: "/grej/mandolinjern",
+      guideLabel: "Mandolin-typeguiden",
+    },
+  ],
+};
+
+const ROTISSERI: GrejDecisionConfig = {
+  id: "rotisseri",
+  title: "Vælg rotisseri-setup",
+  intro: "Ét spørgsmål. Universal-motor til den grill I har — eller kuglegrill først hvis I mangler ilden.",
+  startStepId: "have-grill",
+  steps: [
+    {
+      id: "have-grill",
+      question: "Har I allerede grill med plads til spyd?",
+      choices: [
+        {
+          id: "yes",
+          label: "Ja — vi mangler motor/spyd",
+          hint: "And, ananas, flæskesteg",
+          outcomeId: "kit",
+        },
+        {
+          id: "no",
+          label: "Nej — vi mangler grillen",
+          hint: "Rotisseri uden ild er pynt",
+          outcomeId: "kugle",
+        },
+      ],
+    },
+  ],
+  outcomes: [
+    {
+      id: "kit",
+      title: "Universal rotisseri-kit",
+      summary:
+        "Motor + spyd der passer bredden. Mål åbningen, tjek kg-rating. Metalgear. Balance and før I tænder — ubalance slår motoren ihjel.",
+      buy: "I laver hel fugl, porchetta eller show-ananas mere end to gange om året på en grill I allerede har.",
+      skip: "I mangler stadig grillen — køb kugle eller gas først. Pølse på rist behøver ikke motor.",
+      query: "rotisseri grill universal",
+      label: "Weber rotisserie til Spirit",
+      guideHref: "/grej/rotisseri-til-grillen",
+      guideLabel: "Rotisseri-købsguiden",
+    },
+    {
+      id: "kugle",
+      title: "Weber Master-Touch GBS (kul)",
+      summary:
+        "Først ild og låg — så rotisseri. Kuglen er indgangen til indirekte varme. Rotisseri-kit kommer bagefter, når bredde og vægt matcher.",
+      buy: "I vil have grill + senere rotisseri, og røg/weekend er OK.",
+      skip: "Grillen står der allerede — køb kun motor og spyd. Vil have gas-hastighed: se vælg gasgrill.",
+      query: "kuglegrill kul",
+      label: "Weber Master-Touch GBS E-5755",
+      guideHref: "/grej/vaelg-kulgrill",
+      guideLabel: "Vælg kulgrill eller gas",
+    },
+  ],
+};
+
 export const GREJ_DECISIONS: Record<GrejDecisionId, GrejDecisionConfig> = {
   airfryer: AIRFRYER,
   stoebjernspande: STOEBJERNSPANDE,
@@ -1532,6 +1778,10 @@ export const GREJ_DECISIONS: Record<GrejDecisionId, GrejDecisionConfig> = {
   kulgrill: KULGRILL,
   bagestaal: BAGESTAAL,
   roeremaskine: ROEREMASKINE,
+  koldroegning: KOLDROEGNING,
+  ismaskine: ISMASKINE,
+  mandolin: MANDOLIN,
+  rotisseri: ROTISSERI,
 };
 
 export function getGrejDecision(

@@ -87,6 +87,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
   grill: [
     "vaelg-kulgrill",
     "vaelg-gasgrill",
+    "vaelg-rotisseri",
     "bedste-gasgrill",
     "traekul-og-briketter-i-indkoebskurven",
     "rotisseri-til-grillen",
@@ -113,6 +114,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
   "sous-vide": [
     "vaelg-sous-vide",
     "vaelg-vakuumpakker",
+    "vaelg-ismaskine",
     "sous-vide-stave",
     "vakuumpakkere",
     "chiffonflaske-sifon",
@@ -152,6 +154,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "tarteletjern-vs-koebte-skaller",
   ],
   roeg: [
+    "vaelg-koldroegning",
     "rygesmuld-flis-og-chunks",
     "koldroegningsbakke",
     "lage-sproejte-vs-toersaltning",
@@ -161,6 +164,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
   sylte: ["sildekrukker-patentglas", "fermenteringsglas"],
   dips: [
     "vaelg-stavblender",
+    "vaelg-koldroegning",
     "stavblender",
     "chiffonflaske-sifon",
     "espresso-vs-moccamaster",
@@ -177,6 +181,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "koekkenvaegt-vs-maalebaeger",
   ],
   pande: [
+    "vaelg-mandolin",
     "belaegning-teflon-keramik-staal",
     "kobbergryder",
     "peberkvaern-keramik-vs-plastik",
