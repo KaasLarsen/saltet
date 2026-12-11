@@ -8,6 +8,7 @@ export const GREJ_NAV = [
   { slug: "bedste-plancha", name: "Bedste plancha" },
   { slug: "plancha-vs-stobejern", name: "Plancha vs. støbejern" },
   { slug: "stoebejern-vs-carbonstaal", name: "Støbejern vs. carbonstål" },
+  { slug: "vaelg-gasgrill", name: "Vælg din gasgrill" },
   { slug: "bedste-gasgrill", name: "Bedste gasgrill" },
   { slug: "smashburger-grej", name: "Smashburger-grej" },
   { slug: "stoebejern-boerster-skrabere", name: "Børster til støbejern" },
@@ -26,6 +27,7 @@ export const GREJ_NAV = [
   { slug: "bagestaal-vs-bagesten", name: "Bagestål vs. sten" },
   { slug: "baalgrej-til-baghaven", name: "Bålgrej til baghaven" },
   { slug: "baaltang-log-lifter", name: "Båltænger og log-lifters" },
+  { slug: "vaelg-sous-vide", name: "Vælg sous vide" },
   { slug: "sous-vide-stave", name: "Sous vide-stave" },
   { slug: "vaelg-trykkoger", name: "Vælg din trykkoger" },
   { slug: "bedste-trykkoger", name: "Bedste trykkoger" },
@@ -81,6 +83,7 @@ export const GREJ_NAV = [
   { slug: "belaegning-teflon-keramik-staal", name: "Pande-belægning" },
   { slug: "kobbergryder", name: "Kobbergryder" },
   { slug: "termometer-til-andesteg", name: "Termometer til andesteg" },
+  { slug: "vaelg-kaffe", name: "Vælg kaffe-motor" },
   {
     slug: "espresso-vs-moccamaster",
     name: "Espresso vs. Moccamaster",

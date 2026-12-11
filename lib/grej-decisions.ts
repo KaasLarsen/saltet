@@ -9,7 +9,10 @@ export type GrejDecisionId =
   | "trykkoger"
   | "plancha"
   | "pizzaovn"
-  | "stegetermometer";
+  | "stegetermometer"
+  | "gasgrill"
+  | "sousvide"
+  | "kaffe";
 
 export interface DecisionChoice {
   id: string;
@@ -575,6 +578,255 @@ const STEGETERMOMETER: GrejDecisionConfig = {
   ],
 };
 
+const GASGRILL: GrejDecisionConfig = {
+  id: "gasgrill",
+  title: "Vælg din gasgrill",
+  intro: "To spørgsmål. Så får du Spirit, Genesis eller Napoleon — med aktuelle priser.",
+  startStepId: "brand",
+  steps: [
+    {
+      id: "brand",
+      question: "Weber-tryghed eller bedst value?",
+      choices: [
+        {
+          id: "value",
+          label: "Value uden toppris",
+          hint: "Zoner og låg — tjek brændere",
+          outcomeId: "napoleon",
+        },
+        {
+          id: "weber",
+          label: "Weber-økosystem",
+          hint: "Reservedele I kender",
+          nextStepId: "weber-level",
+        },
+      ],
+    },
+    {
+      id: "weber-level",
+      question: "Hverdagsgrill eller sommerkomfur?",
+      choices: [
+        {
+          id: "everyday",
+          label: "Hverdag / culotte",
+          hint: "Fire brændere uden Genesis-præmie",
+          outcomeId: "spirit",
+        },
+        {
+          id: "station",
+          label: "Seriøs station",
+          hint: "Gæster, côte de bœuf, mere power",
+          outcomeId: "genesis",
+        },
+      ],
+    },
+  ],
+  outcomes: [
+    {
+      id: "spirit",
+      title: "Weber Spirit E-410",
+      summary:
+        "Fire brændere, kendt reservedelsnet, forudsigelig hverdagsgrill. Culotte, burger, pølser — uden Genesis-præmie.",
+      buy: "I griller ugentligt og vil have Weber-sikkerhed uden Genesis-budget.",
+      skip: "I vil have max station/features, eller kun griller to gange om sommeren.",
+      query: "Weber Spirit E-410",
+      label: "Weber Spirit E-410 Gasgrill",
+      guideHref: "/grej/bedste-gasgrill",
+      guideLabel: "Hele gasgrill-guiden",
+    },
+    {
+      id: "genesis",
+      title: "Weber Genesis E-335W",
+      summary:
+        "Mere power og station-følelse. Når grillen er sommerens komfur, ikke et weekend-legetøj.",
+      buy: "Grillen er jeres sommerkomfur, og I vil have mere end Spirit.",
+      skip: "Spirit dækker allerede jeres uge — så er Genesis overkill.",
+      query: "Weber Genesis E-335W",
+      label: "Weber Genesis E-335W Gasgrill",
+      guideHref: "/grej/bedste-gasgrill",
+      guideLabel: "Hele gasgrill-guiden",
+    },
+    {
+      id: "napoleon",
+      title: "Napoleon Rogue 425",
+      summary:
+        "Solid 3–4 brænder-klasse uden kun at betale for logo. Til dig der vil have zoner og låg uden toppris.",
+      buy: "I vil have 3–4 brændere og låg uden toppris.",
+      skip: "I vil have Weber-økosystem (Crafted, reservedele I kender) for enhver pris.",
+      query: "Napoleon Rogue 425",
+      label: "Napoleon Rogue 425",
+      guideHref: "/grej/bedste-gasgrill",
+      guideLabel: "Hele gasgrill-guiden",
+    },
+  ],
+};
+
+const SOUSVIDE: GrejDecisionConfig = {
+  id: "sousvide",
+  title: "Vælg sous vide-setup",
+  intro: "To spørgsmål. Stav til steak, Wi-Fi til lange bade — eller vakuum hvis staven allerede er købt.",
+  startStepId: "need",
+  steps: [
+    {
+      id: "need",
+      question: "Hvad mangler I?",
+      choices: [
+        {
+          id: "has-stav",
+          label: "Vi har stav — mangler vakuum",
+          hint: "Lange bade og lager",
+          outcomeId: "vacuum",
+        },
+        {
+          id: "need-stav",
+          label: "Vi mangler staven",
+          hint: "Clip, watt, stabilitet",
+          nextStepId: "stav-type",
+        },
+      ],
+    },
+    {
+      id: "stav-type",
+      question: "Steak/weekend eller lange bade væk hjemmefra?",
+      choices: [
+        {
+          id: "steak",
+          label: "Steak og weekend",
+          hint: "Hjul + display slår appen",
+          outcomeId: "steba",
+        },
+        {
+          id: "long",
+          label: "Lange bade + fjernalarm",
+          hint: "Wi-Fi er rart når du er ude",
+          outcomeId: "anova",
+        },
+      ],
+    },
+  ],
+  outcomes: [
+    {
+      id: "steba",
+      title: "Steba SV 80",
+      summary:
+        "Solid clip, hjul og display. Til ribeye og weekend — uden konto, firmware og cloud.",
+      buy: "I laver steak og culotte i bad, og vil have ±0,5 °C uden app-teater.",
+      skip: "I kører ofte 24–36 timers bade væk hjemmefra og vil have fjernalarm.",
+      query: "sous vide stav",
+      label: "Steba SV 80",
+      guideHref: "/grej/sous-vide-stave",
+      guideLabel: "Sous vide-stav-guiden",
+    },
+    {
+      id: "anova",
+      title: "Anova Precision Cooker 3.0",
+      summary:
+        "Samme præcisionsklasse, plus app til lange bade. Køb Wi-Fi til brisket/pulled pork — ikke til første ribeye.",
+      buy: "I er ofte væk under lange bade og vil have alarm på telefonen.",
+      skip: "I kun laver steak i weekenden — så er hjul + display nok.",
+      query: "Anova sous vide",
+      label: "Anova Precision Cooker 3.0",
+      guideHref: "/grej/sous-vide-stave",
+      guideLabel: "Sous vide-stav-guiden",
+    },
+    {
+      id: "vacuum",
+      title: "OBH Nordica Season Pro (vakuumpakker)",
+      summary:
+        "Vakuum er nice til langt bad og lager — ikke nødvendigt til første ribeye med zip-pose.",
+      buy: "I har allerede stav og laver lange bade eller meal prep i poser.",
+      skip: "I kun laver korte steak-bade — vandfortrængning i zip-pose er nok.",
+      query: "vakuumpakker",
+      label: "OBH Nordica Season Pro 7941",
+      guideHref: "/grej/vakuumpakkere",
+      guideLabel: "Vakuumpakker-guiden",
+    },
+  ],
+};
+
+const KAFFE: GrejDecisionConfig = {
+  id: "kaffe",
+  title: "Vælg kaffe-motor",
+  intro: "To spørgsmål. Filterkande til gæster, espresso til dig — eller mælkeskummer hvis maskinen allerede står der.",
+  startStepId: "job",
+  steps: [
+    {
+      id: "job",
+      question: "Hvad er det primære job?",
+      choices: [
+        {
+          id: "guests",
+          label: "Kande til gæster / hverdag",
+          hint: "Én bryg, ti kopper",
+          outcomeId: "moccamaster",
+        },
+        {
+          id: "shots",
+          label: "Espresso / latte til dig",
+          hint: "Shots, tamp, mælk",
+          nextStepId: "espresso-extra",
+        },
+      ],
+    },
+    {
+      id: "espresso-extra",
+      question: "Har I allerede espressomaskine?",
+      choices: [
+        {
+          id: "need-machine",
+          label: "Nej — vi mangler maskinen",
+          hint: "Kværn + portafilter i én",
+          outcomeId: "sage",
+        },
+        {
+          id: "need-frother",
+          label: "Ja — vi mangler mikroskum",
+          hint: "Mælk uden damparm-kamp",
+          outcomeId: "frother",
+        },
+      ],
+    },
+  ],
+  outcomes: [
+    {
+      id: "moccamaster",
+      title: "Moccamaster KBG Select",
+      summary:
+        "Vand gennem malet kaffe i papir. 6 minutter, 1,25 liter. Maskinen du tænder mens du rydder risten.",
+      buy: "I vil have volumen og forudsigelighed til gæster og hverdagskande.",
+      skip: "I kun drikker espresso/latte og vil stå ved maskinen hver morgen.",
+      query: "Moccamaster KBG Select",
+      label: "Moccamaster KBG Select",
+      guideHref: "/grej/espresso-vs-moccamaster",
+      guideLabel: "Espresso vs. Moccamaster",
+    },
+    {
+      id: "sage",
+      title: "Sage Barista Express",
+      summary:
+        "Indbygget kværn, portafilter, damparm. Indgangen til ægte espresso — med den daglige opvask der følger med.",
+      buy: "I vil have to shots om morgenen og lyst til mælk — og accepterer tamp + rens.",
+      skip: "I skal servere otte kopper efter grill — så er filter hurtigere.",
+      query: "Sage Barista Express",
+      label: "Sage Barista Express",
+      guideHref: "/grej/espresso-vs-moccamaster",
+      guideLabel: "Espresso vs. Moccamaster",
+    },
+    {
+      id: "frother",
+      title: "Sage SMF600 mælkeskummer",
+      summary:
+        "Mikroskum uden at kæmpe med damparmen. Til dig der allerede har espresso og vil have latte der holder.",
+      buy: "Maskinen står der, men mælken bliver store bobler i stedet for mikroskum.",
+      skip: "I mangler stadig maskinen — køb Barista Express først.",
+      query: "Sage SMF600",
+      label: "Sage SMF600",
+      guideHref: "/grej/maelkeskummer-mikroskum",
+      guideLabel: "Mælkeskummer-guiden",
+    },
+  ],
+};
+
 export const GREJ_DECISIONS: Record<GrejDecisionId, GrejDecisionConfig> = {
   airfryer: AIRFRYER,
   stoebjernspande: STOEBJERNSPANDE,
@@ -582,6 +834,9 @@ export const GREJ_DECISIONS: Record<GrejDecisionId, GrejDecisionConfig> = {
   plancha: PLANCHA,
   pizzaovn: PIZZAOVN,
   stegetermometer: STEGETERMOMETER,
+  gasgrill: GASGRILL,
+  sousvide: SOUSVIDE,
+  kaffe: KAFFE,
 };
 
 export function getGrejDecision(

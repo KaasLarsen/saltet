@@ -79,6 +79,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "espresso-vs-moccamaster",
   ],
   grill: [
+    "vaelg-gasgrill",
     "bedste-gasgrill",
     "traekul-og-briketter-i-indkoebskurven",
     "rotisseri-til-grillen",
@@ -103,6 +104,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "maelkeskummer-mikroskum",
   ],
   "sous-vide": [
+    "vaelg-sous-vide",
     "sous-vide-stave",
     "vakuumpakkere",
     "chiffonflaske-sifon",
@@ -154,6 +156,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "roegpistol-smoking-gun",
   ],
   drikke: [
+    "vaelg-kaffe",
     "espresso-vs-moccamaster",
     "maelkeskummer-mikroskum",
     "termokande-til-mad",
