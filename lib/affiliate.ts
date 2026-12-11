@@ -1315,7 +1315,7 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
       "Danskproduceret rund sten til grill — holder varmen, så bunden bliver sprød pizza efter pizza.",
     ctaLabel: "Se Fredstone Ø 36",
     variant: "grej",
-    grejSlugs: ["bagestaal-vs-bagesten", "pizzasten-rengoering"],
+    grejSlugs: ["vaelg-bagestaal", "bagestaal-vs-bagesten", "pizzasten-rengoering"],
   },
   "fredstone-bagesten": {
     id: "fredstone-bagesten",
@@ -1842,7 +1842,7 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
       "Induktionskande med variabel temp og to skumskiver — café-skum uden damparm.",
     ctaLabel: "Sammenlign priser",
     variant: "grej",
-    grejSlugs: ["maelkeskummer-mikroskum", "espresso-vs-moccamaster"],
+    grejSlugs: ["vaelg-maelkeskummer", "maelkeskummer-mikroskum", "espresso-vs-moccamaster"],
   },
   "subminimal-nanofoamer-lithium": {
     id: "subminimal-nanofoamer-lithium",
@@ -1853,7 +1853,7 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
       "USB-C håndskummer med NanoScreen — mikroskum til latte art uden espressomaskine.",
     ctaLabel: "Sammenlign priser",
     variant: "grej",
-    grejSlugs: ["maelkeskummer-mikroskum"],
+    grejSlugs: ["vaelg-maelkeskummer", "maelkeskummer-mikroskum"],
   },
   "severin-sm-3585": {
     id: "severin-sm-3585",
@@ -1864,7 +1864,7 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
       "Induktionskande 500 ml med varm/kold skum og chokoladeprogram — hverdagsmellemklasse.",
     ctaLabel: "Sammenlign priser",
     variant: "grej",
-    grejSlugs: ["maelkeskummer-mikroskum"],
+    grejSlugs: ["vaelg-maelkeskummer", "maelkeskummer-mikroskum"],
   },
   "smeg-mff11": {
     id: "smeg-mff11",
@@ -1875,7 +1875,7 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
       "Retro induktionskande med seks programmer — design først, skum som bonus.",
     ctaLabel: "Sammenlign priser",
     variant: "grej",
-    grejSlugs: ["maelkeskummer-mikroskum"],
+    grejSlugs: ["vaelg-maelkeskummer", "maelkeskummer-mikroskum"],
   },
   "bodum-schiuma": {
     id: "bodum-schiuma",
@@ -1886,7 +1886,7 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
       "Batteridrevet håndpisker til kakao og cappuccino-hat — billig, ikke latte art.",
     ctaLabel: "Sammenlign priser",
     variant: "grej",
-    grejSlugs: ["maelkeskummer-mikroskum"],
+    grejSlugs: ["vaelg-maelkeskummer", "maelkeskummer-mikroskum"],
   },
   "nespresso-aeroccino-3": {
     id: "nespresso-aeroccino-3",
@@ -1897,7 +1897,7 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
       "Én knap, 120 ml skum — klassisk Nespresso-cappuccino uden damparm.",
     ctaLabel: "Sammenlign priser",
     variant: "grej",
-    grejSlugs: ["maelkeskummer-mikroskum"],
+    grejSlugs: ["vaelg-maelkeskummer", "maelkeskummer-mikroskum"],
   },
   "nespresso-aeroccino-4": {
     id: "nespresso-aeroccino-4",
@@ -1908,7 +1908,7 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
       "Fire opskriftsknapper og opvaskemaskine — Aeroccino med mindre drama.",
     ctaLabel: "Sammenlign priser",
     variant: "grej",
-    grejSlugs: ["maelkeskummer-mikroskum"],
+    grejSlugs: ["vaelg-maelkeskummer", "maelkeskummer-mikroskum"],
   },
   "nespresso-barista-recipe-maker": {
     id: "nespresso-barista-recipe-maker",
@@ -1919,7 +1919,7 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
       "Induktionskande med opskrifter — premium Nespresso-skum vs. Sage Milk Café.",
     ctaLabel: "Søg priser",
     variant: "grej",
-    grejSlugs: ["maelkeskummer-mikroskum"],
+    grejSlugs: ["vaelg-maelkeskummer", "maelkeskummer-mikroskum"],
   },
 
   // --- Freehand Coffee Club (1 kg bønner) ---
@@ -1932,7 +1932,7 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
       "Mørkristet espresso-blend til hverdagen — 1 kg, ikke catering-sække.",
     ctaLabel: "Køb Buono 1 kg",
     variant: "grocery",
-    grejSlugs: ["espresso-vs-moccamaster", "maelkeskummer-mikroskum"],
+    grejSlugs: ["espresso-vs-moccamaster", "vaelg-maelkeskummer", "maelkeskummer-mikroskum"],
   },
   "freehand-firmly": {
     id: "freehand-firmly",
@@ -2035,7 +2035,7 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
     description: "Espresso-ristning til shots, tonic og dirty chai.",
     ctaLabel: "Køb Espresso HB",
     variant: "grocery",
-    grejSlugs: ["espresso-vs-moccamaster", "maelkeskummer-mikroskum"],
+    grejSlugs: ["espresso-vs-moccamaster", "vaelg-maelkeskummer", "maelkeskummer-mikroskum"],
   },
 
   // --- Kaffepro (Adtraction) ---
