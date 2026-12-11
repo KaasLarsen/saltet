@@ -51,6 +51,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
   ],
   pizzaovn: [
     "vaelg-pizzaovn",
+    "vaelg-bagestaal",
     "hvilken-pizzaovn",
     "bagestaal-vs-bagesten",
     "infrared-termometer-pizza",
@@ -64,6 +65,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "grillhandske-laeder-silikone-kevlar",
   ],
   ovn: [
+    "vaelg-bagestaal",
     "bagestaal-vs-bagesten",
     "koekkenvaegt-vs-maalebaeger",
     "haevekasser-pizzadej",
@@ -83,6 +85,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "espresso-vs-moccamaster",
   ],
   grill: [
+    "vaelg-kulgrill",
     "vaelg-gasgrill",
     "bedste-gasgrill",
     "traekul-og-briketter-i-indkoebskurven",
@@ -117,6 +120,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "termokande-til-mad",
   ],
   roeremaskine: [
+    "vaelg-roeremaskine",
     "vaelg-koedhakker",
     "koedhakkere",
     "spiral-vs-planetarisk-roeremaskine",
@@ -166,6 +170,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
   ],
   drikke: [
     "vaelg-kaffe",
+    "vaelg-maelkeskummer",
     "espresso-vs-moccamaster",
     "maelkeskummer-mikroskum",
     "termokande-til-mad",

@@ -19,7 +19,11 @@ export type GrejDecisionId =
   | "vakuumpakker"
   | "koedhakker"
   | "stoebjernsgryde"
-  | "stavblender";
+  | "stavblender"
+  | "maelkeskummer"
+  | "kulgrill"
+  | "bagestaal"
+  | "roeremaskine";
 
 export interface DecisionChoice {
   id: string;
@@ -1265,6 +1269,248 @@ const STAVBLENDER: GrejDecisionConfig = {
   ],
 };
 
+const MAELKESKUMMER: GrejDecisionConfig = {
+  id: "maelkeskummer",
+  title: "Vælg mælkeskummer",
+  intro: "To spørgsmål. Magnet-kande til latte — eller manuel pisk til mikroskum uden damparm.",
+  startStepId: "method",
+  steps: [
+    {
+      id: "method",
+      question: "Automatisk kande eller manuel pisk?",
+      choices: [
+        {
+          id: "auto",
+          label: "Automatisk kande",
+          hint: "Varmer og pisker selv",
+          nextStepId: "auto-level",
+        },
+        {
+          id: "manual",
+          label: "Manuel / mini-pisker",
+          hint: "Du styrer temperaturen",
+          outcomeId: "nano",
+        },
+      ],
+    },
+    {
+      id: "auto-level",
+      question: "Mikroskum til latte — eller hurtig skumhat?",
+      choices: [
+        {
+          id: "pro",
+          label: "Mikroskum / latte art",
+          hint: "Temperaturstop, blank skum",
+          outcomeId: "sage",
+        },
+        {
+          id: "budget",
+          label: "Hurtig hverdagsskummer",
+          hint: "Nespresso-sporet, billigere",
+          outcomeId: "aeroccino",
+        },
+      ],
+    },
+  ],
+  outcomes: [
+    {
+      id: "sage",
+      title: "Sage The Milk Café SMF600",
+      summary:
+        "Magnet-skummer med temperaturkontrol. Stop ved 60–65 °C — ellers dør proteinerne, og du får boblebad i stedet for fløjl.",
+      buy: "I drikker latte ofte og vil have blankt mikroskum uden damparm-kamp.",
+      skip: "I kun vil have varm skumhat til kakao — så er Aeroccino nok.",
+      query: "Sage SMF600",
+      label: "Sage The Milk Café SMF600",
+      guideHref: "/grej/maelkeskummer-mikroskum",
+      guideLabel: "Mælkeskummer-guiden",
+    },
+    {
+      id: "aeroccino",
+      title: "Nespresso Aeroccino 4",
+      summary:
+        "Hurtig hverdagsskummer. Fin til kakao og simpel skum — ikke café-mikroskum. Stop den før mælken koger.",
+      buy: "I vil have varm skum hurtigt uden at betale Sage-præmie.",
+      skip: "I jagter latte art og blank overflade — så er Sage eller NanoFoamer bedre.",
+      query: "Nespresso Aeroccino 4",
+      label: "Nespresso Aeroccino 4",
+      guideHref: "/grej/maelkeskummer-mikroskum",
+      guideLabel: "Mælkeskummer-guiden",
+    },
+    {
+      id: "nano",
+      title: "Subminimal NanoFoamer Lithium",
+      summary:
+        "Manuel mini-pisker der faktisk kan mikroskum. Du varmer mælken selv til 60–65 °C — så pisker du net, ikke boblebad.",
+      buy: "I vil styre temperaturen selv og have portabelt grej uden kande på bordet.",
+      skip: "I vil trykke én knap og gå — så er magnet-kande nemmere.",
+      query: "Subminimal NanoFoamer Lithium",
+      label: "Subminimal NanoFoamer Lithium",
+      guideHref: "/grej/maelkeskummer-mikroskum",
+      guideLabel: "Mælkeskummer-guiden",
+    },
+  ],
+};
+
+const KULGRILL: GrejDecisionConfig = {
+  id: "kulgrill",
+  title: "Vælg grill: kul eller gas",
+  intro: "Ét spørgsmål. Kuglegrill til røg og weekend — eller gas når tirsdag skal være klar på fem minutter.",
+  startStepId: "fuel",
+  steps: [
+    {
+      id: "fuel",
+      question: "Hvad vinder hos jer — røg eller hastighed?",
+      choices: [
+        {
+          id: "smoke",
+          label: "Røg / weekend / hele dyr",
+          hint: "Kul, låg, tålmodighed",
+          outcomeId: "kugle",
+        },
+        {
+          id: "speed",
+          label: "Tirsdag på fem minutter",
+          hint: "Tænd og steg — gas",
+          outcomeId: "spirit",
+        },
+      ],
+    },
+  ],
+  outcomes: [
+    {
+      id: "kugle",
+      title: "Weber Master-Touch GBS (kul)",
+      summary:
+        "Kuglegrill med låg. Røg, zoner, hele dyr. Du betaler i tændingstid og aske — og får den smag gas ikke kan lyve sig til.",
+      buy: "I griller i weekenden, vil have røg, og accepterer 20–40 minutter før kødet rammer risten.",
+      skip: "I skal have smash og pølser klar på fem minutter midt i ugen — så vinder gas.",
+      query: "kuglegrill kul",
+      label: "Weber Master-Touch GBS E-5755",
+      guideHref: "/grej/gas-plancha-vs-kul-grill",
+      guideLabel: "Gas-plancha vs. kul-grill",
+    },
+    {
+      id: "spirit",
+      title: "Weber Spirit E-410 (gas)",
+      summary:
+        "Tænd. Fem minutter. Hverdagsgas uden aske. Usikker på Spirit vs. Genesis vs. value? Tag den fulde gasgrill-genvej bagefter.",
+      buy: "I griller midt i ugen og vil have varme uden at babye briketter.",
+      skip: "Røg og lav-og-langsom er hovedjobbet — så er kuglen det rigtige køb.",
+      query: "Weber Spirit E-410",
+      label: "Weber Spirit E-410 Gasgrill",
+      guideHref: "/grej/vaelg-gasgrill",
+      guideLabel: "Vælg gasgrill på 30 sekunder",
+    },
+  ],
+};
+
+const BAGESTAAL: GrejDecisionConfig = {
+  id: "bagestaal",
+  title: "Vælg bagestål eller sten",
+  intro: "Ét spørgsmål. 6 mm stål til pizza-leopard i hjemmeovn — eller sten til focaccia og langt brød.",
+  startStepId: "bake",
+  steps: [
+    {
+      id: "bake",
+      question: "Hvad bager I primært?",
+      choices: [
+        {
+          id: "pizza",
+          label: "Pizza / leopard i hjemmeovn",
+          hint: "Hurtig varme til bunden",
+          outcomeId: "steel",
+        },
+        {
+          id: "bread",
+          label: "Focaccia / langt brød",
+          hint: "Længere bagetid, blødere sæt",
+          outcomeId: "stone",
+        },
+      ],
+    },
+  ],
+  outcomes: [
+    {
+      id: "steel",
+      title: "Bagestål 6 mm",
+      summary:
+        "Stål leder varme nu. 30–45 min forvarm på max. Det tætteste I kommer på leopard uden haveovn. Vend pladen midt i sessionen.",
+      buy: "I bager pizza i køkkenovnen og vil have chok i bunden — ikke bleg bund.",
+      skip: "I mest bager focaccia og langt brød — sten eller gryde er klassikeren.",
+      query: "bagestål pizza 6 mm",
+      label: "Gastrotools Bagestål",
+      guideHref: "/grej/bagestaal-vs-bagesten",
+      guideLabel: "Bagestål vs. bagesten",
+    },
+    {
+      id: "stone",
+      title: "Ildfast pizzasten",
+      summary:
+        "Sten holder varme og afgiver den langsommere. 45–60 min forvarm. Fin til focaccia og brød der skal bage længe — blødere sæt end stål.",
+      buy: "I bager focaccia, fladt brød og vil have billigere indgang end 6 mm stål.",
+      skip: "I jagter pizza-leopard i hjemmeovn — så vinder stål.",
+      query: "pizzasten ildfast",
+      label: "Weber Crafted Gourmet pizzasten",
+      guideHref: "/grej/bagestaal-vs-bagesten",
+      guideLabel: "Bagestål vs. bagesten",
+    },
+  ],
+};
+
+const ROEREMASKINE: GrejDecisionConfig = {
+  id: "roeremaskine",
+  title: "Vælg røremaskine-setup",
+  intro: "Ét spørgsmål. Planetarisk til hverdag — eller hakker-tilbehør hvis maskinen allerede står der.",
+  startStepId: "need",
+  steps: [
+    {
+      id: "need",
+      question: "Hvad mangler I?",
+      choices: [
+        {
+          id: "mixer",
+          label: "Selve maskinen",
+          hint: "Kage, creme, hverdagsdej",
+          outcomeId: "artisan",
+        },
+        {
+          id: "grinder",
+          label: "Hakker til den vi har",
+          hint: "Smash-fars, kebab, medister",
+          outcomeId: "attachment",
+        },
+      ],
+    },
+  ],
+  outcomes: [
+    {
+      id: "artisan",
+      title: "KitchenAid Artisan 5KSM125",
+      summary:
+        "Planetarisk: én maskine til kage, creme og dej. Pizza over 70 % hydrering: korte ælt, pause, termometer — ellers bliver dejen for varm. Spiralælter er næste opgradering når pizza er sport.",
+      buy: "I vil have én maskine til hverdag og accepterer pause + termometer til våd pizzadej.",
+      skip: "Maskinen står der allerede, og I kun mangler at hakke kød — køb tilbehør.",
+      query: "KitchenAid Artisan 5KSM125",
+      label: "KitchenAid Artisan 5KSM125",
+      guideHref: "/grej/spiral-vs-planetarisk-roeremaskine",
+      guideLabel: "Spiral vs. planetarisk",
+    },
+    {
+      id: "attachment",
+      title: "KitchenAid-hakker-tilbehør",
+      summary:
+        "Metalhus på den motor I har. Fint til 800 g smash-fars — ikke til 3 kg i træk. Koldt kød, metal-snekke.",
+      buy: "Artisan står der, I hakker burger/kebab i weekenden, og I vil ikke købe endnu en motor.",
+      skip: "I mangler stadig selve røremaskinen — køb Artisan først. Kg-smash: se vælg kødhakker.",
+      query: "kødhakker tilbehør røremaskine",
+      label: "KitchenAid 5KSMFGA hakker-tilbehør",
+      guideHref: "/grej/koedhakkere",
+      guideLabel: "Kødhakker-guiden",
+    },
+  ],
+};
+
 export const GREJ_DECISIONS: Record<GrejDecisionId, GrejDecisionConfig> = {
   airfryer: AIRFRYER,
   stoebjernspande: STOEBJERNSPANDE,
@@ -1282,6 +1528,10 @@ export const GREJ_DECISIONS: Record<GrejDecisionId, GrejDecisionConfig> = {
   koedhakker: KOEDHAKKER,
   stoebjernsgryde: STOEBJERNSGRYDE,
   stavblender: STAVBLENDER,
+  maelkeskummer: MAELKESKUMMER,
+  kulgrill: KULGRILL,
+  bagestaal: BAGESTAAL,
+  roeremaskine: ROEREMASKINE,
 };
 
 export function getGrejDecision(
