@@ -5,6 +5,7 @@ import { categoryNavLabel } from "./category-nav";
 /** Opskriftskategori → grej-slugs (krydslinks + nav-filtre). */
 export const CATEGORY_GREJ: Record<string, readonly string[]> = {
   airfryer: [
+    "vaelg-airfryer",
     "bedste-airfryer",
     "airfryer-vs-ovn-opgoer",
     "airfryer-tilbehoer",
@@ -20,6 +21,7 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "tarteletjern-vs-koebte-skaller",
   ],
   stobejern: [
+    "vaelg-stoebjernspande",
     "bedste-stoebjernspande",
     "stoebjern-rene-skole",
     "plancha-vs-stobejern",
@@ -108,7 +110,11 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "spiral-vs-planetarisk-roeremaskine",
     "poelseroer-vs-poelsestopper",
   ],
-  trykkoger: ["bedste-trykkoger", "trykkoger-vs-slowcooker"],
+  trykkoger: [
+    "vaelg-trykkoger",
+    "bedste-trykkoger",
+    "trykkoger-vs-slowcooker",
+  ],
   dehydrator: ["dehydrator-koebsguide"],
   fermentering: [
     "fermenteringsglas",

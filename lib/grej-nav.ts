@@ -2,6 +2,7 @@
 
 export const GREJ_NAV = [
   { slug: "stoebjern-rene-skole", name: "Støbejerns-rene-skole" },
+  { slug: "vaelg-stoebjernspande", name: "Vælg støbejernspande" },
   { slug: "bedste-stoebjernspande", name: "Bedste støbejernspande" },
   { slug: "bedste-plancha", name: "Bedste plancha" },
   { slug: "plancha-vs-stobejern", name: "Plancha vs. støbejern" },
@@ -9,6 +10,7 @@ export const GREJ_NAV = [
   { slug: "bedste-gasgrill", name: "Bedste gasgrill" },
   { slug: "smashburger-grej", name: "Smashburger-grej" },
   { slug: "stoebejern-boerster-skrabere", name: "Børster til støbejern" },
+  { slug: "vaelg-airfryer", name: "Vælg din airfryer" },
   { slug: "bedste-airfryer", name: "Bedste airfryer" },
   { slug: "airfryer-vs-ovn-opgoer", name: "Airfryer vs. ovn" },
   { slug: "airfryer-tilbehoer", name: "Airfryer-tilbehør" },
@@ -23,6 +25,7 @@ export const GREJ_NAV = [
   { slug: "baalgrej-til-baghaven", name: "Bålgrej til baghaven" },
   { slug: "baaltang-log-lifter", name: "Båltænger og log-lifters" },
   { slug: "sous-vide-stave", name: "Sous vide-stave" },
+  { slug: "vaelg-trykkoger", name: "Vælg din trykkoger" },
   { slug: "bedste-trykkoger", name: "Bedste trykkoger" },
   { slug: "trykkoger-vs-slowcooker", name: "Trykkoger vs. slowcooker" },
   { slug: "dehydrator-koebsguide", name: "Dehydrator" },

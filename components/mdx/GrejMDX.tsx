@@ -1,3 +1,4 @@
+import { GrejDecision } from "@/components/GrejDecision";
 import { PriceRunnerWidget } from "@/components/PriceRunnerWidget";
 import {
   BuyIf,
@@ -14,4 +15,5 @@ export const grejMdxComponents = {
   GrejPick,
   BuyIf,
   GrejPromo,
+  GrejDecision,
 };
