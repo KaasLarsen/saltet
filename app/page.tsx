@@ -229,7 +229,7 @@ export default function HomePage() {
               Vælg grej på 30 sekunder
             </h2>
             <p className="mx-auto mt-3 max-w-md text-sm text-bone/55">
-              To spørgsmål — ét konkret bud med aktuelle priser. Ingen
+              To spørgsmål, ét konkret bud med aktuelle priser — uden
               brochure-roman først.
             </p>
           </div>
