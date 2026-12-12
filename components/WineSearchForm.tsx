@@ -43,7 +43,7 @@ export function WineSearchForm({
           name="q"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="Flæskesteg, and, nytår…"
+          placeholder="Flæskesteg, bøf, laks, pizza…"
           className={`min-w-0 flex-1 bg-transparent px-4 py-3.5 text-bone outline-none placeholder:text-smoke ${
             isHome ? "text-base md:text-lg" : "text-sm"
           }`}

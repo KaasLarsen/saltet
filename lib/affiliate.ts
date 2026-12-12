@@ -14,6 +14,7 @@ import {
   PROSHOP_PRODUCTS,
   RITO_PRODUCTS,
   JOHNSEN_WINE_PRODUCTS,
+  BUUS_VINE_PRODUCTS,
   KAFFE_KONCEPT_PRODUCTS,
   LAURIDSEN_VINE_PRODUCTS,
   WINTHER_PRODUCTS,
@@ -29,6 +30,7 @@ import {
 import type { Recipe } from "@/lib/types";
 import {
   BETTERFEAST_TRACKING,
+  BUUS_VINE_BANNER_ID,
   BOLIGCENTER_BANNER_ID,
   DH_WINES_BANNER_ID,
   DH_WINES_SHOP_URL,
@@ -1581,6 +1583,201 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
     description:
       "Pinot fra Bourgogne med syre til andefedt. Ca. 209 kr.",
     ctaLabel: "Køb Bourgogne-pinot",
+    variant: "wine",
+  },
+  "dh-montes-cabernet": {
+    id: "dh-montes-cabernet",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.montesCabernet
+    ),
+    label: "Montes Alpha Cabernet Reserva 2022",
+    merchant: "DH Wines",
+    description:
+      "Cabernet med moden tannin til bøf og stegeskorpe. Ca. 129 kr.",
+    ctaLabel: "Køb Cabernet til bøffen",
+    variant: "wine",
+  },
+  "dh-vinaria-malbec": {
+    id: "dh-vinaria-malbec",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.vinariaMalbec
+    ),
+    label: "Vinaria din Vale Malbec 2022",
+    merchant: "DH Wines",
+    description:
+      "Malbec med mørk frugt til ribeye og culotte. Ca. 149 kr.",
+    ctaLabel: "Køb Malbec",
+    variant: "wine",
+  },
+  "dh-protea-shiraz": {
+    id: "dh-protea-shiraz",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.proteaShiraz
+    ),
+    label: "Protea Shiraz 2023",
+    merchant: "DH Wines",
+    description:
+      "Shiraz med peber til grillet okse. Ca. 119 kr.",
+    ctaLabel: "Køb Shiraz",
+    variant: "wine",
+  },
+  "dh-paradise-chardonnay": {
+    id: "dh-paradise-chardonnay",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.paradiseChardonnay
+    ),
+    label: "Paradise Valley Chardonnay Unwooded 2023",
+    merchant: "DH Wines",
+    description:
+      "Ulagret chardonnay til kylling og flødesovs. Ca. 129 kr.",
+    ctaLabel: "Køb chardonnay",
+    variant: "wine",
+  },
+  "dh-reinisch-pinot": {
+    id: "dh-reinisch-pinot",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.reinischPinot
+    ),
+    label: "Johanneshof Reinisch Pinot Noir 2023",
+    merchant: "DH Wines",
+    description:
+      "Let østrigsk pinot til grillet kylling med skind. Ca. 149 kr.",
+    ctaLabel: "Køb pinot til kyllingen",
+    variant: "wine",
+  },
+  "dh-mount-fishtail-sb": {
+    id: "dh-mount-fishtail-sb",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.mountFishtailSauvignon
+    ),
+    label: "Mount Fishtail Sauvignon Blanc 2025",
+    merchant: "DH Wines",
+    description:
+      "Sauvignon blanc med syre til laks. Ca. 129 kr.",
+    ctaLabel: "Køb sauvignon til laksen",
+    variant: "wine",
+  },
+  "dh-scout-riesling": {
+    id: "dh-scout-riesling",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.scoutRiesling
+    ),
+    label: "Scout Riesling Trocken 2024",
+    merchant: "DH Wines",
+    description:
+      "Tør Mosel-riesling til fed fisk. Ca. 129 kr.",
+    ctaLabel: "Køb riesling",
+    variant: "wine",
+  },
+  "dh-trottieres-chenin": {
+    id: "dh-trottieres-chenin",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.trottieresChenin
+    ),
+    label: "Trottières Chenin Blanc 2024",
+    merchant: "DH Wines",
+    description:
+      "Loire-chenin med syre til laks og citron. Ca. 149 kr.",
+    ctaLabel: "Køb chenin",
+    variant: "wine",
+  },
+  "dh-salcheto-chianti": {
+    id: "dh-salcheto-chianti",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.salchetoChianti
+    ),
+    label: "Salcheto Chianti Biskero 2024",
+    merchant: "DH Wines",
+    description:
+      "Økologisk chianti til pizza med tomat. Ca. 129 kr.",
+    ctaLabel: "Køb chianti",
+    variant: "wine",
+  },
+  "dh-vinosia-primitivo": {
+    id: "dh-vinosia-primitivo",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.vinosiaPrimitivo
+    ),
+    label: "Vinosia Primitivo Salento 2024",
+    merchant: "DH Wines",
+    description:
+      "Primitivo med mørk frugt til ost og tomatsovs. Ca. 129 kr.",
+    ctaLabel: "Køb primitivo",
+    variant: "wine",
+  },
+  "dh-prato-barbera": {
+    id: "dh-prato-barbera",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.pratoBarbera
+    ),
+    label: "Prato d'Oro Barbera d'Alba 2024",
+    merchant: "DH Wines",
+    description:
+      "Barbera d'Alba med syre til margherita. Ca. 139 kr.",
+    ctaLabel: "Køb barbera",
+    variant: "wine",
+  },
+  "johnsen-ste-michelle-cab": {
+    id: "johnsen-ste-michelle-cab",
+    href: partnerAdsProductUrl(
+      JOHNSEN_WINE_BANNER_ID,
+      JOHNSEN_WINE_PRODUCTS.steMichelleCabernet
+    ),
+    label: "Ste. Michelle Cabernet Sauvignon",
+    merchant: "Johnsen Wine",
+    description:
+      "Cabernet fra Washington til bøf — en anden shop end DH. Ca. 149 kr.",
+    ctaLabel: "Køb Ste. Michelle",
+    variant: "wine",
+  },
+  "johnsen-hors-norme-sb": {
+    id: "johnsen-hors-norme-sb",
+    href: partnerAdsProductUrl(
+      JOHNSEN_WINE_BANNER_ID,
+      JOHNSEN_WINE_PRODUCTS.horsNormeSauvignon
+    ),
+    label: "Sauvignon Blanc Hors-Norme 2024",
+    merchant: "Johnsen Wine",
+    description:
+      "Loire-sauvignon til laks. Ca. 165 kr.",
+    ctaLabel: "Køb Loire-sauvignon",
+    variant: "wine",
+  },
+  "buus-aime-riesling": {
+    id: "buus-aime-riesling",
+    href: partnerAdsProductUrl(
+      BUUS_VINE_BANNER_ID,
+      BUUS_VINE_PRODUCTS.aimeRiesling
+    ),
+    label: "Aimé Stentz Riesling 2024",
+    merchant: "Buus Vine",
+    description:
+      "Alsace-riesling til kylling, når sovsen er syrlig. Ca. 149 kr.",
+    ctaLabel: "Køb riesling",
+    variant: "wine",
+  },
+  "buus-spinosa-chianti": {
+    id: "buus-spinosa-chianti",
+    href: partnerAdsProductUrl(
+      BUUS_VINE_BANNER_ID,
+      BUUS_VINE_PRODUCTS.spinosaChianti
+    ),
+    label: "La Spinosa Chianti Colli Fiorentini 2023",
+    merchant: "Buus Vine",
+    description:
+      "Chianti til pizza fra en anden shop. Ca. 125 kr.",
+    ctaLabel: "Køb chianti",
     variant: "wine",
   },
   "winther-oriol-cava": {

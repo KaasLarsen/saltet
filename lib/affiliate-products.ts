@@ -36,6 +36,31 @@ export const DH_WINES_PRODUCTS = {
     "https://dhwines.dk/products/cremant-de-bourgogne-brut-cave-de-bissey",
   yvesLoisonChampagne:
     "https://dhwines.dk/products/yves-loison-champagne-clovis-brut",
+  /** Bøf */
+  montesCabernet:
+    "https://dhwines.dk/products/montes-alpha-cabernet-sauvignon-reserva-colchagua-2022",
+  vinariaMalbec: "https://dhwines.dk/products/vinaria-din-vale-malbec",
+  proteaShiraz:
+    "https://dhwines.dk/products/anthonij-rupert-protea-shiraz-2023",
+  /** Kylling */
+  paradiseChardonnay:
+    "https://dhwines.dk/products/paradise-valley-chardonnay-unwooded-2023",
+  reinischPinot:
+    "https://dhwines.dk/products/johanneshof-reinisch-pinot-noir-2023-thermenregion-oko",
+  /** Laks */
+  mountFishtailSauvignon:
+    "https://dhwines.dk/products/mount-fishtail-sauvignon-blanc-2025",
+  scoutRiesling:
+    "https://dhwines.dk/products/scout-riesling-trocken-mosel-2024",
+  trottieresChenin:
+    "https://dhwines.dk/products/domaine-des-trottieres-chenin-blanc-clair-de-lune-2024",
+  /** Pizza */
+  salchetoChianti:
+    "https://dhwines.dk/products/salcheto-chianti-biskero-oko-docg-2024",
+  vinosiaPrimitivo:
+    "https://dhwines.dk/products/vinosia-est-2004-primitivo-salento-2023",
+  pratoBarbera:
+    "https://dhwines.dk/products/prato-d-oro-barbera-d-alba-doc-2024",
 } as const;
 
 /** Winther Vin — kategorier via banner 76692. Flasken via produktfeed 76708. */
@@ -52,6 +77,16 @@ export const WINTHER_PRODUCTS = {
 export const JOHNSEN_WINE_PRODUCTS = {
   moulinDeole:
     "https://www.johnsenwine.dk/produkt/cotes-du-rhone-grande-reserve-marquis-moulin-deole-2024/",
+  steMichelleCabernet:
+    "https://www.johnsenwine.dk/produkt/ste-michelle-cabernet-sauvignon-limited-edition-2019/",
+  horsNormeSauvignon:
+    "https://www.johnsenwine.dk/produkt/sauvignon-blanc-hors-norme-loire-2024-domaine-steve-millet/",
+} as const;
+
+/** Buus Vine — feed 118149/4450 */
+export const BUUS_VINE_PRODUCTS = {
+  aimeRiesling: "https://buusvine.dk/vare/aimestentz-riesling-2024/",
+  spinosaChianti: "https://buusvine.dk/vare/chianti-colli-fiorentini/",
 } as const;
 
 /** Lauridsen Vine — feed 116085/4230 */

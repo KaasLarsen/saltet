@@ -26,6 +26,10 @@ Pairing-siderne har stadig tre DH Wines-flasker. `extraPick` er én flaske fra e
 - Flæskesteg: Johnsen, Côtes-du-Rhône Marquis Moulin d'Eole 2024
 - And: Lauridsen, Mommessin Bourgogne Pinot Noir
 - Nytår: Winther, Oriol Rossell Cava Brut 2020 (produktbanner `76708`)
+- Bøf: Johnsen, Ste. Michelle Cabernet Sauvignon
+- Kylling: Buus, Aimé Stentz Riesling 2024
+- Laks: Johnsen, Sauvignon Blanc Hors-Norme 2024
+- Pizza: Buus, La Spinosa Chianti Colli Fiorentini 2023 (banner `118149`)
 
 ## Ny flaske
 

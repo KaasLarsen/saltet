@@ -45,6 +45,9 @@ export const JOHNSEN_WINE_BANNER_ID = "114732";
 /** Lauridsen Vine — produktfeed 116085/4230. Samme banner i vareurl. */
 export const LAURIDSEN_VINE_BANNER_ID = "116085";
 
+/** Buus Vine — produktfeed 118149/4450. Samme banner i vareurl. */
+export const BUUS_VINE_BANNER_ID = "118149";
+
 /**
  * Sablen.dk — personligt graverede champagnesabler.
  * Display-banner 110928; intet produktfeed endnu — shop/collection-URL’er.

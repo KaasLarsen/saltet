@@ -1130,6 +1130,33 @@ export const PRICERUNNER_PRODUCTS: Record<string, PriceRunnerProduct> = {
     slugPath: "Vine/Bodegas-Muga-Cava-Conde-de-Haro-Sammenlign-Priser",
     label: "Bodegas Muga Cava Conde de Haro",
   },
+  "Kaiken Estate Malbec": {
+    productId: "3200024386",
+    categoryId: "465",
+    slugPath:
+      "Vine/Kaiken-Estate-2018-Malbec-Cabernet-Sauvignon-Mendoza-14-75cl-Sammenlign-Priser",
+    label: "Kaiken Estate Malbec",
+  },
+  "El Enemigo Chardonnay 2023": {
+    productId: "3214855149",
+    categoryId: "465",
+    slugPath: "Vine/El-Enemigo-Chardonnay-2023-Sammenlign-Priser",
+    label: "El Enemigo Chardonnay 2023",
+  },
+  "MontGras Sauvignon Blanc": {
+    productId: "3214923495",
+    categoryId: "465",
+    slugPath:
+      "Vine/MontGras-Sauvignon-Blanc-39.00-kr.-pr.-flaske-Sammenlign-Priser",
+    label: "MontGras Sauvignon Blanc",
+  },
+  "Fontodi Chianti Classico": {
+    productId: "3214173268",
+    categoryId: "465",
+    slugPath:
+      "Vine/Fontodi-Chianti-Classico-2017-Toscana-DOCG-OEKO-Sammenlign-Priser",
+    label: "Fontodi Chianti Classico",
+  },
 };
 
 /** Match frontmatter productName til PriceRunner-katalog (præcis eller præfiks). */

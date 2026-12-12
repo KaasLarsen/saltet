@@ -77,7 +77,8 @@ export default async function VinPage({ searchParams }: VinPageProps) {
               </h2>
               <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-bone/60">
                 Vi matcher kun retter, hvor vi har tre rigtige flasker. Prøv
-                flæskesteg, and eller nytår — eller vælg en guide herunder.
+                flæskesteg, bøf, kylling, laks, pizza eller nytår — eller vælg
+                en guide herunder.
               </p>
             </div>
           )}

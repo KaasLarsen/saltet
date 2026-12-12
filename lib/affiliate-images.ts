@@ -86,6 +86,36 @@ export const AFFILIATE_FEED_IMAGES: Record<string, string> = {
     "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/pinot.webp?v=1765398614",
   "winther-oriol-cava":
     "https://winthervin.dk/wp-content/uploads/2021/03/Oriol_Rosse_Cava_Brut_winthervin.png",
+  "dh-montes-cabernet":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Montes.jpg?v=1783067986",
+  "dh-vinaria-malbec":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Vinaria-Vale-Malbec.jpg?v=1755361665",
+  "dh-protea-shiraz":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Protea-Shiraz-2023.jpg?v=1786354727",
+  "dh-paradise-chardonnay":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/products/paradise-valley-chardonnay-unwooded-2023-919053.jpg?v=1779432460",
+  "dh-reinisch-pinot":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Johanneshof-Reinisch-2023-Pinot-Noir_-Thermenregion_-Oestrig-OeKO.jpg?v=1775220559",
+  "dh-mount-fishtail-sb":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Mount-Fishtail-2025.jpg?v=1778485416",
+  "dh-scout-riesling":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Scout-Riesling.jpg?v=1752077735",
+  "dh-trottieres-chenin":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Henin.jpg?v=1769177297",
+  "dh-salcheto-chianti":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Salcheto-Chianti.jpg?v=1793963229",
+  "dh-vinosia-primitivo":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Primitivo2004.jpg?v=1773760534",
+  "dh-prato-barbera":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Prato-DOro.jpg?v=1765372012",
+  "johnsen-ste-michelle-cab":
+    "https://www.johnsenwine.dk/wp-content/uploads/2021/10/Chateau-Michelle-Cabernet-Sauvignon-Limited-Edition.png",
+  "johnsen-hors-norme-sb":
+    "https://www.johnsenwine.dk/wp-content/uploads/2026/07/2024-Sauvignon-Blanc-Hors-Norme-IGP-Loire-Domaine-Steve-Millet.png",
+  "buus-aime-riesling":
+    "https://buusvine.dk/wp-content/uploads/2026/09/aime-stentz-riesling-2024-7077.png",
+  "buus-spinosa-chianti":
+    "https://buusvine.dk/wp-content/uploads/2026/09/la-spinosa-chianti-colli-fiorentini-2023-10860.png",
 
   // Sablen.dk — ingen Partner-ads-feed; lokal banner + Shopify CDN
   sablen: "/affiliate/sablen/banner-110928.png",
