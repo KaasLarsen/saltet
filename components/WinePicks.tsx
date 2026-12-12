@@ -1,8 +1,39 @@
 import Link from "next/link";
 import { AffiliateCta } from "@/components/AffiliateCta";
 import { PriceRunnerWidget } from "@/components/PriceRunnerWidget";
-import { getAffiliateOffer } from "@/lib/affiliate";
+import { getAffiliateOffer, type AffiliateOffer } from "@/lib/affiliate";
 import type { WinePairing } from "@/lib/types";
+
+function WineBottleImage({
+  offer,
+  className = "",
+}: {
+  offer: AffiliateOffer;
+  className?: string;
+}) {
+  if (!offer.image) return null;
+
+  return (
+    <a
+      href={offer.href}
+      target="_blank"
+      rel="nofollow noopener sponsored"
+      className={`block overflow-hidden rounded-xl bg-white ${className}`}
+    >
+      {/* Partner-CDN — native img undgår Vercel Image Optimization. */}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={offer.image}
+        alt={offer.imageAlt ?? offer.label}
+        width={320}
+        height={400}
+        className="aspect-[4/5] w-full object-contain p-3"
+        loading="lazy"
+        decoding="async"
+      />
+    </a>
+  );
+}
 
 interface WinePicksProps {
   pairing: WinePairing;
@@ -24,8 +55,9 @@ export function WinePicks({ pairing, showPriceRunner = false }: WinePicksProps) 
         {picks.map(({ pick, offer }) => (
           <article
             key={pick.offerId}
-            className="flex h-full flex-col rounded-2xl border-2 border-bone/15 bg-ash/40 p-5"
+            className="flex h-full flex-col rounded-2xl border-2 border-bone/15 bg-ash/40 p-4"
           >
+            <WineBottleImage offer={offer} className="mb-4" />
             <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-herb">
               {pick.style}
             </p>
