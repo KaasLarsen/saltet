@@ -76,6 +76,11 @@ describe("vin-indhold", () => {
       if (pairing.blendOfferId) {
         assert.ok(getAffiliateOffer(pairing.blendOfferId), pairing.blendOfferId);
       }
+      assert.ok(pairing.extraPick, `${pairing.slug} extra`);
+      assert.ok(
+        pairing.extraPick && getAffiliateOffer(pairing.extraPick.offerId),
+        pairing.extraPick?.offerId
+      );
       assert.equal(
         getRelatedWineRecipes(pairing).length,
         pairing.relatedRecipes.length,

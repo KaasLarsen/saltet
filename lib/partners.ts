@@ -32,11 +32,18 @@ export const DH_WINES_DISPLAY_BANNER_ID = "108310";
 export const DH_WINES_SHOP_URL = "https://dhwines.dk/";
 
 /**
- * Winther Vin — display + deep link via htmlurl=.
- * Intet produktfeed i PARTNER_ADS_FEEDS endnu — brug kategori-/shop-URL’er.
+ * Winther Vin — display + kategori-deep links.
+ * Produktfeed er banner 76708 / feed 1766. Konkrete flasker bruger det banner.
  */
 export const WINTHER_BANNER_ID = "76692";
+export const WINTHER_PRODUCT_BANNER_ID = "76708";
 export const WINTHER_SHOP_URL = "https://winthervin.dk/";
+
+/** Johnsen Wine — produktfeed 114732/4073. Samme banner i vareurl. */
+export const JOHNSEN_WINE_BANNER_ID = "114732";
+
+/** Lauridsen Vine — produktfeed 116085/4230. Samme banner i vareurl. */
+export const LAURIDSEN_VINE_BANNER_ID = "116085";
 
 /**
  * Sablen.dk — personligt graverede champagnesabler.

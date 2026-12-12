@@ -38,12 +38,26 @@ export const DH_WINES_PRODUCTS = {
     "https://dhwines.dk/products/yves-loison-champagne-clovis-brut",
 } as const;
 
-/** Winther Vin — kategori-deep links (intet produktfeed endnu) */
+/** Winther Vin — kategorier via banner 76692. Flasken via produktfeed 76708. */
 export const WINTHER_PRODUCTS = {
   shop: "https://winthervin.dk/",
   rodvin: "https://winthervin.dk/vare-kategori/vine/roedvin/",
   champagne: "https://winthervin.dk/vare-kategori/vine/champagne/",
   mousserende: "https://winthervin.dk/vare-kategori/vine/mousserende-vin/",
+  oriolRossellCava:
+    "https://winthervin.dk/shop/oriol-rossell-cava-brut-2018/",
+} as const;
+
+/** Johnsen Wine — feed 114732/4073 */
+export const JOHNSEN_WINE_PRODUCTS = {
+  moulinDeole:
+    "https://www.johnsenwine.dk/produkt/cotes-du-rhone-grande-reserve-marquis-moulin-deole-2024/",
+} as const;
+
+/** Lauridsen Vine — feed 116085/4230 */
+export const LAURIDSEN_VINE_PRODUCTS = {
+  bourgognePinot:
+    "https://lauridsenvine.dk/products/mommessin-bourgogne-pinot-noir?variant=62847893995869",
 } as const;
 
 /** Sablen.dk — champagnesabler (intet produktfeed endnu) */

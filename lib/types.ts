@@ -144,6 +144,8 @@ export interface WinePairingFrontmatter {
   publishedAt: string;
   updatedAt?: string;
   picks: WinePick[];
+  /** Én flaske fra en anden shop, under de tre bud. Ikke med i hub-søgningen. */
+  extraPick?: WinePick;
   relatedRecipes: string[];
   relatedGuides?: string[];
   faq?: GuideFaq[];

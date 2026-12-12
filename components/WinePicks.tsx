@@ -41,6 +41,32 @@ interface WinePicksProps {
   showPriceRunner?: boolean;
 }
 
+function ExtraWinePick({ pick }: { pick: WinePairing["extraPick"] }) {
+  if (!pick) return null;
+  const offer = getAffiliateOffer(pick.offerId);
+  if (!offer) return null;
+
+  return (
+    <section aria-labelledby={`vin-extra-${pick.offerId}`}>
+      <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-herb">
+        Også hos {offer.merchant} · {pick.style}
+      </p>
+      <h2
+        id={`vin-extra-${pick.offerId}`}
+        className="mt-2 font-serif text-2xl uppercase tracking-wide text-bone md:text-3xl"
+      >
+        {offer.label}
+      </h2>
+      <p className="mt-2 text-[12px] font-bold uppercase tracking-[0.12em] text-smoke">
+        {offer.merchant} · {pick.priceHint}
+      </p>
+      <p className="mt-4 leading-relaxed text-bone/75">{pick.why}</p>
+      <AffiliateCta id={pick.offerId} />
+      <PriceRunnerWidget query={pick.pricerunnerQuery} label={offer.label} />
+    </section>
+  );
+}
+
 export function WinePicks({ pairing, showPriceRunner = false }: WinePicksProps) {
   const picks = pairing.picks.flatMap((pick) => {
     const offer = getAffiliateOffer(pick.offerId);
@@ -111,6 +137,9 @@ export function WinePicks({ pairing, showPriceRunner = false }: WinePicksProps) 
           />
         </section>
       ))}
+      {pairing.extraPick ? (
+        <ExtraWinePick pick={pairing.extraPick} />
+      ) : null}
       <p className="text-center">
         <Link
           href="/vin"

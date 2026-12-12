@@ -13,7 +13,9 @@ import {
   OKO_PRODUCTS,
   PROSHOP_PRODUCTS,
   RITO_PRODUCTS,
+  JOHNSEN_WINE_PRODUCTS,
   KAFFE_KONCEPT_PRODUCTS,
+  LAURIDSEN_VINE_PRODUCTS,
   WINTHER_PRODUCTS,
   SABLEN_PRODUCTS,
   detectGroceryLanding,
@@ -40,7 +42,9 @@ import {
   KAFFE_KONCEPT_BANNER_ID,
   KAFFE_KONCEPT_SHOP_URL,
   KAFFEPRO_TRACKING,
+  JOHNSEN_WINE_BANNER_ID,
   KITCHENONE_BANNER_ID,
+  LAURIDSEN_VINE_BANNER_ID,
   MATCHACHA_BANNER_ID,
   MED24_BANNER_ID,
   MUSCLE_SUPPLEMENTS_BANNER_ID,
@@ -48,6 +52,7 @@ import {
   PROSHOP_BANNER_ID,
   RITO_BANNER_ID,
   SKAGENFOOD_TRACKING,
+  WINTHER_PRODUCT_BANNER_ID,
   barsetBanner,
   oaterBanner,
   partnerAdsProductUrl,
@@ -1550,6 +1555,45 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
     description:
       "Cava, crémant og prosecco til forret og snacks — gem den dyre champagne til kl. 24.",
     ctaLabel: "Se mousserende",
+    variant: "wine",
+  },
+  "johnsen-moulin-deole": {
+    id: "johnsen-moulin-deole",
+    href: partnerAdsProductUrl(
+      JOHNSEN_WINE_BANNER_ID,
+      JOHNSEN_WINE_PRODUCTS.moulinDeole
+    ),
+    label: "Côtes-du-Rhône Grande Réserve Marquis Moulin d'Eole 2024",
+    merchant: "Johnsen Wine",
+    description:
+      "Côtes-du-Rhône med krop til flæskesteg — samme job som Jaboulet, fra en anden shop. Ca. 99 kr.",
+    ctaLabel: "Køb Côtes-du-Rhône",
+    variant: "wine",
+  },
+  "lauridsen-bourgogne-pinot": {
+    id: "lauridsen-bourgogne-pinot",
+    href: partnerAdsProductUrl(
+      LAURIDSEN_VINE_BANNER_ID,
+      LAURIDSEN_VINE_PRODUCTS.bourgognePinot
+    ),
+    label: "Mommessin Bourgogne Pinot Noir",
+    merchant: "Lauridsen Vine",
+    description:
+      "Pinot fra Bourgogne med syre til andefedt. Ca. 209 kr.",
+    ctaLabel: "Køb Bourgogne-pinot",
+    variant: "wine",
+  },
+  "winther-oriol-cava": {
+    id: "winther-oriol-cava",
+    href: partnerAdsProductUrl(
+      WINTHER_PRODUCT_BANNER_ID,
+      WINTHER_PRODUCTS.oriolRossellCava
+    ),
+    label: "Oriol Rossell Cava Brut 2020",
+    merchant: "Winther Vin",
+    description:
+      "Tør cava til forret og snacks — samme trin som Vega Medien, hos Winther. Ca. 149 kr.",
+    ctaLabel: "Køb cava",
     variant: "wine",
   },
   sablen: {

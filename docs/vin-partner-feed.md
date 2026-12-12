@@ -7,25 +7,31 @@ Søgningen på forsiden og `/vin` matcher en ret til tre kuraterede flasker. Vi 
 - Feed: `bannerid=108173` `feedid=3461`
 - Tracking-banner: `108257` (`DH_WINES_BANNER_ID` i [`lib/partners.ts`](../lib/partners.ts))
 - Shop: https://dhwines.dk/
-- Registry: [`lib/partner-ads-feeds.ts`](../lib/partner-ads-feeds.ts) (`dh-wines`)
-- Produkt-URL’er: [`lib/affiliate-products.ts`](../lib/affiliate-products.ts) (`DH_WINES_PRODUCTS`)
-- Offers: [`lib/affiliate.ts`](../lib/affiliate.ts), variant `wine`
+- De tre bud på flæskesteg, and og nytår
 
-Pairing-sider ligger i [`content/vin/`](../content/vin/). Hvert `picks[].offerId` skal findes i affiliate-registret.
+## Flere vinfeeds
 
-## Winther Vin — intet produktfeed
+Registreret i [`lib/partner-ads-feeds.ts`](../lib/partner-ads-feeds.ts). Kun vin bruges. Ikke chokolade, lakrids eller tilbehør, og ikke udsolgte varer.
 
-- Tracking-banner: `76692`
-- Shop og kategorier: `WINTHER_PRODUCTS` i [`lib/affiliate-products.ts`](../lib/affiliate-products.ts)
-- Bruges som «bland selv»-CTA (`blendOfferId`), ikke som en af de tre navngivne flasker
+| Shop | Banner | Feed | Note |
+| --- | --- | --- | --- |
+| Buus Vine | `118149` | `4450` | buusvine.dk |
+| Johnsen Wine | `114732` | `4073` | Også delikatesser. Produktlink bruger samme banner |
+| Otto Suenson | `117927` | `4434` | Mange er «Ikke på lager» |
+| Lauridsen Vine | `116085` | `4230` | lauridsenvine.dk |
+| Winther Vin | `76708` | `1766` | Produktfeed. Shop og kategorier bliver på banner `76692` |
 
-Send et produktfeed, hvis konkrete Winther-flasker skal ind i de tre bud. Tilføj dem som offers og peg et pick på det nye id.
+Pairing-siderne har stadig tre DH Wines-flasker. `extraPick` er én flaske fra en anden shop, kun på selve siden:
+
+- Flæskesteg: Johnsen, Côtes-du-Rhône Marquis Moulin d'Eole 2024
+- And: Lauridsen, Mommessin Bourgogne Pinot Noir
+- Nytår: Winther, Oriol Rossell Cava Brut 2020 (produktbanner `76708`)
 
 ## Ny flaske
 
-1. Læg produkt-URL i `DH_WINES_PRODUCTS` (eller den nye partners kort).
-2. Opret offer-id i `lib/affiliate.ts` med `variant: "wine"`.
+1. Læg produkt-URL i partnerens kort i [`lib/affiliate-products.ts`](../lib/affiliate-products.ts).
+2. Opret offer-id i [`lib/affiliate.ts`](../lib/affiliate.ts) med `variant: "wine"`.
 3. Læg `billedurl` i [`lib/affiliate-images.ts`](../lib/affiliate-images.ts).
-4. Peg et pick i `content/vin/<rett>.mdx` på offer-id’et, med `pricerunnerQuery` sat til flaskenavnet.
+4. Peg et pick eller `extraPick` i `content/vin/<rett>.mdx` på offer-id’et, med `pricerunnerQuery` sat til flaskenavnet.
 
 PriceRunner har ingen vin-produkt-id’er endnu. Uden id viser widgetten et sammenlign-link for `pricerunnerQuery`.

@@ -103,6 +103,36 @@ export const PARTNER_ADS_FEEDS: readonly PartnerAdsFeed[] = [
     feedId: "4337",
     merchant: "Muscle Supplements DK",
   },
+  {
+    id: "buus-vine",
+    bannerId: "118149",
+    feedId: "4450",
+    merchant: "Buus Vine",
+  },
+  {
+    id: "johnsen-wine",
+    bannerId: "114732",
+    feedId: "4073",
+    merchant: "Johnsen Wine",
+  },
+  {
+    id: "otto-suenson",
+    bannerId: "117927",
+    feedId: "4434",
+    merchant: "Otto Suenson",
+  },
+  {
+    id: "lauridsen-vine",
+    bannerId: "116085",
+    feedId: "4230",
+    merchant: "Lauridsen Vine",
+  },
+  {
+    id: "winther-vin",
+    bannerId: "76708",
+    feedId: "1766",
+    merchant: "Winther Vin",
+  },
 ] as const;
 
 export function partnerAdsFeedUrl(

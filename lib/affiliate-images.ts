@@ -80,6 +80,12 @@ export const AFFILIATE_FEED_IMAGES: Record<string, string> = {
     "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/cremant-de-bourgogne-brut-cave-de-bissey-365022.jpg?v=1779433796",
   "dh-yves-loison-champagne":
     "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/yves-loison-champagne-clovis-brut-118493.jpg?v=1779433275",
+  "johnsen-moulin-deole":
+    "https://www.johnsenwine.dk/wp-content/uploads/2026/09/Cotes-du-Rhone-Grande-Reserve-Marquis-Moulin-dEole-2024.png",
+  "lauridsen-bourgogne-pinot":
+    "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/pinot.webp?v=1765398614",
+  "winther-oriol-cava":
+    "https://winthervin.dk/wp-content/uploads/2021/03/Oriol_Rosse_Cava_Brut_winthervin.png",
 
   // Sablen.dk — ingen Partner-ads-feed; lokal banner + Shopify CDN
   sablen: "/affiliate/sablen/banner-110928.png",
