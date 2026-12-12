@@ -32,6 +32,6 @@ Pairing-siderne har stadig tre DH Wines-flasker. `extraPick` er én flaske fra e
 1. Læg produkt-URL i partnerens kort i [`lib/affiliate-products.ts`](../lib/affiliate-products.ts).
 2. Opret offer-id i [`lib/affiliate.ts`](../lib/affiliate.ts) med `variant: "wine"`.
 3. Læg `billedurl` i [`lib/affiliate-images.ts`](../lib/affiliate-images.ts).
-4. Peg et pick eller `extraPick` i `content/vin/<rett>.mdx` på offer-id’et, med `pricerunnerQuery` sat til flaskenavnet.
+4. Peg et pick eller `extraPick` i `content/vin/<rett>.mdx` på offer-id’et.
 
-PriceRunner har ingen vin-produkt-id’er endnu. Uden id viser widgetten et sammenlign-link for `pricerunnerQuery`.
+Pairing-siden viser højst én PriceRunner-widget. Sæt `priceRunner.query` til en nøgle i [`lib/pricerunner-products.ts`](../lib/pricerunner-products.ts) med `productId` og `categoryId`. Uden det match vises intet — ikke et søgelink pr. flaske. Partnerflaskerne har som regel ikke egen vare dér, så widgetten peger på én anden flaske i samme stil.

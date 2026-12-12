@@ -128,8 +128,16 @@ export interface WinePick {
   why: string;
   style: string;
   priceHint: string;
-  /** Søgning til PriceRunner når der ikke er et produkt-id. */
+  /** Beholdt til senere match. Vises ikke, medmindre nøglen findes i PRICERUNNER_PRODUCTS. */
   pricerunnerQuery: string;
+}
+
+/** Én PriceRunner-vare på pairing-siden. Kun når query har produkt-id. */
+export interface WinePriceRunner {
+  query: string;
+  label: string;
+  /** At det er en anden flaske end partner-budene. */
+  note: string;
 }
 
 export interface WinePairingFrontmatter {
@@ -151,6 +159,8 @@ export interface WinePairingFrontmatter {
   faq?: GuideFaq[];
   /** Sekundær «bland selv»-CTA — ikke en af de tre flasker. */
   blendOfferId?: string;
+  /** Højst én PriceRunner-sammenligning. Udelades når de ikke har varen. */
+  priceRunner?: WinePriceRunner;
 }
 
 export interface WinePairing extends WinePairingFrontmatter {

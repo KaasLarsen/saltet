@@ -2,6 +2,7 @@ import Link from "next/link";
 import { AffiliateCta } from "@/components/AffiliateCta";
 import { PriceRunnerWidget } from "@/components/PriceRunnerWidget";
 import { getAffiliateOffer, type AffiliateOffer } from "@/lib/affiliate";
+import { PRICERUNNER_PRODUCTS } from "@/lib/pricerunner-products";
 import type { WinePairing } from "@/lib/types";
 
 function WineBottleImage({
@@ -37,7 +38,7 @@ function WineBottleImage({
 
 interface WinePicksProps {
   pairing: WinePairing;
-  /** PriceRunner under hver flaske. Hubben linker videre i stedet. */
+  /** Én PriceRunner-vare, hvis priceRunner peger på et produkt-id. Hubben viser den ikke. */
   showPriceRunner?: boolean;
 }
 
@@ -62,7 +63,26 @@ function ExtraWinePick({ pick }: { pick: WinePairing["extraPick"] }) {
       </p>
       <p className="mt-4 leading-relaxed text-bone/75">{pick.why}</p>
       <AffiliateCta id={pick.offerId} />
-      <PriceRunnerWidget query={pick.pricerunnerQuery} label={offer.label} />
+    </section>
+  );
+}
+
+function PriceRunnerWine({ pairing }: { pairing: WinePairing }) {
+  const spec = pairing.priceRunner;
+  if (!spec) return null;
+  const mapped = PRICERUNNER_PRODUCTS[spec.query];
+  if (!mapped?.productId || !mapped.categoryId) return null;
+
+  return (
+    <section aria-labelledby="vin-pricerunner">
+      <h2
+        id="vin-pricerunner"
+        className="font-serif text-2xl uppercase tracking-wide text-bone md:text-3xl"
+      >
+        Én flaske hos PriceRunner
+      </h2>
+      <p className="mt-4 leading-relaxed text-bone/75">{spec.note}</p>
+      <PriceRunnerWidget query={spec.query} label={spec.label} />
     </section>
   );
 }
@@ -131,15 +151,12 @@ export function WinePicks({ pairing, showPriceRunner = false }: WinePicksProps) 
           </p>
           <p className="mt-4 leading-relaxed text-bone/75">{pick.why}</p>
           <AffiliateCta id={pick.offerId} />
-          <PriceRunnerWidget
-            query={pick.pricerunnerQuery}
-            label={offer.label}
-          />
         </section>
       ))}
       {pairing.extraPick ? (
         <ExtraWinePick pick={pairing.extraPick} />
       ) : null}
+      {showPriceRunner ? <PriceRunnerWine pairing={pairing} /> : null}
       <p className="text-center">
         <Link
           href="/vin"

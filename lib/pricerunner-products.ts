@@ -1111,6 +1111,25 @@ export const PRICERUNNER_PRODUCTS: Record<string, PriceRunnerProduct> = {
     categoryId: "659",
     label: "Weber Premium Lumpwood Charcoal 5kg",
   },
+  "Louis Jadot Pinot Noir 2021": {
+    productId: "3216391975",
+    categoryId: "465",
+    slugPath: "Vine/Louis-Jadot-Pinot-Noir-2021-Sammenlign-Priser",
+    label: "Louis Jadot Pinot Noir 2021",
+  },
+  "Bodegas Muga Reserva Rioja": {
+    productId: "3200123264",
+    categoryId: "465",
+    slugPath:
+      "Vine/Bodegas-Muga-Reserva-2017-Tempranillo-Rioja-14-75cl-Sammenlign-Priser",
+    label: "Bodegas Muga Reserva Rioja",
+  },
+  "Bodegas Muga Cava Conde de Haro": {
+    productId: "3210683312",
+    categoryId: "465",
+    slugPath: "Vine/Bodegas-Muga-Cava-Conde-de-Haro-Sammenlign-Priser",
+    label: "Bodegas Muga Cava Conde de Haro",
+  },
 };
 
 /** Match frontmatter productName til PriceRunner-katalog (præcis eller præfiks). */

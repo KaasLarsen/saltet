@@ -3,9 +3,11 @@ import { describe, it } from "node:test";
 import { matchWineFromList, type WineMatchFields } from "./wine-match.ts";
 import { WINE_NAV } from "./wine-nav.ts";
 import { getAffiliateOffer } from "./affiliate.ts";
+import { PRICERUNNER_PRODUCTS } from "./pricerunner-products.ts";
 import {
   getAllWinePairings,
   getRelatedWineRecipes,
+  getWinePairing,
   matchWinePairing,
 } from "./wine.ts";
 
@@ -86,6 +88,19 @@ describe("vin-indhold", () => {
         pairing.relatedRecipes.length,
         pairing.slug
       );
+      const page = getWinePairing(pairing.slug);
+      assert.ok(page, pairing.slug);
+      assert.ok(
+        page && page.content.length > 800,
+        `${pairing.slug} tekst`
+      );
+      const priceRunner = page?.priceRunner ?? pairing.priceRunner;
+      assert.ok(priceRunner, `${pairing.slug} priceRunner`);
+      const mapped = priceRunner
+        ? PRICERUNNER_PRODUCTS[priceRunner.query]
+        : undefined;
+      assert.ok(mapped?.productId, priceRunner?.query);
+      assert.ok(mapped?.categoryId, priceRunner?.query);
     }
   });
 

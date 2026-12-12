@@ -143,6 +143,10 @@ function extractComparison(
     })
     .filter((offer): offer is PriceRunnerOffer => Boolean(offer))
     .sort((a, b) => Number(a.price) - Number(b.price))
+    .filter((offer, index, list) => {
+      const key = `${offer.merchant}|${offer.price}`;
+      return list.findIndex((item) => `${item.merchant}|${item.price}` === key) === index;
+    })
     .slice(0, 5);
 
   const name = product?.product?.name;
@@ -199,7 +203,7 @@ export function getPriceRunnerComparison(
 ): Promise<PriceRunnerComparison | null> {
   return unstable_cache(
     () => loadComparison(categoryId, productId, slugPath),
-    ["pricerunner-offers-v4", categoryId, productId, slugPath ?? ""],
+    ["pricerunner-offers-v5", categoryId, productId, slugPath ?? ""],
     { revalidate: 21600 }
   )();
 }
