@@ -122,6 +122,39 @@ export interface Guide extends GuideFrontmatter {
   content: string;
 }
 
+export interface WinePick {
+  offerId: string;
+  /** Hvorfor flasken passer til retten. */
+  why: string;
+  style: string;
+  priceHint: string;
+  /** Søgning til PriceRunner når der ikke er et produkt-id. */
+  pricerunnerQuery: string;
+}
+
+export interface WinePairingFrontmatter {
+  title: string;
+  slug: string;
+  description: string;
+  /** Retten søgningen matcher på, fx «Flæskesteg». */
+  dish: string;
+  aliases: string[];
+  image: string;
+  imageAlt: string;
+  publishedAt: string;
+  updatedAt?: string;
+  picks: WinePick[];
+  relatedRecipes: string[];
+  relatedGuides?: string[];
+  faq?: GuideFaq[];
+  /** Sekundær «bland selv»-CTA — ikke en af de tre flasker. */
+  blendOfferId?: string;
+}
+
+export interface WinePairing extends WinePairingFrontmatter {
+  content: string;
+}
+
 export type GrejTrack = "test" | "koebsguide" | "vedligeholdelse";
 
 export interface GrejFaq {

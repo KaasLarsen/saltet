@@ -62,6 +62,8 @@ export const AFFILIATE_FEED_IMAGES: Record<string, string> = {
     "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/la-villette-pinot-noir-2022-379039.jpg?v=1779433552",
   "dh-casali-barbera":
     "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Casali-del-Barone-Barbera-150_1-Piemonte-2024.jpg?v=1758011628",
+  "dh-promesse-pinot":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Promesse-Pinot-Noir.jpg?v=1754402175",
   "dh-vina-marro-rioja":
     "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Vina-Marro.jpg?v=1769449456",
   "dh-gsm-villette":

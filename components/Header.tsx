@@ -14,6 +14,7 @@ import { GUIDE_CATEGORY_NAV } from "@/lib/guide-category-nav";
 import { HOLIDAY_NAV } from "@/lib/holiday-nav";
 import { SEASON_NAV } from "@/lib/season-nav";
 import { TOPIC_NAV } from "@/lib/topic-nav";
+import { WINE_NAV } from "@/lib/wine-nav";
 
 type NavChild = { href: string; label: string };
 
@@ -146,6 +147,17 @@ const navItems: NavItem[] = [
       ...GUIDE_CATEGORY_NAV.map((g) => ({
         href: `/guides?emne=${g.slug}`,
         label: g.name,
+      })),
+    ],
+  },
+  {
+    href: "/vin",
+    label: "Vin",
+    children: [
+      { href: "/vin", label: "Alle vine" },
+      ...WINE_NAV.map((item) => ({
+        href: `/vin/${item.slug}`,
+        label: item.name,
       })),
     ],
   },

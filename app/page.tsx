@@ -7,6 +7,7 @@ import { HomeShortcuts } from "@/components/HomeShortcuts";
 import { PartnerBanner } from "@/components/PartnerBanner";
 import { RecipeCard } from "@/components/RecipeCard";
 import { SearchForm } from "@/components/SearchForm";
+import { WineSearchForm } from "@/components/WineSearchForm";
 import { SeasonalProduceTeaser } from "@/components/SeasonalProduceTeaser";
 import { getAllGrej } from "@/lib/grej";
 import { getAllGuides } from "@/lib/guides";
@@ -115,6 +116,30 @@ export default function HomePage() {
           </p>
           <div className="animate-rise delay-3 mt-8 w-full max-w-lg">
             <SearchForm variant="hero" />
+          </div>
+        </div>
+      </section>
+
+      <section
+        className="border-b border-bone/10 bg-ash/40"
+        aria-labelledby="vin-soeg-heading"
+      >
+        <div className="mx-auto flex max-w-3xl flex-col items-center px-5 py-14 text-center md:px-8 md:py-16">
+          <p className="mb-4 inline-flex rotate-[-1.5deg] rounded-lg border-2 border-iron bg-wood px-3 py-1 text-[11px] font-bold uppercase tracking-[0.16em] text-bone">
+            Vin til maden
+          </p>
+          <h2
+            id="vin-soeg-heading"
+            className="font-serif text-3xl uppercase tracking-wide text-bone md:text-4xl"
+          >
+            Hvad skal I have at spise?
+          </h2>
+          <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-bone/55">
+            Skriv retten. Vi matcher tre flasker fra vinpartnerne — med link
+            til opskrifterne.
+          </p>
+          <div className="mt-6 w-full max-w-lg">
+            <WineSearchForm variant="home" />
           </div>
         </div>
       </section>

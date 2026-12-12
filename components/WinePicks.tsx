@@ -1,0 +1,92 @@
+import Link from "next/link";
+import { AffiliateCta } from "@/components/AffiliateCta";
+import { PriceRunnerWidget } from "@/components/PriceRunnerWidget";
+import { getAffiliateOffer } from "@/lib/affiliate";
+import type { WinePairing } from "@/lib/types";
+
+interface WinePicksProps {
+  pairing: WinePairing;
+  /** PriceRunner under hver flaske. Hubben linker videre i stedet. */
+  showPriceRunner?: boolean;
+}
+
+export function WinePicks({ pairing, showPriceRunner = false }: WinePicksProps) {
+  const picks = pairing.picks.flatMap((pick) => {
+    const offer = getAffiliateOffer(pick.offerId);
+    return offer ? [{ pick, offer }] : [];
+  });
+
+  if (picks.length === 0) return null;
+
+  if (!showPriceRunner) {
+    return (
+      <div className="grid gap-6 text-left md:grid-cols-3">
+        {picks.map(({ pick, offer }) => (
+          <article
+            key={pick.offerId}
+            className="flex h-full flex-col rounded-2xl border-2 border-bone/15 bg-ash/40 p-5"
+          >
+            <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-herb">
+              {pick.style}
+            </p>
+            <h3 className="mt-2 font-serif text-xl uppercase leading-tight tracking-wide text-bone">
+              {offer.label}
+            </h3>
+            <p className="mt-2 text-[12px] font-bold uppercase tracking-[0.12em] text-smoke">
+              {pick.priceHint}
+            </p>
+            <p className="mt-3 flex-1 text-sm leading-relaxed text-bone/70">
+              {pick.why}
+            </p>
+            <a
+              href={offer.href}
+              target="_blank"
+              rel="nofollow noopener sponsored"
+              className="mt-5 inline-flex items-center justify-center rounded-xl border-2 border-herb bg-herb px-3 py-2.5 text-center text-sm font-semibold text-iron transition-colors hover:bg-bone"
+            >
+              {offer.ctaLabel}
+            </a>
+            <p className="mt-2 text-center text-[10px] font-bold uppercase tracking-[0.14em] text-bone/35">
+              Annonce · {offer.merchant}
+            </p>
+          </article>
+        ))}
+      </div>
+    );
+  }
+
+  return (
+    <div className="space-y-12 text-left">
+      {picks.map(({ pick, offer }, index) => (
+        <section key={pick.offerId} aria-labelledby={`vin-${pick.offerId}`}>
+          <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-herb">
+            Bud {index + 1} · {pick.style}
+          </p>
+          <h2
+            id={`vin-${pick.offerId}`}
+            className="mt-2 font-serif text-2xl uppercase tracking-wide text-bone md:text-3xl"
+          >
+            {offer.label}
+          </h2>
+          <p className="mt-2 text-[12px] font-bold uppercase tracking-[0.12em] text-smoke">
+            {offer.merchant} · {pick.priceHint}
+          </p>
+          <p className="mt-4 leading-relaxed text-bone/75">{pick.why}</p>
+          <AffiliateCta id={pick.offerId} />
+          <PriceRunnerWidget
+            query={pick.pricerunnerQuery}
+            label={offer.label}
+          />
+        </section>
+      ))}
+      <p className="text-center">
+        <Link
+          href="/vin"
+          className="text-[12px] font-bold uppercase tracking-[0.14em] text-pool transition-colors hover:text-herb"
+        >
+          Søg en anden ret
+        </Link>
+      </p>
+    </div>
+  );
+}

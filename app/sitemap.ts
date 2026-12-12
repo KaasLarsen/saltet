@@ -7,6 +7,7 @@ import { getAllAnmeldelser } from "@/lib/anmeldelser";
 import { getAllFejlfinding } from "@/lib/fejlfinding";
 import { getAllGrej } from "@/lib/grej";
 import { getAllGuides } from "@/lib/guides";
+import { getAllWinePairings } from "@/lib/wine";
 import { getAllRecipes, getRecipesByCategory } from "@/lib/recipes";
 import {
   getIndexableIngredients,
@@ -20,6 +21,7 @@ import { absoluteUrl } from "@/lib/seo";
  *
  * - Nye faste sider (fx /kontakt): tilføj i STATIC_ROUTES
  * - Guides: auto fra content/guides/*.mdx
+ * - Vin: auto fra content/vin/*.mdx
  * - Grej: auto fra content/grej/*.mdx
  * - Anmeldelser: auto fra content/anmeldelser/*.mdx
  * - Fejlfinding: auto fra content/fejlfinding/*.mdx
@@ -40,6 +42,7 @@ const STATIC_ROUTES: {
   { path: "/opskrifter", changeFrequency: "weekly", priority: 0.9 },
   { path: "/fejlfinding", changeFrequency: "weekly", priority: 0.92 },
   { path: "/guides", changeFrequency: "weekly", priority: 0.88 },
+  { path: "/vin", changeFrequency: "weekly", priority: 0.88 },
   { path: "/grej", changeFrequency: "weekly", priority: 0.88 },
   { path: "/anmeldelser", changeFrequency: "weekly", priority: 0.88 },
   { path: "/hoejtider", changeFrequency: "weekly", priority: 0.85 },
@@ -78,6 +81,7 @@ function latestRecipePublishedAt(
 export default function sitemap(): MetadataRoute.Sitemap {
   const recipes = getAllRecipes();
   const guides = getAllGuides();
+  const winePairings = getAllWinePairings();
   const grej = getAllGrej();
   const anmeldelser = getAllAnmeldelser();
   const fejlfinding = getAllFejlfinding();
@@ -91,6 +95,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const contentFreshness = latestDate([
     ...recipes.map((r) => r.publishedAt),
     ...guides.map((g) => g.updatedAt ?? g.publishedAt),
+    ...winePairings.map((w) => w.updatedAt ?? w.publishedAt),
     ...grej.map((g) => g.updatedAt ?? g.publishedAt),
     ...anmeldelser.map((a) => a.updatedAt ?? a.publishedAt),
     ...fejlfinding.map((f) => f.updatedAt ?? f.publishedAt),
@@ -154,6 +159,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
+  const winePages: MetadataRoute.Sitemap = winePairings.map((pairing) => ({
+    url: absoluteUrl(`/vin/${pairing.slug}`),
+    lastModified: new Date(pairing.updatedAt ?? pairing.publishedAt),
+    changeFrequency: "monthly" as const,
+    priority: 0.8,
+  }));
+
   const guidePages: MetadataRoute.Sitemap = guides.map((guide) => ({
     url: absoluteUrl(`/guides/${guide.slug}`),
     lastModified: new Date(guide.updatedAt ?? guide.publishedAt),
@@ -192,6 +204,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...tagPages,
     ...recipePages,
     ...guidePages,
+    ...winePages,
     ...grejPages,
     ...anmeldelsePages,
     ...fejlfindingPages,

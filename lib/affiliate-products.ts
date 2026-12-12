@@ -17,6 +17,9 @@ export const DH_WINES_PRODUCTS = {
     "https://dhwines.dk/products/la-villette-pinot-noir-2023",
   casaliBarbera:
     "https://dhwines.dk/products/casali-del-barone-barbera-150-1-piemonte-2024",
+  /** And — tredje Pinot i samme prisklasse som La Villette */
+  promessePinot:
+    "https://dhwines.dk/products/promesse-pinot-noir-oko-igp-pays-d-oc-2022",
   vinaMarroRioja:
     "https://dhwines.dk/products/vina-marro-rioja-crianza-bodegas-domeco-de-jarauta-2023",
   gsmVillette: "https://dhwines.dk/products/gsm-maison-de-la-villette-2022",

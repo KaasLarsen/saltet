@@ -1392,6 +1392,19 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
     ctaLabel: "Køb Barbera",
     variant: "wine",
   },
+  "dh-promesse-pinot": {
+    id: "dh-promesse-pinot",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.promessePinot
+    ),
+    label: "Promesse Pinot Noir ØKO 2022",
+    merchant: "DH Wines",
+    description:
+      "Økologisk Pinot fra Pays d'Oc — syre og kirsebær til and, uden at blive tung. Ca. 129 kr.",
+    ctaLabel: "Køb Promesse Pinot",
+    variant: "wine",
+  },
   "dh-vina-marro-rioja": {
     id: "dh-vina-marro-rioja",
     href: partnerAdsProductUrl(

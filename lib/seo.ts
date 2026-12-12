@@ -1,5 +1,12 @@
 import type { Metadata } from "next";
-import type { Anmeldelse, Fejlfinding, Grej, Guide, Recipe } from "./types";
+import type {
+  Anmeldelse,
+  Fejlfinding,
+  Grej,
+  Guide,
+  Recipe,
+  WinePairing,
+} from "./types";
 import { getCategoryName } from "./categories";
 import { getFejlfindingGearName } from "./fejlfinding-nav";
 import { absoluteUrl, siteConfig } from "./site-config";
@@ -268,6 +275,70 @@ export function buildGuideMetadata(guide: Guide): Metadata {
       description: guide.description,
       images: [absoluteUrl(guide.image)],
     },
+  };
+}
+
+export function buildWineMetadata(pairing: WinePairing): Metadata {
+  const url = absoluteUrl(`/vin/${pairing.slug}`);
+
+  return {
+    title: pairing.title,
+    description: pairing.description,
+    alternates: { canonical: url },
+    openGraph: {
+      title: pairing.title,
+      description: pairing.description,
+      url,
+      siteName: siteConfig.name,
+      locale: siteConfig.locale,
+      type: "article",
+      publishedTime: pairing.publishedAt,
+      modifiedTime: pairing.updatedAt ?? pairing.publishedAt,
+      images: [
+        {
+          url: absoluteUrl(pairing.image),
+          alt: pairing.imageAlt,
+          width: 1200,
+          height: 800,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: pairing.title,
+      description: pairing.description,
+      images: [absoluteUrl(pairing.image)],
+    },
+  };
+}
+
+export function buildWineArticleJsonLd(pairing: WinePairing): object {
+  const url = absoluteUrl(`/vin/${pairing.slug}`);
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: pairing.title,
+    description: pairing.description,
+    image: [absoluteUrl(pairing.image)],
+    datePublished: pairing.publishedAt,
+    dateModified: pairing.updatedAt ?? pairing.publishedAt,
+    author: {
+      "@type": "Organization",
+      name: siteConfig.name,
+      url: siteConfig.url,
+    },
+    publisher: {
+      "@type": "Organization",
+      name: siteConfig.name,
+      url: siteConfig.url,
+    },
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": url,
+    },
+    inLanguage: "da-DK",
+    keywords: [pairing.dish, ...pairing.aliases].join(", "),
   };
 }
 

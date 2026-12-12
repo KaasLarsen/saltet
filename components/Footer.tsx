@@ -7,6 +7,7 @@ import { siteConfig } from "@/lib/site-config";
 const footerLinks = [
   { href: "/fejlfinding", label: "SOS: Red min mad" },
   { href: "/guides", label: "Guides" },
+  { href: "/vin", label: "Vin" },
   { href: "/grej", label: "Grej" },
   { href: "/anmeldelser", label: "Anmeldelser" },
   { href: "/favoritter", label: "Favoritter" },
