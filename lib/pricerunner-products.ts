@@ -1157,6 +1157,54 @@ export const PRICERUNNER_PRODUCTS: Record<string, PriceRunnerProduct> = {
       "Vine/Fontodi-Chianti-Classico-2017-Toscana-DOCG-OEKO-Sammenlign-Priser",
     label: "Fontodi Chianti Classico",
   },
+  "Château Maucoil Côtes du Rhône Villages": {
+    productId: "3214923127",
+    categoryId: "465",
+    slugPath:
+      "Vine/Villages-2021-Grenache-Syrah-Carignan-Cotes-du-Rhone-14.5-75cl-Sammenlign-Priser",
+    label: "Château Maucoil Côtes du Rhône Villages",
+  },
+  "Dr. Pauly Bergweiler Spätburgunder": {
+    productId: "3247165969",
+    categoryId: "465",
+    slugPath:
+      "Vine/Dr.-Pauly-Bergweiler-Noble-House-Spaetburgunder-Sammenlign-Priser",
+    label: "Dr. Pauly Bergweiler Spätburgunder",
+  },
+  "Cairanne Mas des Falaises": {
+    productId: "3444609574",
+    categoryId: "465",
+    slugPath:
+      "Vine/Princes-Cairanne-Mas-des-Falaises-2020-Cellier-des-Sammenlign-Priser",
+    label: "Cairanne Mas des Falaises",
+  },
+  "MontGras Reserva Zinfandel": {
+    productId: "3214943770",
+    categoryId: "465",
+    slugPath:
+      "Vine/MontGras-Reserva-Zinfandel-36.50-kr.-pr.-flaske-Sammenlign-Priser",
+    label: "MontGras Reserva Zinfandel",
+  },
+  "Bibbiano Chianti Classico Riserva": {
+    productId: "3222842827",
+    categoryId: "465",
+    slugPath:
+      "Vine/Bibbiano-Bibbiano-Chianti-Classico-Riserva-2019-Roed-750-ml-Sammenlign-Priser",
+    label: "Bibbiano Chianti Classico Riserva",
+  },
+  "Albert Bichot Chablis Les Vaillons": {
+    productId: "3753767630",
+    categoryId: "465",
+    slugPath:
+      "Vine/Albert-Bichot-Chablis-2023-Les-Vaillons-Premier-CRU-Hvidvin-Sammenlign-Priser",
+    label: "Albert Bichot Chablis Les Vaillons",
+  },
+  "Bodegas Muga Blanco Rioja": {
+    productId: "3208596652",
+    categoryId: "465",
+    slugPath: "Vine/Bodegas-Muga-Rioja-Blanco-2022-Sammenlign-Priser",
+    label: "Bodegas Muga Blanco Rioja",
+  },
 };
 
 /** Match frontmatter productName til PriceRunner-katalog (præcis eller præfiks). */

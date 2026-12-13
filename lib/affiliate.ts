@@ -1793,6 +1793,370 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
     ctaLabel: "Køb cava",
     variant: "wine",
   },
+  "dh-son-prim-merlot": {
+    id: "dh-son-prim-merlot",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.sonPrimMerlot
+    ),
+    label: "Son Prim Merlot 2022",
+    merchant: "DH Wines",
+    description:
+      "Fyldig merlot fra Mallorca til svinemørbrad med bacon og stegeskorpe. Ca. 199 kr.",
+    ctaLabel: "Køb merlot",
+    variant: "wine",
+  },
+  "dh-lapierre-beaujolais": {
+    id: "dh-lapierre-beaujolais",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.lapierreBeaujolais
+    ),
+    label: "Domaine Lapierre Les Beaujolais 2023",
+    merchant: "DH Wines",
+    description:
+      "Gamay med rød frugt til svinemørbrad i sennep og fløde. Ca. 225 kr.",
+    ctaLabel: "Køb Beaujolais",
+    variant: "wine",
+  },
+  "dh-abbotts-languedoc": {
+    id: "dh-abbotts-languedoc",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.abbottsLanguedoc
+    ),
+    label: "Abbotts & Delaunay Languedoc Rouge 2023",
+    merchant: "DH Wines",
+    description:
+      "Grenache og syrah med blød frugt til svinemørbrad. Ca. 139 kr.",
+    ctaLabel: "Køb Languedoc",
+    variant: "wine",
+  },
+  "dh-reinisch-zweigelt": {
+    id: "dh-reinisch-zweigelt",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.reinischZweigelt
+    ),
+    label: "Reinisch Zweigelt Ried Frauenfeld 2022",
+    merchant: "DH Wines",
+    description:
+      "Økologisk zweigelt med kirsebær og syre til glaseret skinkeculotte. Ca. 229 kr.",
+    ctaLabel: "Køb zweigelt",
+    variant: "wine",
+  },
+  "dh-pacalet-fleurie": {
+    id: "dh-pacalet-fleurie",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.pacaletFleurie
+    ),
+    label: "Christophe Pacalet Fleurie 2024",
+    merchant: "DH Wines",
+    description:
+      "Fleurie på gamay. Syre til sød glasur på skinkeculotte. Ca. 225 kr.",
+    ctaLabel: "Køb Fleurie",
+    variant: "wine",
+  },
+  "dh-pio-cesare-dolcetto": {
+    id: "dh-pio-cesare-dolcetto",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.pioCesareDolcetto
+    ),
+    label: "Pio Cesare Dolcetto d'Alba 2022",
+    merchant: "DH Wines",
+    description:
+      "Dolcetto med lav tannin og rød frugt til salt skinke. Ca. 159 kr.",
+    ctaLabel: "Køb dolcetto",
+    variant: "wine",
+  },
+  "dh-echeverria-syrah": {
+    id: "dh-echeverria-syrah",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.echeverriaSyrah
+    ),
+    label: "Viña Echeverría Syrah Gran Reserva 2018",
+    merchant: "DH Wines",
+    description:
+      "Syrah fra Colchagua med peber til lam. Ca. 169 kr.",
+    ctaLabel: "Køb syrah til lammet",
+    variant: "wine",
+  },
+  "dh-gabriaux-medoc": {
+    id: "dh-gabriaux-medoc",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.gabriauxMedoc
+    ),
+    label: "Château Les Gabriaux Médoc 2019",
+    merchant: "DH Wines",
+    description:
+      "Médoc med merlot og cabernet til lammekølle. Ca. 99 kr.",
+    ctaLabel: "Køb Médoc",
+    variant: "wine",
+  },
+  "dh-borsao-berola": {
+    id: "dh-borsao-berola",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.borsaoBerola
+    ),
+    label: "Bodegas Borsao Berola 2018",
+    merchant: "DH Wines",
+    description:
+      "Garnacha og syrah fra Campo de Borja til braiseret lam. Ca. 149 kr.",
+    ctaLabel: "Køb Berola",
+    variant: "wine",
+  },
+  "dh-scout-zinfandel": {
+    id: "dh-scout-zinfandel",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.scoutZinfandel
+    ),
+    label: "Scout Zinfandel Mokelumne River 2023",
+    merchant: "DH Wines",
+    description:
+      "Zinfandel fra gamle stokke i Lodi til burger med ost. Ca. 149 kr.",
+    ctaLabel: "Køb zinfandel",
+    variant: "wine",
+  },
+  "dh-volpe-primitivo": {
+    id: "dh-volpe-primitivo",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.volpePrimitivo
+    ),
+    label: "Masseria La Volpe Primitivo di Manduria 2022",
+    merchant: "DH Wines",
+    description:
+      "Primitivo til burger med bacon. En anden flaske end pizzaens Vinosia. Ca. 129 kr.",
+    ctaLabel: "Køb primitivo",
+    variant: "wine",
+  },
+  "dh-nielsen-dolcetto": {
+    id: "dh-nielsen-dolcetto",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.nielsenDolcetto
+    ),
+    label: "Cascina Nielsen Dolcetto Monferrato 2022",
+    merchant: "DH Wines",
+    description:
+      "Dolcetto med frugt og lav tannin til ost og pickles. Ca. 219 kr.",
+    ctaLabel: "Køb dolcetto",
+    variant: "wine",
+  },
+  "dh-alma-chianti": {
+    id: "dh-alma-chianti",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.almaChianti
+    ),
+    label: "ALMA Chianti Classico 2024",
+    merchant: "DH Wines",
+    description:
+      "Chianti Classico med syre til bolognese. En anden flaske end pizzaens Salcheto. Ca. 150 kr.",
+    ctaLabel: "Køb chianti",
+    variant: "wine",
+  },
+  "dh-coste-montepulciano": {
+    id: "dh-coste-montepulciano",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.costeMontepulciano
+    ),
+    label: "Coste di Moro Montepulciano d'Abruzzo 2020",
+    merchant: "DH Wines",
+    description:
+      "Økologisk montepulciano til langtidskogt kødsovs. Ca. 149 kr.",
+    ctaLabel: "Køb montepulciano",
+    variant: "wine",
+  },
+  "dh-faliero-nebbiolo": {
+    id: "dh-faliero-nebbiolo",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.falieroNebbiolo
+    ),
+    label: "Faliero Langhe Nebbiolo 2022",
+    merchant: "DH Wines",
+    description:
+      "Hverdags-nebbiolo med syre til tomat og langtidsbraiseret okse. Ca. 149 kr.",
+    ctaLabel: "Køb nebbiolo",
+    variant: "wine",
+  },
+  "dh-notton-chablis": {
+    id: "dh-notton-chablis",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.nottonChablis
+    ),
+    label: "Notton Chablis 2024",
+    merchant: "DH Wines",
+    description:
+      "Ulagret chablis til torsk, smør og citron. Ca. 229 kr.",
+    ctaLabel: "Køb chablis",
+    variant: "wine",
+  },
+  "dh-hubert-beck-pb": {
+    id: "dh-hubert-beck-pb",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.hubertBeckPinotBlanc
+    ),
+    label: "Hubert Beck Pinot Blanc 2023",
+    merchant: "DH Wines",
+    description:
+      "Pinot blanc fra Alsace til torsk i sennepssovs. Ca. 125 kr.",
+    ctaLabel: "Køb pinot blanc",
+    variant: "wine",
+  },
+  "dh-geils-chardonnay": {
+    id: "dh-geils-chardonnay",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.geilsChardonnay
+    ),
+    label: "Geils Chardonnay Trocken 2024",
+    merchant: "DH Wines",
+    description:
+      "Tør chardonnay fra Rheinhessen til skindstegt torsk. Ca. 149 kr.",
+    ctaLabel: "Køb chardonnay",
+    variant: "wine",
+  },
+  "dh-attis-albarino": {
+    id: "dh-attis-albarino",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.attisAlbarino
+    ),
+    label: "Attis Albariño de la Mar 2024",
+    merchant: "DH Wines",
+    description:
+      "Albariño fra Rías Baixas til muslinger og hvidløg. Ca. 169 kr.",
+    ctaLabel: "Køb albariño",
+    variant: "wine",
+  },
+  "dh-valdecuevas-verdejo": {
+    id: "dh-valdecuevas-verdejo",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.valdecuevasVerdejo
+    ),
+    label: "Valdecuevas Verdejo Rueda 2023",
+    merchant: "DH Wines",
+    description:
+      "Tør verdejo med syre til muslinger. Ca. 139 kr.",
+    ctaLabel: "Køb verdejo",
+    variant: "wine",
+  },
+  "dh-anadigna-sobre-lias": {
+    id: "dh-anadigna-sobre-lias",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.anadignaSobreLias
+    ),
+    label: "Anadigna Sobre Lías Albariño 2023",
+    merchant: "DH Wines",
+    description:
+      "Albariño på bærme til muslinger, når I vil have mere krop. Ca. 179 kr.",
+    ctaLabel: "Køb albariño på bærme",
+    variant: "wine",
+  },
+  "johnsen-jadot-beaujolais": {
+    id: "johnsen-jadot-beaujolais",
+    href: partnerAdsProductUrl(
+      JOHNSEN_WINE_BANNER_ID,
+      JOHNSEN_WINE_PRODUCTS.jadotBeaujolais
+    ),
+    label: "Louis Jadot Beaujolais-Villages",
+    merchant: "Johnsen Wine",
+    description:
+      "Gamay til svinemørbrad fra en anden shop end DH. Ca. 169 kr.",
+    ctaLabel: "Køb Beaujolais",
+    variant: "wine",
+  },
+  "johnsen-chablis-delaroche": {
+    id: "johnsen-chablis-delaroche",
+    href: partnerAdsProductUrl(
+      JOHNSEN_WINE_BANNER_ID,
+      JOHNSEN_WINE_PRODUCTS.chablisDelaroche
+    ),
+    label: "Chablis Anne Delaroche 2025",
+    merchant: "Johnsen Wine",
+    description:
+      "Tør chablis til torsk. En anden flaske end Notton. Ca. 199 kr.",
+    ctaLabel: "Køb chablis",
+    variant: "wine",
+  },
+  "buus-corsini-dolcetto": {
+    id: "buus-corsini-dolcetto",
+    href: partnerAdsProductUrl(
+      BUUS_VINE_BANNER_ID,
+      BUUS_VINE_PRODUCTS.corsiniDolcetto
+    ),
+    label: "Ruggeri Corsini Dolcetto d'Alba 2021",
+    merchant: "Buus Vine",
+    description:
+      "Dolcetto med lav tannin til skinkeculotte. Ca. 149 kr.",
+    ctaLabel: "Køb dolcetto",
+    variant: "wine",
+  },
+  "buus-corsini-nebbiolo": {
+    id: "buus-corsini-nebbiolo",
+    href: partnerAdsProductUrl(
+      BUUS_VINE_BANNER_ID,
+      BUUS_VINE_PRODUCTS.corsiniNebbiolo
+    ),
+    label: "Ruggeri Corsini Langhe Nebbiolo 2020",
+    merchant: "Buus Vine",
+    description:
+      "Nebbiolo til bolognese fra en anden shop. Ca. 175 kr.",
+    ctaLabel: "Køb nebbiolo",
+    variant: "wine",
+  },
+  "lauridsen-muscadet": {
+    id: "lauridsen-muscadet",
+    href: partnerAdsProductUrl(
+      LAURIDSEN_VINE_BANNER_ID,
+      LAURIDSEN_VINE_PRODUCTS.muscadet
+    ),
+    label: "Muscadet Côtes de Grandlieu Sur Lie",
+    merchant: "Lauridsen Vine",
+    description:
+      "Muscadet sur lie til muslinger. Ca. 157 kr.",
+    ctaLabel: "Køb muscadet",
+    variant: "wine",
+  },
+  "winther-colombe-castillon": {
+    id: "winther-colombe-castillon",
+    href: partnerAdsProductUrl(
+      WINTHER_PRODUCT_BANNER_ID,
+      WINTHER_PRODUCTS.colombeCastillon
+    ),
+    label: "Château de Colombe Castillon 2021",
+    merchant: "Winther Vin",
+    description:
+      "Bordeaux fra Castillon til lam. En anden flaske end Médoc'en. Ca. 199 kr.",
+    ctaLabel: "Køb Castillon",
+    variant: "wine",
+  },
+  "winther-hillside-zinfandel": {
+    id: "winther-hillside-zinfandel",
+    href: partnerAdsProductUrl(
+      WINTHER_PRODUCT_BANNER_ID,
+      WINTHER_PRODUCTS.hillsideZinfandel
+    ),
+    label: "Hillside Valley Black Label Zinfandel",
+    merchant: "Winther Vin",
+    description:
+      "Blød zinfandel til burger. En anden shop end DH. Ca. 109 kr.",
+    ctaLabel: "Køb zinfandel",
+    variant: "wine",
+  },
   sablen: {
     id: "sablen",
     href: partnerAdsProductUrl(SABLEN_BANNER_ID, SABLEN_PRODUCTS.shop),

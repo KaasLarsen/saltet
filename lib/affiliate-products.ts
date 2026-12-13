@@ -61,6 +61,47 @@ export const DH_WINES_PRODUCTS = {
     "https://dhwines.dk/products/vinosia-est-2004-primitivo-salento-2023",
   pratoBarbera:
     "https://dhwines.dk/products/prato-d-oro-barbera-d-alba-doc-2024",
+  /** Svinemørbrad — blød frugt, ikke flæskestegens Rioja */
+  sonPrimMerlot: "https://dhwines.dk/products/son-prim-merlot-2022",
+  lapierreBeaujolais:
+    "https://dhwines.dk/products/domaine-lapierre-les-beaujolais-2023",
+  abbottsLanguedoc:
+    "https://dhwines.dk/products/abbotts-delaunay-languedoc-rouge-aop-grenache-og-syrah-2023",
+  /** Skinkeculotte — syre til glasur */
+  reinischZweigelt:
+    "https://dhwines.dk/products/johanneshof-reinisch-zweigelt-ried-frauenfeld-bio-2022",
+  pacaletFleurie: "https://dhwines.dk/products/christophe-pacalet-fleurie-2024",
+  pioCesareDolcetto:
+    "https://dhwines.dk/products/pio-cesare-dolcetto-dalba-2022-piemonte",
+  /** Lam */
+  echeverriaSyrah:
+    "https://dhwines.dk/products/vina-echeverria-syrah-gran-reserva-colchagua-valley-2018",
+  gabriauxMedoc: "https://dhwines.dk/products/chateau-les-gabriaux-medoc-2019",
+  borsaoBerola: "https://dhwines.dk/products/bodegas-borsao-berola-2018",
+  /** Burger */
+  scoutZinfandel:
+    "https://dhwines.dk/products/ancient-bush-vine-zinfandel-mokelumne-river-scout-2023",
+  volpePrimitivo:
+    "https://dhwines.dk/products/masseria-la-volpe-uno-primitivo-di-manduria-2022",
+  nielsenDolcetto:
+    "https://dhwines.dk/products/cascina-nielsen-dolcetto-monferrato-primogenito-1-2022",
+  /** Pasta */
+  almaChianti: "https://dhwines.dk/products/alma-chianti-classico-2024",
+  costeMontepulciano:
+    "https://dhwines.dk/products/coste-di-moro-bio-montepulciano-dabruzzo-dop-cantina-orsogna-2020",
+  falieroNebbiolo: "https://dhwines.dk/products/faliero-langhe-nebbiolo-2022",
+  /** Torsk */
+  nottonChablis: "https://dhwines.dk/products/notton-chablis-2024",
+  hubertBeckPinotBlanc:
+    "https://dhwines.dk/products/pinot-blanc-alsace-hubert-beck-2023",
+  geilsChardonnay:
+    "https://dhwines.dk/products/geils-chardonnay-2024-trocken-weingut-geils-rheinhessen",
+  /** Muslinger */
+  attisAlbarino:
+    "https://dhwines.dk/products/attis-albarino-de-la-mar-el-mero-2024",
+  valdecuevasVerdejo: "https://dhwines.dk/products/verdejo-valdecuevas-rueda-2023",
+  anadignaSobreLias:
+    "https://dhwines.dk/products/bodegas-anadigna-sobre-lias-albarino-2023",
 } as const;
 
 /** Winther Vin — kategorier via banner 76692. Flasken via produktfeed 76708. */
@@ -71,6 +112,10 @@ export const WINTHER_PRODUCTS = {
   mousserende: "https://winthervin.dk/vare-kategori/vine/mousserende-vin/",
   oriolRossellCava:
     "https://winthervin.dk/shop/oriol-rossell-cava-brut-2018/",
+  colombeCastillon:
+    "https://winthervin.dk/shop/chateau-de-colombe-sainte-castillon-cotes-de-bordeaux-2021/",
+  hillsideZinfandel:
+    "https://winthervin.dk/shop/hillside-valley-black-label-zinfandel-2018-075/",
 } as const;
 
 /** Johnsen Wine — feed 114732/4073 */
@@ -81,18 +126,27 @@ export const JOHNSEN_WINE_PRODUCTS = {
     "https://www.johnsenwine.dk/produkt/ste-michelle-cabernet-sauvignon-limited-edition-2019/",
   horsNormeSauvignon:
     "https://www.johnsenwine.dk/produkt/sauvignon-blanc-hors-norme-loire-2024-domaine-steve-millet/",
+  jadotBeaujolais:
+    "https://www.johnsenwine.dk/produkt/jadot-beaujolais-village-combe-aux-jacques/",
+  chablisDelaroche:
+    "https://www.johnsenwine.dk/produkt/chablis-anne-delaroche-2025/",
 } as const;
 
 /** Buus Vine — feed 118149/4450 */
 export const BUUS_VINE_PRODUCTS = {
   aimeRiesling: "https://buusvine.dk/vare/aimestentz-riesling-2024/",
   spinosaChianti: "https://buusvine.dk/vare/chianti-colli-fiorentini/",
+  corsiniDolcetto: "https://buusvine.dk/vare/dolcetto-dalba-doc-corsini/",
+  corsiniNebbiolo:
+    "https://buusvine.dk/vare/ruggeri-corsini-langhe-nebbiolo-2020/",
 } as const;
 
 /** Lauridsen Vine — feed 116085/4230 */
 export const LAURIDSEN_VINE_PRODUCTS = {
   bourgognePinot:
     "https://lauridsenvine.dk/products/mommessin-bourgogne-pinot-noir?variant=62847893995869",
+  muscadet:
+    "https://lauridsenvine.dk/products/muscadet-cotes-de-grandlieu-sur-lie",
 } as const;
 
 /** Sablen.dk — champagnesabler (intet produktfeed endnu) */

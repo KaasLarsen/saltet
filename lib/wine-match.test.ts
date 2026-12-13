@@ -54,6 +54,41 @@ const FIXTURES: WineMatchFields[] = [
     dish: "Nytår",
     aliases: ["nytår", "nytaar", "champagne", "bobler", "cava"],
   },
+  {
+    slug: "moerbrad",
+    dish: "Svinemørbrad",
+    aliases: ["svinemørbrad"],
+  },
+  {
+    slug: "culotte",
+    dish: "Skinkeculotte",
+    aliases: ["skinkeculotte", "juleskinke", "glaseret skinke"],
+  },
+  {
+    slug: "lam",
+    dish: "Lam",
+    aliases: ["lam", "lammekølle", "fårikål"],
+  },
+  {
+    slug: "burger",
+    dish: "Burger",
+    aliases: ["burger", "burgere", "smash burger"],
+  },
+  {
+    slug: "torsk",
+    dish: "Torsk",
+    aliases: ["torsk", "torskefilet", "nytårstorsk"],
+  },
+  {
+    slug: "muslinger",
+    dish: "Muslinger",
+    aliases: ["muslinger", "blåmuslinger", "kammuslinger"],
+  },
+  {
+    slug: "pasta",
+    dish: "Pasta",
+    aliases: ["pasta", "bolognese", "lasagne", "kødsovs"],
+  },
 ];
 
 function rank(slug: string): number {
@@ -89,9 +124,17 @@ describe("matchWineFromList", () => {
     assert.equal(matchWineFromList("kyllingebøf", FIXTURES, rank)?.slug, "kylling");
     assert.equal(matchWineFromList("laks", FIXTURES, rank)?.slug, "laks");
     assert.equal(matchWineFromList("pizza", FIXTURES, rank)?.slug, "pizza");
-    assert.equal(matchWineFromList("svinemørbrad", FIXTURES, rank), null);
-    assert.equal(matchWineFromList("skinkeculotte", FIXTURES, rank), null);
-    assert.equal(matchWineFromList("torsk", FIXTURES, rank), null);
+    assert.equal(matchWineFromList("svinemørbrad", FIXTURES, rank)?.slug, "moerbrad");
+    assert.equal(matchWineFromList("skinkeculotte", FIXTURES, rank)?.slug, "culotte");
+    assert.equal(matchWineFromList("torsk", FIXTURES, rank)?.slug, "torsk");
+    assert.equal(matchWineFromList("lammekølle", FIXTURES, rank)?.slug, "lam");
+    assert.equal(matchWineFromList("burger", FIXTURES, rank)?.slug, "burger");
+    assert.equal(matchWineFromList("bolognese", FIXTURES, rank)?.slug, "pasta");
+    assert.equal(matchWineFromList("muslinger", FIXTURES, rank)?.slug, "muslinger");
+    assert.equal(matchWineFromList("oksemørbrad", FIXTURES, rank)?.slug, "boef");
+    assert.equal(matchWineFromList("mørbrad", FIXTURES, rank), null);
+    assert.equal(matchWineFromList("culotte", FIXTURES, rank), null);
+    assert.equal(matchWineFromList("kalveculotte", FIXTURES, rank), null);
   });
 
   it("afviser tomme og for løse søgninger", () => {
@@ -150,9 +193,19 @@ describe("vin-indhold", () => {
     assert.equal(matchWinePairing("kyllingebøf")?.slug, "kylling");
     assert.equal(matchWinePairing("laks")?.slug, "laks");
     assert.equal(matchWinePairing("pizza")?.slug, "pizza");
-    assert.equal(matchWinePairing("svinemørbrad"), null);
-    assert.equal(matchWinePairing("skinkeculotte"), null);
-    assert.equal(matchWinePairing("torsk"), null);
+    assert.equal(matchWinePairing("svinemørbrad")?.slug, "moerbrad");
+    assert.equal(matchWinePairing("skinkeculotte")?.slug, "culotte");
+    assert.equal(matchWinePairing("torsk")?.slug, "torsk");
+    assert.equal(matchWinePairing("lam")?.slug, "lam");
+    assert.equal(matchWinePairing("burger")?.slug, "burger");
+    assert.equal(matchWinePairing("bolognese")?.slug, "pasta");
+    assert.equal(matchWinePairing("kammuslinger")?.slug, "muslinger");
+    assert.equal(matchWinePairing("oksemørbrad")?.slug, "boef");
+    assert.equal(matchWinePairing("kyllingebøf")?.slug, "kylling");
+    assert.equal(matchWinePairing("laks")?.slug, "laks");
+    assert.equal(matchWinePairing("mørbrad"), null);
+    assert.equal(matchWinePairing("culotte"), null);
+    assert.equal(matchWinePairing("kalveculotte"), null);
     assert.equal(matchWinePairing("steg"), null);
   });
 });

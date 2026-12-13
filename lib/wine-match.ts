@@ -40,7 +40,17 @@ export function scoreWineMatch(
   query: string,
   pairing: WineMatchFields
 ): number {
-  const needles = [pairing.slug, pairing.dish, ...pairing.aliases];
+  const slug = normalizeSearchText(pairing.slug).trim();
+  const dish = normalizeSearchText(pairing.dish).trim();
+  // Sluggen «moerbrad» er ø→oe for «mørbrad», og «culotte» er halen af
+  // «skinkeculotte». De ord alene skal ikke matche: de er også hale af
+  // oksemørbrad og kalveculotte. Retten hedder det fulde navn.
+  const slugIsDishTail = slug.length > 0 && slug !== dish && dish.endsWith(slug);
+  const needles = [
+    ...(slugIsDishTail ? [] : [pairing.slug]),
+    pairing.dish,
+    ...pairing.aliases,
+  ];
   let best = 0;
   for (const needle of needles) {
     const score = termScore(query, needle);

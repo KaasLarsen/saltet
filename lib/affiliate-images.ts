@@ -116,6 +116,62 @@ export const AFFILIATE_FEED_IMAGES: Record<string, string> = {
     "https://buusvine.dk/wp-content/uploads/2026/09/aime-stentz-riesling-2024-7077.png",
   "buus-spinosa-chianti":
     "https://buusvine.dk/wp-content/uploads/2026/09/la-spinosa-chianti-colli-fiorentini-2023-10860.png",
+  "dh-son-prim-merlot":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Son-Prim-Merlot.jpg?v=1779173626",
+  "dh-lapierre-beaujolais":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Le-Beaujolais-2023.jpg?v=1756806937",
+  "dh-abbotts-languedoc":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Languedoc-Rouge-2023.jpg?v=1776253474",
+  "dh-reinisch-zweigelt":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Ried-Frauenfeld.jpg?v=1778762932",
+  "dh-pacalet-fleurie":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Fleurie-2024.jpg?v=1756902816",
+  "dh-pio-cesare-dolcetto":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/products/pio-cesare-dolcetto-dalba-2022-piemonte-334812.jpg?v=1779432467",
+  "dh-echeverria-syrah":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/2018-SYRAH-GRAN-RESERVA.jpg?v=1762412100",
+  "dh-gabriaux-medoc":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/chateau-les-gabriaux-medoc-uden-aargang.png?v=1795009742",
+  "dh-borsao-berola":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/products/bodegas-borsao-berola-2018-432241.jpg?v=1779431856",
+  "dh-scout-zinfandel":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/ancient-bush-vine-zinfandel-mokelumne-river-scout-2023-745938.jpg?v=1779433187",
+  "dh-volpe-primitivo":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Uno-Primitivo-20224.jpg?v=1759489774",
+  "dh-nielsen-dolcetto":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/1-Primogenito.jpg?v=1789547243",
+  "dh-alma-chianti":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Alma-2024.jpg?v=1789553892",
+  "dh-coste-montepulciano":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Coste-di-moro.jpg?v=1754401346",
+  "dh-faliero-nebbiolo":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Faliero-Langhe-Nebbiolo-2022.jpg?v=1758198079",
+  "dh-notton-chablis":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Notton-Chablis.jpg?v=1752227039",
+  "dh-hubert-beck-pb":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/PINOT-BLANC-Alsace_-Hubert-Beck-2023.jpg?v=1752245917",
+  "dh-geils-chardonnay":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/geils-chardonnay-2023-trocken-weingut-geils-rheinhessen-770522.jpg?v=1747774637",
+  "dh-attis-albarino":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/attis-albarino-de-la-mar-el-mero-2023-592010.jpg?v=1779434048",
+  "dh-valdecuevas-verdejo":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Verdejo-Valdecuevas-hvid.jpg?v=1768708638",
+  "dh-anadigna-sobre-lias":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/bodegas-anadigna-sobre-lias-albarino-2023-711404.jpg?v=1779434111",
+  "johnsen-jadot-beaujolais":
+    "https://www.johnsenwine.dk/wp-content/uploads/2021/07/Louis-Jadot-Beaujolais-1.png",
+  "johnsen-chablis-delaroche":
+    "https://www.johnsenwine.dk/wp-content/uploads/2026/04/delaroche.jpg",
+  "buus-corsini-dolcetto":
+    "https://buusvine.dk/wp-content/uploads/2022/09/DOLCETTO.png",
+  "buus-corsini-nebbiolo":
+    "https://buusvine.dk/wp-content/uploads/2026/11/nebbiolo.png",
+  "lauridsen-muscadet":
+    "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/7BxsvPJgYpfgtwryaaHosB.jpg?v=1793126960",
+  "winther-colombe-castillon":
+    "https://winthervin.dk/wp-content/uploads/2023/05/Design-uden-navn-4.png",
+  "winther-hillside-zinfandel":
+    "https://winthervin.dk/wp-content/uploads/2020/02/hillside_blacklabel_zinfandel_winthervin-1.png",
 
   // Sablen.dk — ingen Partner-ads-feed; lokal banner + Shopify CDN
   sablen: "/affiliate/sablen/banner-110928.png",
