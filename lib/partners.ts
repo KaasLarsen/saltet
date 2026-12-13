@@ -225,6 +225,14 @@ export const sablenBanner: PartnerBannerConfig = {
   alt: "Sablen.dk — personligt graverede champagnesabler. Bestil din her",
 };
 
+/** JPKNIVE — japanske kokkeknive (display-banner 49431) */
+export const JPKNIVE_BANNER_ID = "49431";
+export const jpkniveBanner: PartnerBannerConfig = {
+  href: `https://www.partner-ads.com/dk/klikbanner.php?partnerid=${PARTNER_ADS_PARTNER_ID}&bannerid=${JPKNIVE_BANNER_ID}`,
+  imgSrc: `https://www.partner-ads.com/dk/visbanner.php?partnerid=${PARTNER_ADS_PARTNER_ID}&bannerid=${JPKNIVE_BANNER_ID}`,
+  alt: "Japanske knive med op til 300 lag stål. Tid til nye knive? Find din drømmekniv på JPKNIVE.dk — fra 499 kr.",
+};
+
 /**
  * Lookup til MDX: `<PartnerBanner bannerId="betterfeast" />`
  * Forside bruger stadig `banner={oaterBanner}` direkte.
@@ -238,6 +246,7 @@ export const PARTNER_BANNERS: Record<string, PartnerBannerConfig> = {
   "dh-wines": dhWinesBanner,
   winther: wintherBanner,
   sablen: sablenBanner,
+  jpknive: jpkniveBanner,
 };
 
 export function getPartnerBanner(
