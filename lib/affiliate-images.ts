@@ -246,6 +246,14 @@ export const AFFILIATE_FEED_IMAGES: Record<string, string> = {
   "kaffekoncept-80-espresso":
     "https://kaffekoncept.dk/media/catalog/product/8/0/80_esp.png",
 
+  // Beer Me — feed 74625/1666
+  "beer-me":
+    "https://cdn-main.ideal.shop/images/by_hash/07ee285b144628835e7351bd78a76b16567e7e096cb30ca7782a08a6e47f96be/500-0/6blandede.jpg",
+  "beer-me-moerk":
+    "https://cdn-main.ideal.shop/images/by_hash/dd1054f3fac42e317fda0790288f3eea27ad95a7ca3036626d35a3999dfe85c6/500-0/estoniaporter.jpg",
+  "beer-me-lys":
+    "https://cdn-main.ideal.shop/images/by_hash/8740a645b77b603ee8b82d11a1eb12694c894b8b9c46a4d2f7382058fb7fdccd/500-0/tenpilsjpg.jpg",
+
   // Kaffepro — Adtraction feed pfid=2557
   kaffepro:
     "https://cdn.shopify.com/s/files/1/0273/6491/7331/files/KaffeproGoldenHarvest-1kgKaffebonner.jpg?v=1732117091",

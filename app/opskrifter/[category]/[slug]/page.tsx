@@ -27,6 +27,7 @@ import { Ingredients } from "@/components/mdx/RecipeMDX";
 import { Steps } from "@/components/mdx/RecipeMDX";
 import {
   getAffiliateOfferForRecipe,
+  getBeerAffiliateOfferForRecipe,
   getGroceryAffiliateOfferForRecipe,
   getWineAffiliateOfferForRecipe,
 } from "@/lib/affiliate";
@@ -97,6 +98,7 @@ export default async function RecipePage({ params }: RecipePageProps) {
     relatedGrej.map((g) => g.slug)
   );
   const wineOffer = getWineAffiliateOfferForRecipe(recipe);
+  const beerOffer = getBeerAffiliateOfferForRecipe(recipe);
   const groceryOffer = getGroceryAffiliateOfferForRecipe(recipe);
   const priceRunnerQuery = getRecipePriceRunnerQuery(recipe.category);
   const equipment = resolveEquipment(recipe);
@@ -250,6 +252,10 @@ export default async function RecipePage({ params }: RecipePageProps) {
 
             {wineOffer ? (
               <AffiliateCta offer={wineOffer} className="mt-10 mb-0" />
+            ) : null}
+
+            {beerOffer ? (
+              <AffiliateCta offer={beerOffer} className="mt-10 mb-0" />
             ) : null}
 
             <RecipeTags tags={recipe.tags} className="mt-12" />

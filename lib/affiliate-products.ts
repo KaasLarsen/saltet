@@ -336,6 +336,20 @@ export const KAFFE_KONCEPT_PRODUCTS = {
   italianoDark: "https://kaffekoncept.dk/italiano-dark",
 } as const;
 
+/**
+ * Beer Me — specialøl (feed 74625/1666).
+ * Enkeltflasker roterer. Skift URL her når en vare er udsolgt.
+ */
+export const BEER_ME_PRODUCTS = {
+  shop: "https://www.beer-me.dk/",
+  /** Baltic porter, ca. 45 kr — mørkt øl, porter og stout i gryden */
+  estoniPorter:
+    "https://www.beer-me.dk/vare/estonia-porter-baltic-porter-fra-anderson-s",
+  /** Tjekkisk pilsner, ca. 40 kr — lyst øl, pilsner og dåseøl */
+  tenPils:
+    "https://www.beer-me.dk/vare/ten-pils-czech-pilsner-fra-nepo-brewing",
+} as const;
+
 /** Boligcenter.dk — kogegrej */
 export const BOLIGCENTER_PRODUCTS = {
   shop: "https://www.boligcenter.dk/",

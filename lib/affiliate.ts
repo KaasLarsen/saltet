@@ -19,6 +19,7 @@ import {
   LAURIDSEN_VINE_PRODUCTS,
   WINTHER_PRODUCTS,
   SABLEN_PRODUCTS,
+  BEER_ME_PRODUCTS,
   detectGroceryLanding,
   detectSupplementLanding,
 } from "@/lib/affiliate-products";
@@ -29,6 +30,7 @@ import {
 } from "@/lib/pricerunner";
 import type { Recipe } from "@/lib/types";
 import {
+  BEER_ME_BANNER_ID,
   BETTERFEAST_TRACKING,
   BUUS_VINE_BANNER_ID,
   BOLIGCENTER_BANNER_ID,
@@ -61,9 +63,11 @@ import {
 } from "@/lib/partners";
 
 /** CTA-varianter — grocery / meal_kit aktiveres når partnere lander. */
-export type AffiliateVariant = "grej" | "grocery" | "meal_kit" | "wine";
+export type AffiliateVariant = "grej" | "grocery" | "meal_kit" | "wine" | "beer";
 
 export type WineStyle = "red" | "white" | "any";
+
+export type BeerStyle = "dark" | "light" | "any";
 
 export interface AffiliateOffer {
   id: string;
@@ -2180,6 +2184,39 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
     ctaLabel: "Bestil sabel",
     variant: "grej",
   },
+  "beer-me": {
+    id: "beer-me",
+    href: partnerAdsProductUrl(BEER_ME_BANNER_ID, BEER_ME_PRODUCTS.shop),
+    label: "Beer Me",
+    merchant: "Beer Me",
+    description:
+      "Opskriften bruger øl — find porter, pilsner og specialøl hos Beer Me.",
+    ctaLabel: "Find øl til retten",
+    variant: "beer",
+  },
+  "beer-me-moerk": {
+    id: "beer-me-moerk",
+    href: partnerAdsProductUrl(
+      BEER_ME_BANNER_ID,
+      BEER_ME_PRODUCTS.estoniPorter
+    ),
+    label: "Estoni Porter",
+    merchant: "Beer Me",
+    description:
+      "Baltic porter til gryden, når opskriften siger mørkt øl, porter eller stout. Ca. 45 kr.",
+    ctaLabel: "Køb portern",
+    variant: "beer",
+  },
+  "beer-me-lys": {
+    id: "beer-me-lys",
+    href: partnerAdsProductUrl(BEER_ME_BANNER_ID, BEER_ME_PRODUCTS.tenPils),
+    label: "Ten Pils",
+    merchant: "Beer Me",
+    description:
+      "Tjekkisk pilsner til lyst øl, pilsner og dåseøl i opskriften. Ca. 40 kr.",
+    ctaLabel: "Køb pilsneren",
+    variant: "beer",
+  },
   "okologisk-supermarked": {
     id: "okologisk-supermarked",
     href: partnerAdsProductUrl(
@@ -2770,6 +2807,19 @@ const COOKING_WINE_RE =
   /\b(rødvin|hvidvin|portvin|madeira|marsala|sherry|champagne|prosecco|cava|vin)\b/i;
 
 /**
+ * `øl` er ikke et JS-ordtegn, så `\bøl\b` rammer ikke «dåse øl».
+ * Unicode-afgrænsning holder hvidtølssukker og øllebrød ude.
+ */
+const COOKING_BEER_RE =
+  /(?<![\p{L}\p{N}])(?:øl|porter|stout|pilsner|lager|julebryg)(?![\p{L}\p{N}])|pale ale/iu;
+
+const DARK_BEER_RE =
+  /(?<![\p{L}\p{N}])(?:porter|stout|julebryg)(?![\p{L}\p{N}])|mørk(?:t|e)?\s+øl|mørk\s+lager/iu;
+
+const LIGHT_BEER_RE =
+  /(?<![\p{L}\p{N}])(?:pilsner|lager)(?![\p{L}\p{N}])|pale ale|dåse\s+øl|lys(?:t|e)?\s+øl/iu;
+
+/**
  * Pantry-/basisvarer Økologisk-Supermarked typisk fører.
  * Salt/peber alene tæller ikke — så rene kød-grillopskrifter springes over.
  */
@@ -2804,6 +2854,25 @@ function wineOfferForStyle(style: WineStyle): AffiliateOffer | undefined {
   if (style === "white") return getAffiliateOffer("dh-wines-hvid");
   if (style === "red") return getAffiliateOffer("dh-wines-rood");
   return getAffiliateOffer("dh-wines");
+}
+
+/** True når opskriften bruger øl som ingrediens (ikke hvidtølssukker eller øllebrød). */
+export function recipeUsesCookingBeer(ingredients: string[]): boolean {
+  return ingredients.some((item) => COOKING_BEER_RE.test(item));
+}
+
+/** Mørk vinder, når listen både har porter/stout og pilsner/lager. */
+export function detectBeerStyle(ingredients: string[]): BeerStyle {
+  const text = ingredients.join(" ");
+  if (DARK_BEER_RE.test(text)) return "dark";
+  if (LIGHT_BEER_RE.test(text)) return "light";
+  return "any";
+}
+
+function beerOfferForStyle(style: BeerStyle): AffiliateOffer | undefined {
+  if (style === "dark") return getAffiliateOffer("beer-me-moerk");
+  if (style === "light") return getAffiliateOffer("beer-me-lys");
+  return getAffiliateOffer("beer-me");
 }
 
 /**
@@ -2893,6 +2962,8 @@ export function affiliateVariantLabel(variant: AffiliateVariant): string {
       return "Måltidskasse";
     case "wine":
       return "Vin til retten";
+    case "beer":
+      return "Øl til retten";
     default:
       return "Grej vi bruger";
   }
@@ -2987,6 +3058,18 @@ export function getWineAffiliateOfferForRecipe(
 
   const style = detectWineStyle(recipe.ingredients);
   return wineOfferForStyle(style);
+}
+
+/**
+ * Øl-CTA når opskriften bruger øl som ingrediens.
+ * Mørkt øl, porter og stout → Estoni Porter. Pilsner, lager og dåseøl → Ten Pils.
+ * Uspecificeret øl → Beer Me-shoppen.
+ */
+export function getBeerAffiliateOfferForRecipe(
+  recipe: Pick<Recipe, "ingredients">
+): AffiliateOffer | undefined {
+  if (!recipeUsesCookingBeer(recipe.ingredients)) return undefined;
+  return beerOfferForStyle(detectBeerStyle(recipe.ingredients));
 }
 
 /**

@@ -20,11 +20,12 @@ const variantShadow: Record<AffiliateVariant, string> = {
   grocery: "shadow-[4px_4px_0_0_rgba(212,255,0,0.35)]",
   meal_kit: "shadow-[4px_4px_0_0_rgba(255,92,57,0.35)]",
   wine: "shadow-[4px_4px_0_0_rgba(255,92,57,0.35)]",
+  beer: "shadow-[4px_4px_0_0_rgba(255,92,57,0.35)]",
 };
 
 /**
  * Native produkt-/CPA-anbefaling i Saltet-designsprog.
- * Understøtter grej nu; grocery / meal_kit / wine når partnere lander.
+ * Understøtter grej, vin og øl; grocery / meal_kit når partnere lander.
  * Produktbillede kommer fra Partner-ads feed (`billedurl`) når sat.
  */
 export function AffiliateCta({

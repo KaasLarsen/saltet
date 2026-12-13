@@ -25,6 +25,13 @@ export const HELLOFRESH_TRACKING =
 export const SKAGENFOOD_TRACKING =
   "https://go.adt246.net/t/t?a=1728897977&as=2106259690&t=2&tk=1";
 
+/**
+ * Beer Me — specialøl til opskrifter (feed 74625/1666).
+ * Tracking-banner = feed-banner. Vare-URL’er i feedet er allerede klikbanner.
+ */
+export const BEER_ME_BANNER_ID = "74625";
+export const BEER_ME_SHOP_URL = "https://www.beer-me.dk/";
+
 /** DH Wines — deep link via htmlurl=produktlink */
 export const DH_WINES_BANNER_ID = "108257";
 /** DH Wines — display-banner (Partner-ads creative 108310) */

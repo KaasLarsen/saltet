@@ -133,6 +133,12 @@ export const PARTNER_ADS_FEEDS: readonly PartnerAdsFeed[] = [
     feedId: "1766",
     merchant: "Winther Vin",
   },
+  {
+    id: "beer-me",
+    bannerId: "74625",
+    feedId: "1666",
+    merchant: "Beer Me",
+  },
 ] as const;
 
 export function partnerAdsFeedUrl(
