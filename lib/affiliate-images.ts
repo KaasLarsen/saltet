@@ -212,6 +212,46 @@ export const AFFILIATE_FEED_IMAGES: Record<string, string> = {
     "https://www-static.johnsenwine.dk/wp-content/uploads/2026/06/pn.jpg?media=1796987199",
   "lauridsen-saint-amour":
     "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/J3L76s3SEETFTgZdKqSoLP.jpg?v=1793126978",
+  "dh-musa-primitivo":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/musa-rocca-antica-med-glas.png?v=1795094716",
+  "dh-juan-gil":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/juan-gil-silver-label-2019-512313.jpg?v=1779432710",
+  "dh-zeni-ripasso":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Zeni-Ripasso-Valpolicella-Superiore-2023_111aea43-9de9-43f8-937b-aa435bd17c09.jpg?v=1758011392",
+  "dh-talo-primitivo":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/primitivo-di-manduria-talo-doc-san-marzano-vini-2022-912109.jpg?v=1779433558",
+  "dh-paralupi":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/varvaglione-paralupi-appassimento-2022-212277.jpg?v=1779434022",
+  "dh-arakoon-gutsy":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Big-fat-Gutsy.jpg?v=1795080662",
+  "dh-metayage-pinot":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Metayage-Pinot-Noir-2022.jpg?v=1759491014",
+  "dh-pierrond-villages":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Cotes-du-Rhone-Villages.jpg?v=1759136639",
+  "dh-ontanon-rioja":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Ontanon-Crianza-2021_40328b7f-89a2-4d68-b2c7-64e018a4fbc5.jpg?v=1772468153",
+  "dh-odon-crianza":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/senoro-de-odon-crianza-2020-376363.jpg?v=1779433209",
+  "dh-orphica-monastrell":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/La-Orphica-Monastrell.jpg?v=1772611743",
+  "dh-rosso-passo":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Rosso-Passo-2024.jpg?v=1775909126",
+  "dh-luli-primitivo":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/masca-del-tacco-luli-primitivo-limited-edition-2021-558626.jpg?v=1779432722",
+  "dh-talo-negroamaro":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/talo-negroamaro-2022-feudi-di-san-marzano-900979.jpg?v=1779434012",
+  "dh-immortalis-monastrell":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Immortalis-Monastrell-2021.jpg?v=1758709822",
+  "lauridsen-sartori-ripasso":
+    "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/Santori.webp?v=1765399809",
+  "lauridsen-immortalis-priorat":
+    "https://cdn.shopify.com/s/files/1/0712/8101/7152/products/Immortalispriorat_720x_e5607652-8d64-4772-9afe-7cbfeebb4323.jpg?v=1680090044",
+  "johnsen-chapoutier-belleruche":
+    "https://www-static.johnsenwine.dk/wp-content/uploads/2026/11/chapoutier-belleruche-cotes-du-rhone-rouge.jpg",
+  "lauridsen-senda":
+    "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/BodegaPagoAylesSendadeLenadoresVinodePago.jpg?v=1708618280",
+  "buus-amormio-barbera":
+    "https://buusvine.dk/wp-content/uploads/2026/09/antonio-bellicoso-barbera-d-asti-docg-amormio-2021-8321.png",
 
   // Sablen.dk — ingen Partner-ads-feed; lokal banner + Shopify CDN
   sablen: "/affiliate/sablen/banner-110928.png",

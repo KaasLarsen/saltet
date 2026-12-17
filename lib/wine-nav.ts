@@ -20,6 +20,11 @@ export const WINE_NAV = [
   { slug: "medister", name: "Vin til medister" },
   { slug: "forloren-hare", name: "Vin til forloren hare" },
   { slug: "svinekoteletter", name: "Vin til svinekoteletter" },
+  { slug: "spareribs", name: "Vin til spareribs" },
+  { slug: "pulled-pork", name: "Vin til pulled pork" },
+  { slug: "oksetykkam", name: "Vin til oksetykkam" },
+  { slug: "gullasch", name: "Vin til gullasch" },
+  { slug: "chili", name: "Vin til chili con carne" },
 ] as const;
 
 /** Headeren viser kun de første 14. Resten ligger på /vin. */
