@@ -136,6 +136,37 @@ export const DH_WINES_PRODUCTS = {
   doceLunas:
     "https://dhwines.dk/products/el-grillo-y-la-luna-12-lunas-tinto-2020",
   atalayaLaya: "https://dhwines.dk/products/atalaya-laya-2023",
+  /** Spareribs */
+  musaPrimitivo:
+    "https://dhwines.dk/products/di-camillo-musa-di-rocca-antica-primitivo-di-manduria-2025",
+  juanGilSilver: "https://dhwines.dk/products/juan-gil-silver-label-2019",
+  zeniRipasso:
+    "https://dhwines.dk/products/zeni-ripasso-valpolicella-superiore-2023",
+  /** Pulled pork */
+  taloPrimitivo:
+    "https://dhwines.dk/products/primitivo-di-manduria-talo-doc-san-marzano-vini-2022",
+  paralupi:
+    "https://dhwines.dk/products/varvaglione-paralupi-appassimento-2022",
+  arakoonGutsy: "https://dhwines.dk/products/arakoon-big-fat-and-gutsy-2023",
+  /** Oksetykkam */
+  metayagePinot:
+    "https://dhwines.dk/products/abbotts-delaunay-metayage-pinot-noir-oko-igp-pays-doc-2022",
+  pierrondVillages:
+    "https://dhwines.dk/products/cotes-du-rhone-villages-maison-pierrond-2024",
+  ontanonRioja: "https://dhwines.dk/products/ontanon-rioja-crianza-2021",
+  /** Gullasch */
+  odonCrianza: "https://dhwines.dk/products/senoro-de-odon-crianza-2020",
+  orphicaMonastrell:
+    "https://dhwines.dk/products/la-orphica-monastrell-iluminada-2023",
+  rossoPasso:
+    "https://dhwines.dk/products/rosso-passo-igt-veneto-rosso-cantine-lenotti-2024",
+  /** Chili */
+  luliPrimitivo:
+    "https://dhwines.dk/products/masca-del-tacco-luli-primitivo-limited-edition-2021",
+  taloNegroamaro:
+    "https://dhwines.dk/products/talo-negroamaro-2022-feudi-di-san-marzano",
+  immortalisMonastrell:
+    "https://dhwines.dk/products/immortalis-monastrell-old-vines-bullas-spanien-2021",
 } as const;
 
 /** Winther Vin — kategorier via banner 76692. Flasken via produktfeed 76708. */
@@ -166,6 +197,8 @@ export const JOHNSEN_WINE_PRODUCTS = {
     "https://www.johnsenwine.dk/produkt/chablis-anne-delaroche-2025/",
   esterhazyPinot:
     "https://www.johnsenwine.dk/produkt/esterhazy-pinot-noir-2022-burgenland/",
+  chapoutierBelleruche:
+    "https://www.johnsenwine.dk/produkt/cotes-du-rhone-belleruche-rouge-m-chapoutier/",
 } as const;
 
 /** Buus Vine — feed 118149/4450 */
@@ -178,6 +211,8 @@ export const BUUS_VINE_PRODUCTS = {
   maconMancey:
     "https://buusvine.dk/vare/les-vignerons-de-mancey-macon-mancey-rouge-2022/",
   sopraBarbera: "https://buusvine.dk/vare/sopra-berruti-barbera-dasti-docg",
+  amormioBarbera:
+    "https://buusvine.dk/vare/antonio-bellicoso-barbera-dasti-docg-amormio-2021/",
 } as const;
 
 /** Lauridsen Vine — feed 116085/4230 */
@@ -189,6 +224,11 @@ export const LAURIDSEN_VINE_PRODUCTS = {
   samorens:
     "https://lauridsenvine.dk/products/ferraton-pere-fils-cotes-du-rhone-rouge-samorens",
   saintAmour: "https://lauridsenvine.dk/products/saint-amour",
+  sartoriRipasso:
+    "https://lauridsenvine.dk/products/sartori-regolo-valpolicella-ripasso-classico-superiore",
+  immortalisPriorat: "https://lauridsenvine.dk/products/immortalis-priorat",
+  sendaLenadores:
+    "https://lauridsenvine.dk/products/ayles-senda-de-lenadores",
 } as const;
 
 /** Sablen.dk — champagnesabler (intet produktfeed endnu) */
