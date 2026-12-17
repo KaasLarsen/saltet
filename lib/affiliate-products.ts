@@ -227,6 +227,36 @@ export const DH_WINES_PRODUCTS = {
     "https://dhwines.dk/products/mille-vite-piemonte-chardonnay-doc-2023",
   nielsenBianco:
     "https://dhwines.dk/products/cascina-nielsen-5-la-cognata-monferrato-bianco-2024",
+  /** Gås */
+  celtis:
+    "https://dhwines.dk/products/domaine-des-celtis-syrah-grenache-noir-2022",
+  vacqueyras: "https://dhwines.dk/products/vacqueyras-maison-pierrond-2022",
+  planDeDieu:
+    "https://dhwines.dk/products/cotes-du-rhone-villages-plan-de-dieu-2021",
+  /** Kalkun */
+  vanVolxem: "https://dhwines.dk/products/van-volxem-riesling-trocken-2022",
+  lenottiPinotGrigio:
+    "https://dhwines.dk/products/pinot-grigio-della-venezie-doc-cantine-lenotti-2024",
+  barberisSuperiore:
+    "https://dhwines.dk/products/barberis-barbera-d-asti-docg-superiore-2019",
+  /** Vildt */
+  finlaysonCab:
+    "https://dhwines.dk/products/david-finlayson-cabernet-sauvignon-2022",
+  kadette: "https://dhwines.dk/products/kanonkop-kadette-cape-blend-2021",
+  gayere:
+    "https://dhwines.dk/products/domaine-de-la-gayere-rasteau-le-clos-danais-et-adrien-2018-rouge",
+  /** Kalv */
+  mistyCove:
+    "https://dhwines.dk/products/pinot-noir-oko-marlborough-misty-cove-wines-2020",
+  ressiaBarbera: "https://dhwines.dk/products/ressia-barbera-d-alba-doc-2022",
+  vengoreNebbiolo:
+    "https://dhwines.dk/products/cascina-vengore-belgardo-terre-alfieri-nebbiolo-2023",
+  /** Roastbeef */
+  rapauraPinot:
+    "https://dhwines.dk/products/rapaura-springs-rohe-southern-valley-pinot-noir-2020",
+  coussan: "https://dhwines.dk/products/coussan-le-jardin-rouge-2020",
+  cettoNebbiolo:
+    "https://dhwines.dk/products/l-a-cetto-nebbiolo-private-reserve-2019",
 } as const;
 
 /** Winther Vin — kategorier via banner 76692. Flasken via produktfeed 76708. */
@@ -261,6 +291,10 @@ export const JOHNSEN_WINE_PRODUCTS = {
     "https://www.johnsenwine.dk/produkt/cotes-du-rhone-belleruche-rouge-m-chapoutier/",
   kWhite:
     "https://www.johnsenwine.dk/produkt/k-white-2025-kellerei-kaltern-alto-adige/",
+  guigalCdr: "https://www.johnsenwine.dk/produkt/2022-cotes-du-rhone-rouge-guigal/",
+  drLoosen: "https://www.johnsenwine.dk/produkt/2024-riesling-l-dr-loosen/",
+  deloachPinot:
+    "https://www.johnsenwine.dk/produkt/2024-pinot-noir-california-deloach/",
 } as const;
 
 /** Buus Vine — feed 118149/4450 */
@@ -303,6 +337,8 @@ export const LAURIDSEN_VINE_PRODUCTS = {
   filebasse: "https://lauridsenvine.dk/products/filebasse-chardonnay",
   americanWings:
     "https://lauridsenvine.dk/products/american-wings-chardonnay-2023",
+  moulinAVent: "https://lauridsenvine.dk/products/moulin-a-vent",
+  morgon: "https://lauridsenvine.dk/products/morgon-cote-du-py",
 } as const;
 
 /** Sablen.dk — champagnesabler (intet produktfeed endnu) */
