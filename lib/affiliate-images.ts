@@ -332,6 +332,46 @@ export const AFFILIATE_FEED_IMAGES: Record<string, string> = {
     "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/fyWsbnRZKCfpMvozDdXzsb.jpg?v=1793126988",
   "lauridsen-american-wings":
     "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/americanwing.webp?v=1769773232",
+  "dh-celtis":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Domaine-des-Celtis-Rouge.jpg?v=1771423742",
+  "dh-vacqueyras":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Vacqueyras.jpg?v=1793975377",
+  "dh-plan-de-dieu":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Cotes-du-Rhone-Villages-_Plan-de-Dieu_-2021.jpg?v=1758657756",
+  "dh-van-volxem":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Van-Volxem-Riesling-Trocken.jpg?v=1754482751",
+  "dh-lenotti-pinot-grigio":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Lenotti-Pinot-Grigio.jpg?v=1769505185",
+  "dh-barberis-superiore":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Barberis-Barbera-d_Asti-DOCG-Superiore-2019.jpg?v=1772128948",
+  "dh-finlayson-cab":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/edgebaston-david-finlayson-cabernet-sauvignon-2021-557115.jpg?v=1779433275",
+  "dh-kadette":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/kanonkop-kadette-cape-blend-2020-308120.jpg?v=1779432838",
+  "dh-gayere":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/products/domaine-de-la-gayere-rasteau-le-clos-danais-et-adrien-2018-rouge-867789.jpg?v=1779432086",
+  "dh-misty-cove":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/pinot-noir-oko-marlborough-misty-cove-wines-2020-136331.jpg?v=1779432955",
+  "dh-ressia-barbera":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/products/ressia-barbera-dalba-doc-2022-117329.jpg?v=1779432605",
+  "dh-vengore-nebbiolo":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Belgardo.jpg?v=1793797788",
+  "dh-rapaura-pinot":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Rapaura-Pinot-Noir-Valley.jpg?v=1753343915",
+  "dh-coussan":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/coussan-le-jardin-rouge-2020-449449.png?v=1779433039",
+  "dh-cetto-nebbiolo":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/L.A.CETTO-Nebbiolo-Private-Reserve-2019.jpg?v=1758014314",
+  "johnsen-guigal-cdr":
+    "https://www-static.johnsenwine.dk/wp-content/uploads/2026/01/guigal.png?media=1796987199",
+  "johnsen-dr-loosen":
+    "https://www-static.johnsenwine.dk/wp-content/uploads/2026/05/loosen.jpg?media=1796987199",
+  "johnsen-deloach-pinot":
+    "https://www-static.johnsenwine.dk/wp-content/uploads/2026/03/80591324-1.webp?media=1796987199",
+  "lauridsen-moulin-a-vent":
+    "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/7Y5XCku7w7sWyAMYfWq3pd.jpg?v=1793126967",
+  "lauridsen-morgon":
+    "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/6PrKkaUiwnjBD6UAo8sqxJ.jpg?v=1793126966",
 
   // Sablen.dk — ingen Partner-ads-feed; lokal banner + Shopify CDN
   sablen: "/affiliate/sablen/banner-110928.png",

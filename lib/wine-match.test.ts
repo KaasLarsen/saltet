@@ -205,7 +205,15 @@ describe("vin-indhold", () => {
     assert.equal(matchWinePairing("laks")?.slug, "laks");
     assert.equal(matchWinePairing("mørbrad"), null);
     assert.equal(matchWinePairing("culotte"), null);
-    assert.equal(matchWinePairing("kalveculotte"), null);
+    assert.equal(matchWinePairing("culotte"), null);
+    assert.equal(matchWinePairing("kalveculotte")?.slug, "kalv");
+    assert.equal(matchWinePairing("gås")?.slug, "gaas");
+    assert.equal(matchWinePairing("andebryst")?.slug, "and");
+    assert.equal(matchWinePairing("kalkun")?.slug, "kalkun");
+    assert.equal(matchWinePairing("rådyr")?.slug, "vildt");
+    assert.equal(matchWinePairing("hjort")?.slug, "vildt");
+    assert.equal(matchWinePairing("roastbeef")?.slug, "roastbeef");
+    assert.equal(matchWinePairing("oksekød")?.slug, "boef");
     assert.equal(matchWinePairing("steg"), null);
     assert.equal(matchWinePairing("stegt flæsk")?.slug, "stegt-flaesk");
     assert.equal(matchWinePairing("flæsk")?.slug, "flaeskesteg");
