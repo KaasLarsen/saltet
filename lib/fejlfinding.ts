@@ -124,7 +124,7 @@ export function getRelatedFejlfindingGrej(item: Fejlfinding): Grej[] {
 /** Eksisterende guides tagged fejlfinding — til hub uden URL-migrering. */
 export function getLegacyFejlfindingGuides(): Guide[] {
   return getAllGuides().filter((guide) =>
-    guide.tags.some((tag) => tag.toLowerCase() === "fejlfinding")
+    guide.tags.some((tag) => String(tag).toLowerCase() === "fejlfinding")
   );
 }
 

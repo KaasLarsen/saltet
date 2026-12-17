@@ -1,6 +1,6 @@
 /** URL-slug til tags og højtider (æ→ae, ø→oe, å→aa). */
 export function slugifyTag(tag: string): string {
-  return tag
+  return String(tag)
     .toLowerCase()
     .trim()
     .replace(/æ/g, "ae")

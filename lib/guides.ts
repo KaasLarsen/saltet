@@ -7,12 +7,20 @@ import { getRecipe } from "./recipes";
 
 const contentDir = path.join(process.cwd(), "content/guides");
 
+function withStringTags(frontmatter: GuideFrontmatter): GuideFrontmatter {
+  const tags = frontmatter.tags as unknown;
+  return {
+    ...frontmatter,
+    tags: Array.isArray(tags) ? tags.map((tag) => String(tag)) : [],
+  };
+}
+
 function parseGuideMeta(filePath: string): Guide {
   const raw = fs.readFileSync(filePath, "utf-8");
   const close = raw.indexOf("\n---", 4);
   const yaml = close === -1 ? raw : raw.slice(0, close + 4);
   const { data } = matter(`${yaml}\n`);
-  const frontmatter = data as GuideFrontmatter;
+  const frontmatter = withStringTags(data as GuideFrontmatter);
 
   return {
     ...frontmatter,
@@ -26,7 +34,7 @@ function parseGuideMeta(filePath: string): Guide {
 function parseGuideFile(filePath: string): Guide {
   const raw = fs.readFileSync(filePath, "utf-8");
   const { data, content } = matter(raw);
-  const frontmatter = data as GuideFrontmatter;
+  const frontmatter = withStringTags(data as GuideFrontmatter);
 
   return {
     ...frontmatter,
