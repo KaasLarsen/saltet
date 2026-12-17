@@ -252,6 +252,46 @@ export const AFFILIATE_FEED_IMAGES: Record<string, string> = {
     "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/BodegaPagoAylesSendadeLenadoresVinodePago.jpg?v=1708618280",
   "buus-amormio-barbera":
     "https://buusvine.dk/wp-content/uploads/2026/09/antonio-bellicoso-barbera-d-asti-docg-amormio-2021-8321.png",
+  "dh-klein-constantia-sb":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Klein-Constantia-Sauvignon-Blanc-2022.jpg?v=1758711688",
+  "dh-manz-riesling":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Manz-mineralgestein.jpg?v=1752221957",
+  "dh-pesau-gruner":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/pesau2024-main.png?v=1796814070",
+  "dh-patrice-chablis":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/christophe-patrice-chablis-2023-802672.png?v=1779433267",
+  "dh-latour-macon":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Louis-Latour-Grand-Ardeche.jpg?v=1754479866",
+  "dh-geils-grauburgunder":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/geils-grauer-burgunder-2023-trocken-weingut-geils-rheinhessen-164288.jpg?v=1779434379",
+  "dh-fontenille-blanc":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/chateau-de-fontenille-entres-deux-mers-2023-419197.jpg?v=1779433772",
+  "dh-jaboulet-blanc":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/parallele-45-blanc-2023-cotes-de-rhone-paul-jaboulet-oko-562977.jpg?v=1779432675",
+  "dh-kuentz-pinot-blanc":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Kuentz-Bas-Pinot-Blanc-2019.jpg?v=1778830157",
+  "dh-schaefer-riesling":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Karl-Schaefer-Riesling-2024.jpg?v=1788253817",
+  "dh-txakoli":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Uno.jpg?v=1772124770",
+  "dh-saint-bris":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Saint-Bris-2022.jpg?v=1754588933",
+  "dh-finlayson-pinot":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/products/david-finlayson-pinot-noir-2022-173207.jpg?v=1779432000",
+  "dh-echeverria-pinot":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/2020-PINOT-NOIR-GRAN-RESERVA.jpg?v=1762412433",
+  "dh-recas-pinot":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Solevari-2023.jpg?v=1760620763",
+  "lauridsen-wild-pig-sb":
+    "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/V5uECCiKtQKkRm5gVV2tj8.png?v=1793126956",
+  "lauridsen-macon-villages":
+    "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/qM49eofYmNkc2UUhs2EzqX.jpg?v=1793126981",
+  "lauridsen-giennois":
+    "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/HNfqV6gmXUtExf29U8oRWP.jpg?v=1793126961",
+  "lauridsen-wild-pig-chardonnay":
+    "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/HBbYtv6tpqG8AjTKoXgzbQ.png?v=1793126958",
+  "lauridsen-oh01-pinot":
+    "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/pino.jpg?v=1738782601",
 
   // Sablen.dk — ingen Partner-ads-feed; lokal banner + Shopify CDN
   sablen: "/affiliate/sablen/banner-110928.png",

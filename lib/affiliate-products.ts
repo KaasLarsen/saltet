@@ -167,6 +167,37 @@ export const DH_WINES_PRODUCTS = {
     "https://dhwines.dk/products/talo-negroamaro-2022-feudi-di-san-marzano",
   immortalisMonastrell:
     "https://dhwines.dk/products/immortalis-monastrell-old-vines-bullas-spanien-2021",
+  /** Rejer */
+  kleinConstantiaSb:
+    "https://dhwines.dk/products/klein-constantia-sauvignon-blanc-2023",
+  manzRiesling: "https://dhwines.dk/products/manz-mineralgestein-riesling-2024",
+  pesauGruner:
+    "https://dhwines.dk/products/pesau-gruner-veltliner-falkenstein-oko-2024",
+  /** Hummer */
+  patriceChablis: "https://dhwines.dk/products/christophe-patrice-chablis-2023",
+  latourMacon:
+    "https://dhwines.dk/products/louis-latour-macon-lugny-les-genievres-2024",
+  geilsGrauburgunder:
+    "https://dhwines.dk/products/geils-grauer-burgunder-2023-trocken-weingut-geils-rheinhessen",
+  /** Rødspætte */
+  fontenilleBlanc:
+    "https://dhwines.dk/products/chateau-de-fontenille-entres-deux-mers-2023",
+  jabouletBlanc:
+    "https://dhwines.dk/products/parallele-45-blanc-2023-cotes-de-rhone-paul-jaboulet-oko",
+  kuentzPinotBlanc:
+    "https://dhwines.dk/products/kuentz-bas-pinot-blanc-la-4eme-tour-oko-alsace-2020",
+  /** Sild */
+  schaeferRiesling:
+    "https://dhwines.dk/products/riesling-trocken-oko-vdp-gutswein-karl-schaefer-pfalz-2023",
+  txakoli: "https://dhwines.dk/products/uno-bat-gara-arabako-txakolina-2021",
+  saintBris:
+    "https://dhwines.dk/products/saint-bris-sauvignon-blanc-domaine-jean-marc-brocard-2022",
+  /** Tun */
+  finlaysonPinot: "https://dhwines.dk/products/david-finlayson-pinot-noir-2024",
+  echeverriaPinot:
+    "https://dhwines.dk/products/vina-echeverria-pinot-noir-gran-reserva-casablanca-valley-2020",
+  recasPinot:
+    "https://dhwines.dk/products/cramele-recas-solevari-reserve-pinot-noir-2023",
 } as const;
 
 /** Winther Vin — kategorier via banner 76692. Flasken via produktfeed 76708. */
@@ -229,6 +260,11 @@ export const LAURIDSEN_VINE_PRODUCTS = {
   immortalisPriorat: "https://lauridsenvine.dk/products/immortalis-priorat",
   sendaLenadores:
     "https://lauridsenvine.dk/products/ayles-senda-de-lenadores",
+  wildPigSb: "https://lauridsenvine.dk/products/wild-pig-sauvignon-blanc",
+  wildPigChardonnay: "https://lauridsenvine.dk/products/wild-pig-chardonnay",
+  maconVillages: "https://lauridsenvine.dk/products/macon-villages",
+  giennois: "https://lauridsenvine.dk/products/coteaux-du-giennois-blanc",
+  oh01Pinot: "https://lauridsenvine.dk/products/oscar-haussmann-oh01-pinot-noir",
 } as const;
 
 /** Sablen.dk — champagnesabler (intet produktfeed endnu) */

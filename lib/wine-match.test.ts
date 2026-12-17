@@ -221,5 +221,12 @@ describe("vin-indhold", () => {
     assert.equal(matchWinePairing("oksekød")?.slug, "boef");
     assert.equal(matchWinePairing("gullasch")?.slug, "gullasch");
     assert.equal(matchWinePairing("chili con carne")?.slug, "chili");
+    assert.equal(matchWinePairing("rejer")?.slug, "rejer");
+    assert.equal(matchWinePairing("jomfruhummer")?.slug, "hummer");
+    assert.equal(matchWinePairing("rødspætte")?.slug, "roedspaette");
+    assert.equal(matchWinePairing("kryddersild")?.slug, "sild");
+    assert.equal(matchWinePairing("tunbøf")?.slug, "tun");
+    assert.equal(matchWinePairing("makrel")?.slug, "tun");
+    assert.equal(matchWinePairing("laks")?.slug, "laks");
   });
 });
