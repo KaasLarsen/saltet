@@ -102,6 +102,40 @@ export const DH_WINES_PRODUCTS = {
   valdecuevasVerdejo: "https://dhwines.dk/products/verdejo-valdecuevas-rueda-2023",
   anadignaSobreLias:
     "https://dhwines.dk/products/bodegas-anadigna-sobre-lias-albarino-2023",
+  /** Stegt flæsk — syre til persillesovs */
+  softSouthPinot:
+    "https://dhwines.dk/products/the-soft-south-silky-crush-pinot-noir-2025",
+  geilsSpatburgunder:
+    "https://dhwines.dk/products/weingut-geils-spatburgunder-2023-trocken-rheinhessen",
+  milleGrignolino:
+    "https://dhwines.dk/products/mille-vite-piemonte-grignolino-doc-2021",
+  /** Frikadeller */
+  barberisBarbera:
+    "https://dhwines.dk/products/barberis-barbera-d-asti-docg-2020",
+  neilEllisCinsault:
+    "https://dhwines.dk/products/cinsault-short-left-neil-ellis-2021",
+  puppuNerello:
+    "https://dhwines.dk/products/puppu-nerello-mascalese-bio-terre-siciliane-igp-cantina-orsogna-2024",
+  /** Medister */
+  beyerskloofPinotage:
+    "https://dhwines.dk/products/beyerskloof-pinotage-2024",
+  sudNegroamaro:
+    "https://dhwines.dk/products/negroamaro-sud-igp-salento-san-marzano-vini-2023",
+  cellierCdr:
+    "https://dhwines.dk/products/cellier-des-princes-cotes-du-rhone-grande-reserve-2024",
+  /** Forloren hare */
+  hautBlanvillePinot:
+    "https://dhwines.dk/products/haut-blanville-grande-reserve-pinot-noir-2021",
+  sugarMillPinot:
+    "https://dhwines.dk/products/sugar-mill-pinot-noir-wilson-vineyard-clarksburg-scout-2023",
+  vengoreBarbera:
+    "https://dhwines.dk/products/cascina-vengore-campolungo-barbera-d-asti-2023",
+  /** Svinekoteletter — æble og løg */
+  geilsRiesling:
+    "https://dhwines.dk/products/geils-riesling-2025-trocken-weingut-geils-rheinhessen",
+  doceLunas:
+    "https://dhwines.dk/products/el-grillo-y-la-luna-12-lunas-tinto-2020",
+  atalayaLaya: "https://dhwines.dk/products/atalaya-laya-2023",
 } as const;
 
 /** Winther Vin — kategorier via banner 76692. Flasken via produktfeed 76708. */
@@ -130,6 +164,8 @@ export const JOHNSEN_WINE_PRODUCTS = {
     "https://www.johnsenwine.dk/produkt/jadot-beaujolais-village-combe-aux-jacques/",
   chablisDelaroche:
     "https://www.johnsenwine.dk/produkt/chablis-anne-delaroche-2025/",
+  esterhazyPinot:
+    "https://www.johnsenwine.dk/produkt/esterhazy-pinot-noir-2022-burgenland/",
 } as const;
 
 /** Buus Vine — feed 118149/4450 */
@@ -139,6 +175,9 @@ export const BUUS_VINE_PRODUCTS = {
   corsiniDolcetto: "https://buusvine.dk/vare/dolcetto-dalba-doc-corsini/",
   corsiniNebbiolo:
     "https://buusvine.dk/vare/ruggeri-corsini-langhe-nebbiolo-2020/",
+  maconMancey:
+    "https://buusvine.dk/vare/les-vignerons-de-mancey-macon-mancey-rouge-2022/",
+  sopraBarbera: "https://buusvine.dk/vare/sopra-berruti-barbera-dasti-docg",
 } as const;
 
 /** Lauridsen Vine — feed 116085/4230 */
@@ -147,6 +186,9 @@ export const LAURIDSEN_VINE_PRODUCTS = {
     "https://lauridsenvine.dk/products/mommessin-bourgogne-pinot-noir?variant=62847893995869",
   muscadet:
     "https://lauridsenvine.dk/products/muscadet-cotes-de-grandlieu-sur-lie",
+  samorens:
+    "https://lauridsenvine.dk/products/ferraton-pere-fils-cotes-du-rhone-rouge-samorens",
+  saintAmour: "https://lauridsenvine.dk/products/saint-amour",
 } as const;
 
 /** Sablen.dk — champagnesabler (intet produktfeed endnu) */

@@ -2161,6 +2161,257 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
     ctaLabel: "Køb zinfandel",
     variant: "wine",
   },
+  "dh-soft-south-pinot": {
+    id: "dh-soft-south-pinot",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.softSouthPinot
+    ),
+    label: "The Soft South Silky Crush Pinot Noir 2025",
+    merchant: "DH Wines",
+    description:
+      "Let pinot til stegt flæsk og persillesovs. Syre, ikke fad. Ca. 119 kr.",
+    ctaLabel: "Køb pinot til flæsket",
+    variant: "wine",
+  },
+  "dh-geils-spatburgunder": {
+    id: "dh-geils-spatburgunder",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.geilsSpatburgunder
+    ),
+    label: "Geils Spätburgunder 2023",
+    merchant: "DH Wines",
+    description:
+      "Tør tysk pinot med syre til persille og kartofler. Ca. 149 kr.",
+    ctaLabel: "Køb spätburgunder",
+    variant: "wine",
+  },
+  "dh-mille-grignolino": {
+    id: "dh-mille-grignolino",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.milleGrignolino
+    ),
+    label: "Mille Vite Grignolino 2021",
+    merchant: "DH Wines",
+    description:
+      "Bleg piemonteser med høj syre. Skærer fløden i persillesovsen. Ca. 159 kr.",
+    ctaLabel: "Køb grignolino",
+    variant: "wine",
+  },
+  "dh-barberis-barbera": {
+    id: "dh-barberis-barbera",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.barberisBarbera
+    ),
+    label: "Barberis Barbera d'Asti 2020",
+    merchant: "DH Wines",
+    description:
+      "Kirsebær og syre til frikadeller og brun sovs. Ca. 149 kr.",
+    ctaLabel: "Køb barbera",
+    variant: "wine",
+  },
+  "dh-neil-ellis-cinsault": {
+    id: "dh-neil-ellis-cinsault",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.neilEllisCinsault
+    ),
+    label: "Neil Ellis Cinsault Short Left 2021",
+    merchant: "DH Wines",
+    description:
+      "Saftig cinsault med lav tannin til løg og brun sovs. Ca. 129 kr.",
+    ctaLabel: "Køb cinsault",
+    variant: "wine",
+  },
+  "dh-puppu-nerello": {
+    id: "dh-puppu-nerello",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.puppuNerello
+    ),
+    label: "Puppu Nerello Mascalese 2024",
+    merchant: "DH Wines",
+    description:
+      "Siciliansk nerello, let og syrlig, til frikadeller uden at fylde som en cabernet. Ca. 149 kr.",
+    ctaLabel: "Køb nerello",
+    variant: "wine",
+  },
+  "dh-beyerskloof-pinotage": {
+    id: "dh-beyerskloof-pinotage",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.beyerskloofPinotage
+    ),
+    label: "Beyerskloof Pinotage 2024",
+    merchant: "DH Wines",
+    description:
+      "Peber og mørk frugt til medisterens fedt og allehånde. Ca. 149 kr.",
+    ctaLabel: "Køb pinotage",
+    variant: "wine",
+  },
+  "dh-sud-negroamaro": {
+    id: "dh-sud-negroamaro",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.sudNegroamaro
+    ),
+    label: "Negroamaro Sud 2023",
+    merchant: "DH Wines",
+    description:
+      "Saftig negroamaro fra Salento. Krop til pølsefedt, stadig blød tannin. Ca. 149 kr.",
+    ctaLabel: "Køb negroamaro",
+    variant: "wine",
+  },
+  "dh-cellier-cdr": {
+    id: "dh-cellier-cdr",
+    href: partnerAdsProductUrl(DH_WINES_BANNER_ID, DH_WINES_PRODUCTS.cellierCdr),
+    label: "Cellier des Princes Côtes du Rhône 2024",
+    merchant: "DH Wines",
+    description:
+      "Côtes-du-Rhône med peber til medister. En anden flaske end Jaboulet. Ca. 129 kr.",
+    ctaLabel: "Køb Côtes-du-Rhône",
+    variant: "wine",
+  },
+  "dh-haut-blanville-pinot": {
+    id: "dh-haut-blanville-pinot",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.hautBlanvillePinot
+    ),
+    label: "Haut-Blanville Pinot Noir 2023",
+    merchant: "DH Wines",
+    description:
+      "Pinot med kirsebær til forloren hare og flødesovs. Ca. 149 kr.",
+    ctaLabel: "Køb pinot til haren",
+    variant: "wine",
+  },
+  "dh-sugar-mill-pinot": {
+    id: "dh-sugar-mill-pinot",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.sugarMillPinot
+    ),
+    label: "Sugar Mill Pinot Noir 2023",
+    merchant: "DH Wines",
+    description:
+      "Californisk pinot, rød frugt og lav tannin, til bacon og fløde. Ca. 149 kr.",
+    ctaLabel: "Køb Sugar Mill",
+    variant: "wine",
+  },
+  "dh-vengore-barbera": {
+    id: "dh-vengore-barbera",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.vengoreBarbera
+    ),
+    label: "Cascina Vengore Barbera d'Asti 2023",
+    merchant: "DH Wines",
+    description:
+      "Barbera med syre til fars og fløde. En anden flaske end Barberis. Ca. 149 kr.",
+    ctaLabel: "Køb barbera",
+    variant: "wine",
+  },
+  "dh-geils-riesling": {
+    id: "dh-geils-riesling",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.geilsRiesling
+    ),
+    label: "Geils Riesling Trocken 2025",
+    merchant: "DH Wines",
+    description:
+      "Tør riesling til svinekoteletter med æble og løg. Ca. 149 kr.",
+    ctaLabel: "Køb riesling",
+    variant: "wine",
+  },
+  "dh-doce-lunas": {
+    id: "dh-doce-lunas",
+    href: partnerAdsProductUrl(DH_WINES_BANNER_ID, DH_WINES_PRODUCTS.doceLunas),
+    label: "12 Lunas Tinto 2020",
+    merchant: "DH Wines",
+    description:
+      "Saftig garnacha fra Somontano. Let nok til kotelet, frugt nok til stegeskorpe. Ca. 129 kr.",
+    ctaLabel: "Køb 12 Lunas",
+    variant: "wine",
+  },
+  "dh-atalaya-laya": {
+    id: "dh-atalaya-laya",
+    href: partnerAdsProductUrl(
+      DH_WINES_BANNER_ID,
+      DH_WINES_PRODUCTS.atalayaLaya
+    ),
+    label: "Atalaya Laya 2023",
+    merchant: "DH Wines",
+    description:
+      "Garnacha og monastrell, blød og saftig, til kotelet med løg. Ca. 119 kr.",
+    ctaLabel: "Køb Laya",
+    variant: "wine",
+  },
+  "buus-macon-mancey": {
+    id: "buus-macon-mancey",
+    href: partnerAdsProductUrl(BUUS_VINE_BANNER_ID, BUUS_VINE_PRODUCTS.maconMancey),
+    label: "Mâcon-Mancey Rouge 2022",
+    merchant: "Buus Vine",
+    description:
+      "Gamay fra Mâcon til stegt flæsk. En anden shop end DH. Ca. 149 kr.",
+    ctaLabel: "Køb gamay",
+    variant: "wine",
+  },
+  "buus-sopra-barbera": {
+    id: "buus-sopra-barbera",
+    href: partnerAdsProductUrl(
+      BUUS_VINE_BANNER_ID,
+      BUUS_VINE_PRODUCTS.sopraBarbera
+    ),
+    label: "Sopra Berruti Barbera d'Asti 2019",
+    merchant: "Buus Vine",
+    description:
+      "Barbera til frikadeller fra Buus. En anden flaske end Barberis. Ca. 200 kr.",
+    ctaLabel: "Køb barbera",
+    variant: "wine",
+  },
+  "lauridsen-samorens": {
+    id: "lauridsen-samorens",
+    href: partnerAdsProductUrl(
+      LAURIDSEN_VINE_BANNER_ID,
+      LAURIDSEN_VINE_PRODUCTS.samorens
+    ),
+    label: "Ferraton Samorëns Côtes du Rhône",
+    merchant: "Lauridsen Vine",
+    description:
+      "Côtes-du-Rhône til medister. En anden flaske end Cellier des Princes. Ca. 139 kr.",
+    ctaLabel: "Køb Samorëns",
+    variant: "wine",
+  },
+  "johnsen-esterhazy-pinot": {
+    id: "johnsen-esterhazy-pinot",
+    href: partnerAdsProductUrl(
+      JOHNSEN_WINE_BANNER_ID,
+      JOHNSEN_WINE_PRODUCTS.esterhazyPinot
+    ),
+    label: "Esterházy Pinot Noir 2023",
+    merchant: "Johnsen Wine",
+    description:
+      "Pinot fra Burgenland til forloren hare. En anden shop end DH. Fra ca. 125 kr.",
+    ctaLabel: "Køb pinot",
+    variant: "wine",
+  },
+  "lauridsen-saint-amour": {
+    id: "lauridsen-saint-amour",
+    href: partnerAdsProductUrl(
+      LAURIDSEN_VINE_BANNER_ID,
+      LAURIDSEN_VINE_PRODUCTS.saintAmour
+    ),
+    label: "Saint-Amour",
+    merchant: "Lauridsen Vine",
+    description:
+      "Gamay fra Beaujolais til svinekoteletter. Lettere end flæskestegens Rioja. Ca. 225 kr.",
+    ctaLabel: "Køb Saint-Amour",
+    variant: "wine",
+  },
   sablen: {
     id: "sablen",
     href: partnerAdsProductUrl(SABLEN_BANNER_ID, SABLEN_PRODUCTS.shop),

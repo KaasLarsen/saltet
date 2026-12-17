@@ -207,5 +207,13 @@ describe("vin-indhold", () => {
     assert.equal(matchWinePairing("culotte"), null);
     assert.equal(matchWinePairing("kalveculotte"), null);
     assert.equal(matchWinePairing("steg"), null);
+    assert.equal(matchWinePairing("stegt flæsk")?.slug, "stegt-flaesk");
+    assert.equal(matchWinePairing("flæsk")?.slug, "flaeskesteg");
+    assert.equal(matchWinePairing("frikadeller")?.slug, "frikadeller");
+    assert.equal(matchWinePairing("medister")?.slug, "medister");
+    assert.equal(matchWinePairing("forloren hare")?.slug, "forloren-hare");
+    assert.equal(matchWinePairing("svinekoteletter")?.slug, "svinekoteletter");
+    assert.equal(matchWinePairing("koteletter")?.slug, "svinekoteletter");
+    assert.equal(matchWinePairing("lammekoteletter")?.slug, "lam");
   });
 });

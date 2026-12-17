@@ -15,6 +15,14 @@ export const WINE_NAV = [
   { slug: "pizza", name: "Vin til pizza" },
   { slug: "pasta", name: "Vin til pasta" },
   { slug: "nytaar", name: "Bobler til nytår" },
+  { slug: "stegt-flaesk", name: "Vin til stegt flæsk" },
+  { slug: "frikadeller", name: "Vin til frikadeller" },
+  { slug: "medister", name: "Vin til medister" },
+  { slug: "forloren-hare", name: "Vin til forloren hare" },
+  { slug: "svinekoteletter", name: "Vin til svinekoteletter" },
 ] as const;
+
+/** Headeren viser kun de første 14. Resten ligger på /vin. */
+export const WINE_NAV_HEADER_COUNT = 14;
 
 export type WineNavSlug = (typeof WINE_NAV)[number]["slug"];

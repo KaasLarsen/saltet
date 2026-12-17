@@ -172,6 +172,46 @@ export const AFFILIATE_FEED_IMAGES: Record<string, string> = {
     "https://winthervin.dk/wp-content/uploads/2023/05/Design-uden-navn-4.png",
   "winther-hillside-zinfandel":
     "https://winthervin.dk/wp-content/uploads/2020/02/hillside_blacklabel_zinfandel_winthervin-1.png",
+  "dh-soft-south-pinot":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/soft-south-silky-crush-pinot-noir.png?v=1795091736",
+  "dh-geils-spatburgunder":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/weingut-geils-spatburgunder-2022-trocken-rheinhessen-496850.jpg?v=1747774637",
+  "dh-mille-grignolino":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/products/mille-vite-piemonte-grignolino-doc-2021-345951.jpg?v=1779432659",
+  "dh-barberis-barbera":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Barberis-Barbera-d_Asti-DOCG-2020.jpg?v=1772128589",
+  "dh-neil-ellis-cinsault":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/cinsault-short-left-neil-ellis-2021-746269.jpg?v=1779432965",
+  "dh-puppu-nerello":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Puppu-2024.jpg?v=1775665969",
+  "dh-beyerskloof-pinotage":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Beyerskloof-Pinotage-2024.jpg?v=1758097847",
+  "dh-sud-negroamaro":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/SUD-Negroamaro.jpg?v=1781773309",
+  "dh-cellier-cdr":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/cellier-des-princes-red-main.png?v=1796394498",
+  "dh-haut-blanville-pinot":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/products/haut-blanville-grande-reserve-pinot-noir-2021-142658.jpg?v=1779432216",
+  "dh-sugar-mill-pinot":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/sugar-mill-pinot-noir-wilson-vineyard-clarksburg-scout-2023-281518.jpg?v=1779433186",
+  "dh-vengore-barbera":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Campolungo.jpg?v=1793801305",
+  "dh-geils-riesling":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/geils-riesling-2023-trocken-weingut-geils-rheinhessen-171596.jpg?v=1747774636",
+  "dh-doce-lunas":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/el-grillo-y-la-luna-12-lunas-tinto-2020-635512.jpg?v=1779434044",
+  "dh-atalaya-laya":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Atalaya-Laya-2023.jpg?v=1772612350",
+  "buus-macon-mancey":
+    "https://buusvine.dk/wp-content/uploads/2026/09/les-vignerons-de-mancey-m-con-mancey-rouge-2022-10712.jpg",
+  "buus-sopra-barbera":
+    "https://buusvine.dk/wp-content/uploads/2026/09/sopra-berruti-barbera-d-asti-docg-2019-7114.png",
+  "lauridsen-samorens":
+    "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/coterhone.webp?v=1765395358",
+  "johnsen-esterhazy-pinot":
+    "https://www-static.johnsenwine.dk/wp-content/uploads/2026/06/pn.jpg?media=1796987199",
+  "lauridsen-saint-amour":
+    "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/J3L76s3SEETFTgZdKqSoLP.jpg?v=1793126978",
 
   // Sablen.dk — ingen Partner-ads-feed; lokal banner + Shopify CDN
   sablen: "/affiliate/sablen/banner-110928.png",

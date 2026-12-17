@@ -27,7 +27,9 @@ function termScore(query: string, needle: string): number {
 
   if (q === n || qCollapsed === nCollapsed) return 300 + n.length;
   if (hasWord(q, n) || hasWord(qCollapsed, nCollapsed)) return 200 + n.length;
-  if (q.length >= 4 && (n.startsWith(q) || nCollapsed.startsWith(qCollapsed))) {
+  // Fem tegn, så «steg» ikke rammer «stegt flæsk». «flæsk» er længere og
+  // må stadig være præfiks af «flæskesteg».
+  if (q.length >= 5 && (n.startsWith(q) || nCollapsed.startsWith(qCollapsed))) {
     return 180;
   }
   if (q.length >= 4 && (n.includes(q) || nCollapsed.includes(qCollapsed))) {
