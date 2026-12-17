@@ -242,6 +242,13 @@ describe("vin-indhold", () => {
     assert.equal(matchWinePairing("risotto")?.slug, "risotto");
     assert.equal(matchWinePairing("pasta carbonara")?.slug, "carbonara");
     assert.equal(matchWinePairing("bolognese")?.slug, "pasta");
+    assert.equal(matchWinePairing("ostebord")?.slug, "ost");
+    assert.equal(matchWinePairing("blåskimmel")?.slug, "ost");
+    assert.equal(matchWinePairing("tapas")?.slug, "tapas");
+    assert.equal(matchWinePairing("hvide asparges")?.slug, "asparges");
+    assert.equal(matchWinePairing("kantareller")?.slug, "svampe");
+    assert.equal(matchWinePairing("svamperisotto")?.slug, "risotto");
+    assert.equal(matchWinePairing("paella")?.slug, "paella");
     assert.equal(matchWinePairing("laks")?.slug, "laks");
   });
 });

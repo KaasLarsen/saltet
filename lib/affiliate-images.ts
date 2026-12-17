@@ -372,6 +372,46 @@ export const AFFILIATE_FEED_IMAGES: Record<string, string> = {
     "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/7Y5XCku7w7sWyAMYfWq3pd.jpg?v=1793126967",
   "lauridsen-morgon":
     "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/6PrKkaUiwnjBD6UAo8sqxJ.jpg?v=1793126966",
+  "dh-salceda":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Vina-Salceda-Ceianza.jpg?v=1755360233",
+  "dh-funkstille":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Funkstill.jpg?v=1783518097",
+  "dh-jurtschitsch":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Gruner-Veltliner-1-ltr.jpg?v=1778084623",
+  "dh-muga-blanco":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/muga-blanco-rioja-2023-729255.jpg?v=1779433888",
+  "dh-barbuntin":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/products/quinta-de-couselo-barbuntin-albarino-2021-415606.jpg?v=1779432482",
+  "dh-el-abuelo":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/el-abuelo-reserva-2019-742602.jpg?v=1779433175",
+  "dh-neil-ellis-wc":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/products/neil-ellis-west-coast-sauvignon-blanc-2024-108907.jpg?v=1779432449",
+  "dh-moonboy":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/moonboy-chardonnay-eco-2022-755241.jpg?v=1779432964",
+  "dh-arneis":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Sandrome-Terre-Alfieri.jpg?v=1793796678",
+  "dh-scout-nebbiolo":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Scout-Nebbiolo.jpg?v=1765899337",
+  "dh-rieger-bdn":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Rieger-Pinot-Noir.jpg?v=1753797000",
+  "dh-vriesenhof":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/vriesenhof-pinotage-2017-937809.jpg?v=1779433183",
+  "dh-fudre":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/bodegas-anadigna-fudre-albarino-2021-796923.jpg?v=1779434055",
+  "dh-duas-quintas":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/RP-Douro-2023.jpg?v=1762877724",
+  "dh-cellier-blanc":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/cellier-des-princes-white-main.png?v=1796394498",
+  "johnsen-ondarre":
+    "https://www-static.johnsenwine.dk/wp-content/uploads/2026/07/ogran.jpg?media=1796987199",
+  "johnsen-cinco-islas":
+    "https://www-static.johnsenwine.dk/wp-content/uploads/2026/01/58371124-1.jpeg?media=1796987199",
+  "johnsen-delaunay-pinot":
+    "https://www-static.johnsenwine.dk/wp-content/uploads/2025/12/0360661-0x5f-delaunay-0x5f-pinot-0x5f-noir-0x5f-septembre-1713206213384.jpeg?media=1796987199",
+  "lauridsen-camparnaud":
+    "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/camparnaud_provence_prestige_1.webp?v=1764343882",
+  "lauridsen-immortalis-albarino":
+    "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/3064936-2022.w1200.webp?v=1693494754",
 
   // Sablen.dk — ingen Partner-ads-feed; lokal banner + Shopify CDN
   sablen: "/affiliate/sablen/banner-110928.png",

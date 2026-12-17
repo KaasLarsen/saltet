@@ -257,6 +257,35 @@ export const DH_WINES_PRODUCTS = {
   coussan: "https://dhwines.dk/products/coussan-le-jardin-rouge-2020",
   cettoNebbiolo:
     "https://dhwines.dk/products/l-a-cetto-nebbiolo-private-reserve-2019",
+  /** Ost */
+  salceda: "https://dhwines.dk/products/vina-salceda-crianza-2021-rioja",
+  funkstille: "https://dhwines.dk/products/funkstille-gruner-veltliner-2025",
+  jurtschitsch:
+    "https://dhwines.dk/products/gruner-veltliner-landwein-oko-jurtschitsch-sonnhof-kamptal",
+  /** Tapas */
+  mugaBlanco: "https://dhwines.dk/products/muga-blanco-rioja-2024",
+  barbuntin:
+    "https://dhwines.dk/products/quinta-de-couselo-barbuntin-albarino-2021",
+  elAbuelo: "https://dhwines.dk/products/el-abuelo-reserva-2021",
+  /** Asparges */
+  neilEllisWestCoast:
+    "https://dhwines.dk/products/neil-ellis-west-coast-sauvignon-blanc-2024",
+  moonboy: "https://dhwines.dk/products/moonboy-chardonnay-eco-2022",
+  arneis:
+    "https://dhwines.dk/products/cascina-vengore-sanrome-terre-alfieri-arneis-2023",
+  /** Svampe */
+  scoutNebbiolo:
+    "https://dhwines.dk/products/langhe-nebbiolo-doc-scout-by-paola-piemonte-2024",
+  riegerBdn:
+    "https://dhwines.dk/products/weingut-rieger-pinot-noir-blanc-de-noirs-bio-baden-2022",
+  vriesenhof: "https://dhwines.dk/products/vriesenhof-pinotage-2017",
+  /** Paella */
+  fudreAlbarino:
+    "https://dhwines.dk/products/bodegas-anadigna-fudre-albarino-2023",
+  duasQuintas:
+    "https://dhwines.dk/products/duas-quintas-white-douro-ramos-pinto-2023",
+  cellierBlanc:
+    "https://dhwines.dk/products/cellier-des-princes-cotes-du-rhone-blanc-selection-2025",
 } as const;
 
 /** Winther Vin — kategorier via banner 76692. Flasken via produktfeed 76708. */
@@ -295,6 +324,12 @@ export const JOHNSEN_WINE_PRODUCTS = {
   drLoosen: "https://www.johnsenwine.dk/produkt/2024-riesling-l-dr-loosen/",
   deloachPinot:
     "https://www.johnsenwine.dk/produkt/2024-pinot-noir-california-deloach/",
+  ondarre:
+    "https://www.johnsenwine.dk/produkt/2019-rioja-gran-reserva-bodegas-ondarre/",
+  cincoIslas:
+    "https://www.johnsenwine.dk/produkt/2024-cinco-islas-albarino-rias-baixas-bodegas-chaves/",
+  delaunayPinot:
+    "https://www.johnsenwine.dk/produkt/2022-bourgogne-pinot-noir-septembre-edouard-delaunay/",
 } as const;
 
 /** Buus Vine — feed 118149/4450 */
@@ -339,6 +374,10 @@ export const LAURIDSEN_VINE_PRODUCTS = {
     "https://lauridsenvine.dk/products/american-wings-chardonnay-2023",
   moulinAVent: "https://lauridsenvine.dk/products/moulin-a-vent",
   morgon: "https://lauridsenvine.dk/products/morgon-cote-du-py",
+  camparnaud:
+    "https://lauridsenvine.dk/products/camparnaud-prestige-provence-rose-2022",
+  immortalisAlbarino:
+    "https://lauridsenvine.dk/products/immortalis-albarino-2021",
 } as const;
 
 /** Sablen.dk — champagnesabler (intet produktfeed endnu) */
