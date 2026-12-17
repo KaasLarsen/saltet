@@ -292,6 +292,46 @@ export const AFFILIATE_FEED_IMAGES: Record<string, string> = {
     "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/HBbYtv6tpqG8AjTKoXgzbQ.png?v=1793126958",
   "lauridsen-oh01-pinot":
     "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/pino.jpg?v=1738782601",
+  "dh-beck-gewurz":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/hubert-beck-gewurztraminer-main-uden-aargang.png?v=1796913732",
+  "dh-simonsig-gewurz":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/simonsig-gewurtztraminer-2022-stellenbosch-591119.jpg?v=1779433045",
+  "dh-kendall-riesling":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/kendall-jackson-riesling-2022-vintners-reserve-914126.jpg?v=1779433695",
+  "dh-sofia-giro":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/sofia-canizares-giro-uden-aargang.png?v=1795039268",
+  "dh-trenza-monastrell":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/trenza-la-nymphina-monastrell-2020-490160.jpg?v=1779432666",
+  "dh-secateurs":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/products/badenhorst-secateurs-red-blend-2018-615198.jpg?v=1779431841",
+  "dh-kaltern-sb":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Kaltern-Sauvignon.jpg?v=1784296658",
+  "dh-kaltern-riesling":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Kaltern-Riesling.jpg?v=1784296245",
+  "dh-latour-aligote":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/louis-latour-bourgogne-aligote-2022-863993.jpg?v=1779433398",
+  "dh-soave":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/ilatium-morini-le-calle-soave-2023-332595.jpg?v=1779434286",
+  "dh-nobu-pecorino":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/nobu-1830-pecorino-2023-931406.jpg?v=1779434017",
+  "dh-passi-reali":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/products/passione-natura-passi-reali-oko-rosso-2022-436625.jpg?v=1779432461",
+  "dh-beck-pinot-gris":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/Hubert-Beck-Pinot-Gris-2022.jpg?v=1772211218",
+  "dh-mille-chardonnay":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/mille-vite-piemonte-chardonnay-doc-2022-555126.jpg?v=1751019296",
+  "dh-nielsen-bianco":
+    "https://cdn.shopify.com/s/files/1/0816/5435/0170/files/5-Monferrato.jpg?v=1789483329",
+  "johnsen-k-white":
+    "https://www-static.johnsenwine.dk/wp-content/uploads/2026/12/k-white-kellerei-kaltern-alto-adige-v2.jpg?media=1796987199",
+  "lauridsen-bourgogne-chardonnay":
+    "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/pDArHQKj9o3AQLrPmUsxci.png?v=1793126980",
+  "lauridsen-bardolino-rose":
+    "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/BardolinoChiarettoDOCClassico.jpg?v=1682688501",
+  "lauridsen-filebasse":
+    "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/fyWsbnRZKCfpMvozDdXzsb.jpg?v=1793126988",
+  "lauridsen-american-wings":
+    "https://cdn.shopify.com/s/files/1/0712/8101/7152/files/americanwing.webp?v=1769773232",
 
   // Sablen.dk — ingen Partner-ads-feed; lokal banner + Shopify CDN
   sablen: "/affiliate/sablen/banner-110928.png",

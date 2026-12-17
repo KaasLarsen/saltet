@@ -198,6 +198,35 @@ export const DH_WINES_PRODUCTS = {
     "https://dhwines.dk/products/vina-echeverria-pinot-noir-gran-reserva-casablanca-valley-2020",
   recasPinot:
     "https://dhwines.dk/products/cramele-recas-solevari-reserve-pinot-noir-2023",
+  /** Karry */
+  beckGewurz:
+    "https://dhwines.dk/products/gewurztraminer-alsace-hubert-beck-2022",
+  simonsigGewurz:
+    "https://dhwines.dk/products/simonsig-gewurtztraminer-2025-stellenbosch",
+  kendallRiesling:
+    "https://dhwines.dk/products/kendall-jackson-riesling-2022-vintners-reserve",
+  /** Tacos */
+  sofiaGiro: "https://dhwines.dk/products/sofia-canizares-tinto-giro-2025",
+  trenzaMonastrell: "https://dhwines.dk/products/trenza-la-nymphina-monastrell-2020",
+  secateurs: "https://dhwines.dk/products/badenhorst-secateurs-red-blend-2018",
+  /** Sushi */
+  kalternSb:
+    "https://dhwines.dk/products/sauvignon-blanc-alto-adige-doc-cantina-kaltern-2025",
+  kalternRiesling:
+    "https://dhwines.dk/products/riesling-alto-adige-doc-cantina-kaltern-2025",
+  latourAligote:
+    "https://dhwines.dk/products/louis-latour-bourgogne-aligote-2022",
+  /** Risotto */
+  soave: "https://dhwines.dk/products/ilatium-morini-le-calle-soave-2023",
+  nobuPecorino: "https://dhwines.dk/products/nobu-1830-pecorino-2023",
+  passiReali:
+    "https://dhwines.dk/products/passione-natura-passi-reali-oko-rosso-2022",
+  /** Carbonara */
+  beckPinotGris: "https://dhwines.dk/products/pinot-gris-alsace-hubert-beck-2020",
+  milleChardonnay:
+    "https://dhwines.dk/products/mille-vite-piemonte-chardonnay-doc-2023",
+  nielsenBianco:
+    "https://dhwines.dk/products/cascina-nielsen-5-la-cognata-monferrato-bianco-2024",
 } as const;
 
 /** Winther Vin — kategorier via banner 76692. Flasken via produktfeed 76708. */
@@ -230,6 +259,8 @@ export const JOHNSEN_WINE_PRODUCTS = {
     "https://www.johnsenwine.dk/produkt/esterhazy-pinot-noir-2022-burgenland/",
   chapoutierBelleruche:
     "https://www.johnsenwine.dk/produkt/cotes-du-rhone-belleruche-rouge-m-chapoutier/",
+  kWhite:
+    "https://www.johnsenwine.dk/produkt/k-white-2025-kellerei-kaltern-alto-adige/",
 } as const;
 
 /** Buus Vine — feed 118149/4450 */
@@ -265,6 +296,13 @@ export const LAURIDSEN_VINE_PRODUCTS = {
   maconVillages: "https://lauridsenvine.dk/products/macon-villages",
   giennois: "https://lauridsenvine.dk/products/coteaux-du-giennois-blanc",
   oh01Pinot: "https://lauridsenvine.dk/products/oscar-haussmann-oh01-pinot-noir",
+  bourgogneChardonnay:
+    "https://lauridsenvine.dk/products/bourgogne-chardonnay",
+  bardolinoRose:
+    "https://lauridsenvine.dk/products/bardolino-chiaretto-doc-classico-rose",
+  filebasse: "https://lauridsenvine.dk/products/filebasse-chardonnay",
+  americanWings:
+    "https://lauridsenvine.dk/products/american-wings-chardonnay-2023",
 } as const;
 
 /** Sablen.dk — champagnesabler (intet produktfeed endnu) */
