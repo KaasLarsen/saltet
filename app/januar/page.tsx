@@ -134,7 +134,7 @@ export default function JanuarPage() {
         </section>
       ) : null}
 
-      <div className="mx-auto mt-10 grid max-w-5xl gap-3 sm:grid-cols-3">
+      <div className="mx-auto mt-10 grid max-w-5xl gap-3 sm:grid-cols-2">
         {JANUARY_GUIDES.map((guide) => (
           <Link
             key={guide.href}

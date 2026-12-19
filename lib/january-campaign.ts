@@ -27,6 +27,8 @@ export const JANUARY_LANES: readonly JanuaryLane[] = [
     href: "/emner/keto",
     hrefLabel: "Hele keto-sporet",
     recipes: [
+      "pande/keto-kyllingelaar-citron-kaal",
+      "pande/spinataeg-ost-pande",
       "pande/hakket-oksekoed-spidskaal",
       "airfryer/keto-smash-burger-taco",
       "ovn/carnivore-aeggemuffins",
@@ -49,6 +51,8 @@ export const JANUARY_LANES: readonly JanuaryLane[] = [
     href: "/emner/protein",
     hrefLabel: "Hele protein-sporet",
     recipes: [
+      "palaeg/tun-hytteost-paalaeg",
+      "gryde/klar-kyllingesuppe-porre-spinat",
       "pande/sennepsdeller-stuvet-spidskaal",
       "gryde/linsesuppe-chorizo",
       "palaeg/protein-skinkesalat-hytteost",
@@ -71,6 +75,8 @@ export const JANUARY_LANES: readonly JanuaryLane[] = [
     href: "/guides/sunde-teknikker",
     hrefLabel: "Sunde teknikker",
     recipes: [
+      "ovn/fyldt-squash-okse-hytteost",
+      "airfryer/kylling-spidskaal-airfryer",
       "airfryer/hjemmelavede-kyllingenuggets",
       "airfryer/chili-lime-kyllingenuggets",
       "pizzaovn/blomkaalspizzabund-pizzaovn",
@@ -97,6 +103,11 @@ export const JANUARY_HOME_RECIPES: readonly string[] = [
 
 export const JANUARY_GUIDES = [
   {
+    href: "/guides/tab-dig-med-maethed",
+    title: "Tab dig med mæthed",
+    hint: "Protein, en stor tallerken grønt, færre tomme kalorier.",
+  },
+  {
     href: "/guides/januar-ugeplan",
     title: "Ugeplan",
     hint: "Syv dage, to spor. Morgen, frokost og aften uden app.",
@@ -121,13 +132,13 @@ export const JANUARY_WEEK: readonly {
 }[] = [
   {
     day: "Mandag",
-    keto: "pande/hakket-oksekoed-spidskaal",
+    keto: "pande/keto-kyllingelaar-citron-kaal",
     sund: "pande/sennepsdeller-stuvet-spidskaal",
   },
   {
     day: "Tirsdag",
     keto: "ovn/keto-lasagne-squash-flaeskesvaer",
-    sund: "gryde/linsesuppe-chorizo",
+    sund: "gryde/klar-kyllingesuppe-porre-spinat",
   },
   {
     day: "Onsdag",
@@ -137,7 +148,7 @@ export const JANUARY_WEEK: readonly {
   {
     day: "Torsdag",
     keto: "stobejern/carnivore-aeggekage-svinekaebe",
-    sund: "gryde/one-pot-quinoa-kylling-tomat",
+    sund: "ovn/fyldt-squash-okse-hytteost",
   },
   {
     day: "Fredag",

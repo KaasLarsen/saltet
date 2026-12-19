@@ -31,6 +31,7 @@ export const GUIDE_NAV = [
   { slug: "spraengning", name: "Sprængning" },
   { slug: "saltlage-beregner", name: "Saltlage-beregner" },
   { slug: "keto-flu-og-flagesalt", name: "Keto-flu & flagesalt" },
+  { slug: "tab-dig-med-maethed", name: "Tab dig med mæthed" },
   { slug: "januar-ugeplan", name: "Januar-ugeplan" },
   { slug: "januar-keto-start", name: "Keto i januar" },
   { slug: "sund-hverdag-januar", name: "Sund hverdag i januar" },
@@ -572,12 +573,26 @@ export const GUIDE_LINKS: {
     ],
   },
   {
+    slug: "tab-dig-med-maethed",
+    title: "Tab dig med mæthed — protein og en stor tallerken",
+    description:
+      "Protein først, halv tallerkenen er grønt, og det søde uden mæthed ryger. Ingen kalorietælling.",
+    recipes: [
+      "pande/keto-kyllingelaar-citron-kaal",
+      "pande/spinataeg-ost-pande",
+      "palaeg/tun-hytteost-paalaeg",
+      "gryde/klar-kyllingesuppe-porre-spinat",
+      "ovn/fyldt-squash-okse-hytteost",
+      "airfryer/kylling-spidskaal-airfryer",
+    ],
+  },
+  {
     slug: "januar-ugeplan",
     title: "Januar-ugeplan — syv dage, to spor",
     description:
       "Keto og sund hverdag mandag til søndag. Morgen, frokost og aften uden kalorietælling.",
     recipes: [
-      "pande/hakket-oksekoed-spidskaal",
+      "pande/keto-kyllingelaar-citron-kaal",
       "ovn/keto-lasagne-squash-flaeskesvaer",
       "airfryer/keto-smash-burger-taco",
       "stobejern/carnivore-aeggekage-svinekaebe",
@@ -585,9 +600,9 @@ export const GUIDE_LINKS: {
       "plancha/keto-boef-toersaltning-ribeye",
       "trykkoger/keto-bone-broth-marvben",
       "pande/sennepsdeller-stuvet-spidskaal",
-      "gryde/linsesuppe-chorizo",
+      "gryde/klar-kyllingesuppe-porre-spinat",
       "grill/kimchi-marineret-lakseside",
-      "gryde/one-pot-quinoa-kylling-tomat",
+      "ovn/fyldt-squash-okse-hytteost",
       "airfryer/chili-lime-kyllingenuggets",
       "grill/flanksteak-roedbede-kaal-salat",
       "pande/shakshuka-hytteost-creme",
