@@ -5,7 +5,7 @@ export const JANUARY_PATH = "/januar";
 export const JANUARY_HEADLINE = "Januar: keto og sunde opskrifter";
 
 export const JANUARY_DESCRIPTION =
-  "Keto, protein og lettere tallerkener fra det køkken Saltet allerede har — skorpe, salt og mæthed. Ikke en kur.";
+  "En uge med keto og sund hverdagsmad: bøf, spidskål, proats og supper. Skorpe og mæthed, ikke en kur.";
 
 export interface JanuaryLane {
   id: string;
@@ -27,6 +27,10 @@ export const JANUARY_LANES: readonly JanuaryLane[] = [
     href: "/emner/keto",
     hrefLabel: "Hele keto-sporet",
     recipes: [
+      "pande/hakket-oksekoed-spidskaal",
+      "airfryer/keto-smash-burger-taco",
+      "ovn/carnivore-aeggemuffins",
+      "airfryer/selleri-grovfritter-keto",
       "plancha/keto-boef-toersaltning-ribeye",
       "gryde/keto-blomkaalsmos-brunet-smoer",
       "ovn/keto-lasagne-squash-flaeskesvaer",
@@ -45,6 +49,10 @@ export const JANUARY_LANES: readonly JanuaryLane[] = [
     href: "/emner/protein",
     hrefLabel: "Hele protein-sporet",
     recipes: [
+      "pande/sennepsdeller-stuvet-spidskaal",
+      "gryde/linsesuppe-chorizo",
+      "palaeg/protein-skinkesalat-hytteost",
+      "gryde/groen-proats-spinat-skyr",
       "gryde/proats-protein-havregroed",
       "gryde/chiapudding-protein",
       "pande/proteinpandekager-hytteost",
@@ -89,6 +97,11 @@ export const JANUARY_HOME_RECIPES: readonly string[] = [
 
 export const JANUARY_GUIDES = [
   {
+    href: "/guides/januar-ugeplan",
+    title: "Ugeplan",
+    hint: "Syv dage, to spor. Morgen, frokost og aften uden app.",
+  },
+  {
     href: "/guides/januar-keto-start",
     title: "Keto i januar",
     hint: "Morgen, frokost og aften med det du allerede kan stege.",
@@ -99,6 +112,49 @@ export const JANUARY_GUIDES = [
     hint: "Mæthed uden brochure — grød, frokost og aftensmad.",
   },
 ] as const;
+
+/** Dagens hovedret. Morgen og frokost står i ugeplans-guiden. */
+export const JANUARY_WEEK: readonly {
+  day: string;
+  keto: string;
+  sund: string;
+}[] = [
+  {
+    day: "Mandag",
+    keto: "pande/hakket-oksekoed-spidskaal",
+    sund: "pande/sennepsdeller-stuvet-spidskaal",
+  },
+  {
+    day: "Tirsdag",
+    keto: "ovn/keto-lasagne-squash-flaeskesvaer",
+    sund: "gryde/linsesuppe-chorizo",
+  },
+  {
+    day: "Onsdag",
+    keto: "airfryer/keto-smash-burger-taco",
+    sund: "grill/kimchi-marineret-lakseside",
+  },
+  {
+    day: "Torsdag",
+    keto: "stobejern/carnivore-aeggekage-svinekaebe",
+    sund: "gryde/one-pot-quinoa-kylling-tomat",
+  },
+  {
+    day: "Fredag",
+    keto: "ovn/carnivore-taco",
+    sund: "airfryer/chili-lime-kyllingenuggets",
+  },
+  {
+    day: "Lørdag",
+    keto: "plancha/keto-boef-toersaltning-ribeye",
+    sund: "grill/flanksteak-roedbede-kaal-salat",
+  },
+  {
+    day: "Søndag",
+    keto: "trykkoger/keto-bone-broth-marvben",
+    sund: "pande/shakshuka-hytteost-creme",
+  },
+];
 
 export function pickRecipes<T>(
   refs: readonly string[],
