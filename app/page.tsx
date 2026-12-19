@@ -14,7 +14,14 @@ import { getAllGuides } from "@/lib/guides";
 import { barsetBanner, oaterBanner } from "@/lib/partners";
 import { getHighlightedHoliday } from "@/lib/holiday-nav";
 import { getHoliday, getHolidayRecipesForHome } from "@/lib/holidays";
-import { getFeaturedRecipes, toRecipeListItem } from "@/lib/recipes";
+import {
+  isJanuaryCampaignLive,
+  JANUARY_DESCRIPTION,
+  JANUARY_HOME_RECIPES,
+  pickRecipes,
+  showJanuaryTeaser,
+} from "@/lib/january-campaign";
+import { getFeaturedRecipes, getRecipe, toRecipeListItem } from "@/lib/recipes";
 import { getCurrentSeason } from "@/lib/season-nav";
 import { getSeason, getSeasonRecipesForHome } from "@/lib/seasons";
 
@@ -66,6 +73,16 @@ export default function HomePage() {
     activeHoliday?.slug === "jul"
       ? { href: "/hoejtider/nytaar", label: "Efter jul: Nytår" }
       : null;
+  const januaryTeaser = showJanuaryTeaser()
+    ? { href: "/januar", label: "Efter nytår: keto og sund mad" }
+    : null;
+  const januaryLive = isJanuaryCampaignLive();
+  const januaryRecipes = januaryLive
+    ? pickRecipes(JANUARY_HOME_RECIPES, (category, slug) => {
+        const recipe = getRecipe(category, slug);
+        return recipe ? toRecipeListItem(recipe) : undefined;
+      })
+    : [];
   const latestGuides = getAllGuides()
     .slice(0, 8)
     .map((guide) => ({
@@ -173,11 +190,46 @@ export default function HomePage() {
                   {nextHolidayTeaser.label}
                 </Link>
               ) : null}
+              {januaryTeaser ? (
+                <Link
+                  href={januaryTeaser.href}
+                  className="rounded-lg border-2 border-bone/25 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.14em] text-bone/55 transition-colors hover:border-herb hover:text-herb"
+                >
+                  {januaryTeaser.label}
+                </Link>
+              ) : null}
             </div>
           </div>
           <CardCarousel label={`${activeHoliday.name} opskrifter`}>
             {holidayRecipes.map((recipe) => (
               <CarouselSlide key={`holiday-${recipe.category}-${recipe.slug}`}>
+                <RecipeCard recipe={recipe} />
+              </CarouselSlide>
+            ))}
+          </CardCarousel>
+        </section>
+      ) : null}
+
+      {januaryLive && januaryRecipes.length > 0 ? (
+        <section className="mx-auto max-w-5xl px-5 py-16 md:px-8 md:py-20">
+          <div className="mb-10 flex flex-col items-center gap-3 text-center">
+            <p className="inline-flex rotate-[-1.5deg] rounded-lg border-2 border-iron bg-herb px-3 py-1 text-[11px] font-bold uppercase tracking-[0.16em] text-iron">
+              Januar · Nu
+            </p>
+            <h2 className="font-serif text-3xl uppercase tracking-wide text-bone md:text-4xl">
+              Keto og sund mad
+            </h2>
+            <p className="max-w-md text-sm text-bone/50">{JANUARY_DESCRIPTION}</p>
+            <Link
+              href="/januar"
+              className="rounded-lg border-2 border-wood/60 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.14em] text-wood transition-colors hover:bg-wood hover:text-bone"
+            >
+              Åbn januar
+            </Link>
+          </div>
+          <CardCarousel label="Januar opskrifter">
+            {januaryRecipes.map((recipe) => (
+              <CarouselSlide key={`januar-${recipe.category}-${recipe.slug}`}>
                 <RecipeCard recipe={recipe} />
               </CarouselSlide>
             ))}

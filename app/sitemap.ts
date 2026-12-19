@@ -29,6 +29,7 @@ import { absoluteUrl } from "@/lib/seo";
  * - Højtider: auto fra lib/holidays
  * - Sæsoner: auto fra lib/seasons
  * - Emner: auto fra lib/topics
+ * - Januar-kampagnen: fast side /januar i STATIC_ROUTES
  * - Råvareindeks: auto fra lib/ingredient-nav (kun råvarer med ≥2 opskrifter)
  * - Tags: auto fra opskrifters tags (kun tags med ≥2 opskrifter; højtids-/sæson-/emne-tags omdirigeres)
  * - Opskrifter: auto fra content/recipes/**\/*.mdx
@@ -48,6 +49,7 @@ const STATIC_ROUTES: {
   { path: "/hoejtider", changeFrequency: "weekly", priority: 0.85 },
   { path: "/saeson", changeFrequency: "weekly", priority: 0.85 },
   { path: "/emner", changeFrequency: "weekly", priority: 0.85 },
+  { path: "/januar", changeFrequency: "weekly", priority: 0.86 },
   { path: "/raavare-indeks", changeFrequency: "weekly", priority: 0.85 },
   { path: "/tags", changeFrequency: "weekly", priority: 0.7 },
   { path: "/om", changeFrequency: "monthly", priority: 0.5 },

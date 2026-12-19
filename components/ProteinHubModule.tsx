@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { AffiliateCta } from "@/components/AffiliateCta";
+import { JanuarCampaignLink } from "@/components/JanuarCampaignLink";
 import { getAffiliateOffer } from "@/lib/affiliate";
 
 const GUIDE_CARDS = [
@@ -45,6 +46,7 @@ export function ProteinHubModule({ className = "" }: ProteinHubModuleProps) {
         Her er vinklen funktionel madlavning og bageteknik: tekstur, mæthed og
         råvarer der faktisk virker i airfryer, ovn og på panden.
       </p>
+      <JanuarCampaignLink className="mt-4" />
 
       <div className="mt-8 grid gap-3 sm:grid-cols-3">
         {GUIDE_CARDS.map((card) => (

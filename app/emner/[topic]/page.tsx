@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CategoryFilters } from "@/components/CategoryFilters";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { JanuarCampaignLink } from "@/components/JanuarCampaignLink";
 import { KaffeHubModule } from "@/components/KaffeHubModule";
 import { ProteinHubModule } from "@/components/ProteinHubModule";
 import { buildTopicMetadata } from "@/lib/seo";
@@ -54,6 +55,9 @@ export default async function TopicPage({ params }: TopicPageProps) {
         {topic.description}
       </p>
 
+      {topic.slug === "keto" ? (
+        <JanuarCampaignLink className="mx-auto mt-6 max-w-xl" />
+      ) : null}
       {topic.slug === "protein" ? <ProteinHubModule /> : null}
       {topic.slug === "kaffe" ? <KaffeHubModule /> : null}
 

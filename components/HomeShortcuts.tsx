@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getHighlightedHoliday } from "@/lib/holiday-nav";
+import { isJanuaryCampaignLive } from "@/lib/january-campaign";
 import { getCurrentSeason } from "@/lib/season-nav";
 
 const BASE_SHORTCUTS = [
@@ -39,6 +40,15 @@ export function HomeShortcuts() {
             href: `/hoejtider/${activeHoliday.slug}`,
             label: activeHoliday.name,
             hint: HOLIDAY_HINTS[activeHoliday.slug] ?? "Højtidens mad",
+          },
+        ]
+      : []),
+    ...(isJanuaryCampaignLive()
+      ? [
+          {
+            href: "/januar",
+            label: "Januar",
+            hint: "Keto og sund hverdag",
           },
         ]
       : []),

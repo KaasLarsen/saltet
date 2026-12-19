@@ -31,6 +31,8 @@ export const GUIDE_NAV = [
   { slug: "spraengning", name: "Sprængning" },
   { slug: "saltlage-beregner", name: "Saltlage-beregner" },
   { slug: "keto-flu-og-flagesalt", name: "Keto-flu & flagesalt" },
+  { slug: "januar-keto-start", name: "Keto i januar" },
+  { slug: "sund-hverdag-januar", name: "Sund hverdag i januar" },
   { slug: "bedste-salte-elektrolyt-vand", name: "Salte til elektrolyt-vand" },
   { slug: "maillard-low-carb-groentsager", name: "Maillard på low-carb grønt" },
   {
@@ -566,6 +568,40 @@ export const GUIDE_LINKS: {
       "airfryer/bacon",
       "ovn/carnivore-taco",
       "dehydrator/pemmican",
+    ],
+  },
+  {
+    slug: "januar-keto-start",
+    title: "Keto i januar — start med det du allerede kan stege",
+    description:
+      "Ribeye, blomkålsmos, chaffle, knækbrød og bone broth. Salt og skorpe, plus keto-flu.",
+    recipes: [
+      "plancha/keto-boef-toersaltning-ribeye",
+      "gryde/keto-blomkaalsmos-brunet-smoer",
+      "ovn/keto-lasagne-squash-flaeskesvaer",
+      "ovn/keto-knaekbroed-kerner",
+      "stobejern/carnivore-chaffle",
+      "drikke/bulletproof-keto-kaffe",
+      "trykkoger/keto-bone-broth-marvben",
+      "airfryer/keto-madbrod",
+    ],
+  },
+  {
+    slug: "sund-hverdag-januar",
+    title: "Sund hverdag i januar — mæthed uden brochure",
+    description:
+      "Proats, chiapudding, hytteost og aftensmad med skorpe. Protein uden slankesprog.",
+    recipes: [
+      "gryde/proats-protein-havregroed",
+      "gryde/chiapudding-protein",
+      "pande/proteinpandekager-hytteost",
+      "ovn/grove-proteinboller-kerner-hytteost",
+      "grill/kimchi-marineret-lakseside",
+      "grill/flanksteak-roedbede-kaal-salat",
+      "pande/shakshuka-hytteost-creme",
+      "gryde/one-pot-quinoa-kylling-tomat",
+      "airfryer/chili-lime-kyllingenuggets",
+      "ovn/viral-hytteost-fladbroed",
     ],
   },
   {
