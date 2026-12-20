@@ -2,170 +2,172 @@
 
 export const JANUARY_PATH = "/januar";
 
-export const JANUARY_HEADLINE = "Januar: keto og sunde opskrifter";
+export const JANUARY_HEADLINE = "Januar: fire køkkener";
 
 export const JANUARY_DESCRIPTION =
-  "En uge med keto og sund hverdagsmad: bøf, spidskål, proats og supper. Skorpe og mæthed, ikke en kur.";
+  "Keto, højprotein, middelhav eller 16:8. Samme salt og mæthed. Vælg ét spor.";
 
-export interface JanuaryLane {
+export interface JanuaryTrack {
   id: string;
-  eyebrow: string;
   title: string;
   lede: string;
+  /** Guide-kortet. */
   href: string;
-  hrefLabel: string;
+  eyebrow: string;
+  /** Bredere katalog under opskriftsbanen, når det findes. */
+  laneHref: string;
+  laneHrefLabel: string;
   /** `kategori/slug` */
   recipes: readonly string[];
 }
 
-export const JANUARY_LANES: readonly JanuaryLane[] = [
+export const JANUARY_TRACKS: readonly JanuaryTrack[] = [
   {
     id: "keto",
-    eyebrow: "Low-carb",
     title: "Keto",
-    lede: "Fedt, salt og skorpe. Start med bøf, mos, brød og bouillon — uden at opfinde et nyt køkken.",
-    href: "/emner/keto",
-    hrefLabel: "Hele keto-sporet",
+    lede: "Fedt, salt og skorpe. Uden brød, ris og sukker. Start med bøf, mos og bouillon.",
+    href: "/guides/januar-keto-start",
+    eyebrow: "Low-carb",
+    laneHref: "/emner/keto",
+    laneHrefLabel: "Hele keto-sporet",
     recipes: [
       "pande/keto-kyllingelaar-citron-kaal",
-      "pande/spinataeg-ost-pande",
-      "pande/hakket-oksekoed-spidskaal",
       "airfryer/keto-smash-burger-taco",
-      "ovn/carnivore-aeggemuffins",
-      "airfryer/selleri-grovfritter-keto",
       "plancha/keto-boef-toersaltning-ribeye",
       "gryde/keto-blomkaalsmos-brunet-smoer",
       "ovn/keto-lasagne-squash-flaeskesvaer",
-      "ovn/keto-knaekbroed-kerner",
       "stobejern/carnivore-chaffle",
-      "drikke/bulletproof-keto-kaffe",
       "trykkoger/keto-bone-broth-marvben",
       "airfryer/keto-madbrod",
     ],
   },
   {
     id: "protein",
+    title: "Højprotein",
+    lede: "Protein først. Havre, hytteost og en stor tallerken grønt. Pulver er et redskab, ikke en brochure.",
+    href: "/guides/sund-hverdag-januar",
     eyebrow: "Mæthed",
-    title: "Protein i hverdagen",
-    lede: "Morgengrød, pandekager, boller og aftensmad der holder. Pulver og hytteost, ikke en shaker-brochure.",
-    href: "/emner/protein",
-    hrefLabel: "Hele protein-sporet",
+    laneHref: "/emner/protein",
+    laneHrefLabel: "Hele protein-sporet",
     recipes: [
-      "palaeg/tun-hytteost-paalaeg",
-      "gryde/klar-kyllingesuppe-porre-spinat",
       "pande/sennepsdeller-stuvet-spidskaal",
-      "gryde/linsesuppe-chorizo",
-      "palaeg/protein-skinkesalat-hytteost",
-      "gryde/groen-proats-spinat-skyr",
-      "gryde/proats-protein-havregroed",
-      "gryde/chiapudding-protein",
-      "pande/proteinpandekager-hytteost",
-      "ovn/grove-proteinboller-kerner-hytteost",
+      "gryde/klar-kyllingesuppe-porre-spinat",
       "grill/kimchi-marineret-lakseside",
+      "ovn/fyldt-squash-okse-hytteost",
+      "airfryer/chili-lime-kyllingenuggets",
       "grill/flanksteak-roedbede-kaal-salat",
       "pande/shakshuka-hytteost-creme",
-      "gryde/one-pot-quinoa-kylling-tomat",
+      "gryde/proats-protein-havregroed",
     ],
   },
   {
-    id: "let",
-    eyebrow: "Lettere",
-    title: "Lettere tallerkener",
-    lede: "Samme teknik, færre tomme kalorier. Nuggets, pizza og brød der stadig smager af mad.",
-    href: "/guides/sunde-teknikker",
-    hrefLabel: "Sunde teknikker",
+    id: "middelhav",
+    title: "Middelhav",
+    lede: "Fisk, lam, linser, olivenolie og citron. Brød må være der. Tallerkenen er kød, fisk og grønt.",
+    href: "/guides/januar-middelhav",
+    eyebrow: "Olivenolie",
+    laneHref: "/guides/januar-middelhav",
+    laneHrefLabel: "Middelhav i januar",
     recipes: [
-      "ovn/fyldt-squash-okse-hytteost",
-      "airfryer/kylling-spidskaal-airfryer",
-      "airfryer/hjemmelavede-kyllingenuggets",
-      "airfryer/chili-lime-kyllingenuggets",
-      "pizzaovn/blomkaalspizzabund-pizzaovn",
-      "pizzaovn/fuldkornspizzadej-oelandshvede-pizzaovn",
-      "pizzaovn/soedkartoffel-boller-pizzaovn",
-      "pande/salte-hytteostvafler",
-      "ovn/viral-hytteost-fladbroed",
-      "ovn/protein-pizzasnegle-hytteost-fuldkorn",
+      "grill/grillet-lakseside-citron",
+      "plancha/lammekoteletter-rosmarin-plancha",
+      "stobejern/crispy-chicken-thighs-citron-kapers",
+      "grill/yoghurtmarineret-kyllingekebab-spyd",
+      "trykkoger/one-pot-marokkansk-lammebov",
+      "plancha/blaeksprutter-paa-plancha",
+      "airfryer/sicilianske-aubergine-koedboller",
+      "plancha/graesk-halloumi-citron-plancha",
+      "pizzaovn/bouyourdi-feta-oliven-pizzaovn",
+      "trykkoger/hummus-kikaerter-trykkoger",
+    ],
+  },
+  {
+    id: "faste",
+    title: "16:8",
+    lede: "Kaffe, vand og salt indtil vinduet. Første tallerken er æg, suppe eller bouillon. Aftenen er en af de tre andre.",
+    href: "/guides/januar-16-8",
+    eyebrow: "Spisevindue",
+    laneHref: "/guides/januar-16-8",
+    laneHrefLabel: "Sådan virker vinduet",
+    recipes: [
+      "pande/spinataeg-ost-pande",
+      "trykkoger/keto-bone-broth-marvben",
+      "gryde/klar-kyllingesuppe-porre-spinat",
+      "pande/shakshuka-hytteost-creme",
+      "palaeg/tun-hytteost-paalaeg",
+      "grill/grillet-lakseside-citron",
     ],
   },
 ];
 
-/** Blanding til forsiden — tre keto, tre protein, to lettere. */
+/** Blanding til forsiden — to fra hvert spor. 16:8 er første tallerken. */
 export const JANUARY_HOME_RECIPES: readonly string[] = [
   "plancha/keto-boef-toersaltning-ribeye",
-  "gryde/keto-blomkaalsmos-brunet-smoer",
-  "stobejern/carnivore-chaffle",
+  "airfryer/keto-smash-burger-taco",
   "gryde/proats-protein-havregroed",
-  "grill/kimchi-marineret-lakseside",
   "pande/shakshuka-hytteost-creme",
-  "airfryer/chili-lime-kyllingenuggets",
-  "ovn/viral-hytteost-fladbroed",
+  "grill/grillet-lakseside-citron",
+  "plancha/lammekoteletter-rosmarin-plancha",
+  "pande/spinataeg-ost-pande",
+  "gryde/klar-kyllingesuppe-porre-spinat",
 ];
 
-export const JANUARY_GUIDES = [
-  {
-    href: "/guides/tab-dig-med-maethed",
-    title: "Tab dig med mæthed",
-    hint: "Protein, en stor tallerken grønt, færre tomme kalorier.",
-  },
-  {
-    href: "/guides/januar-ugeplan",
-    title: "Ugeplan",
-    hint: "Syv dage, to spor. Morgen, frokost og aften uden app.",
-  },
-  {
-    href: "/guides/januar-keto-start",
-    title: "Keto i januar",
-    hint: "Morgen, frokost og aften med det du allerede kan stege.",
-  },
-  {
-    href: "/guides/sund-hverdag-januar",
-    title: "Sund hverdag",
-    hint: "Mæthed uden brochure — grød, frokost og aftensmad.",
-  },
-] as const;
-
-/** Dagens hovedret. Morgen og frokost står i ugeplans-guiden. */
+/** Dagens aftener. Morgen og frokost står i ugeplans-guiden. 16:8 bruger en af de tre. */
 export const JANUARY_WEEK: readonly {
   day: string;
   keto: string;
-  sund: string;
+  protein: string;
+  middelhav: string;
 }[] = [
   {
     day: "Mandag",
     keto: "pande/keto-kyllingelaar-citron-kaal",
-    sund: "pande/sennepsdeller-stuvet-spidskaal",
+    protein: "pande/sennepsdeller-stuvet-spidskaal",
+    middelhav: "grill/grillet-lakseside-citron",
   },
   {
     day: "Tirsdag",
     keto: "ovn/keto-lasagne-squash-flaeskesvaer",
-    sund: "gryde/klar-kyllingesuppe-porre-spinat",
+    protein: "gryde/klar-kyllingesuppe-porre-spinat",
+    middelhav: "plancha/lammekoteletter-rosmarin-plancha",
   },
   {
     day: "Onsdag",
     keto: "airfryer/keto-smash-burger-taco",
-    sund: "grill/kimchi-marineret-lakseside",
+    protein: "grill/kimchi-marineret-lakseside",
+    middelhav: "stobejern/crispy-chicken-thighs-citron-kapers",
   },
   {
     day: "Torsdag",
     keto: "stobejern/carnivore-aeggekage-svinekaebe",
-    sund: "ovn/fyldt-squash-okse-hytteost",
+    protein: "ovn/fyldt-squash-okse-hytteost",
+    middelhav: "grill/yoghurtmarineret-kyllingekebab-spyd",
   },
   {
     day: "Fredag",
     keto: "ovn/carnivore-taco",
-    sund: "airfryer/chili-lime-kyllingenuggets",
+    protein: "airfryer/chili-lime-kyllingenuggets",
+    middelhav: "trykkoger/one-pot-marokkansk-lammebov",
   },
   {
     day: "Lørdag",
     keto: "plancha/keto-boef-toersaltning-ribeye",
-    sund: "grill/flanksteak-roedbede-kaal-salat",
+    protein: "grill/flanksteak-roedbede-kaal-salat",
+    middelhav: "plancha/blaeksprutter-paa-plancha",
   },
   {
     day: "Søndag",
     keto: "trykkoger/keto-bone-broth-marvben",
-    sund: "pande/shakshuka-hytteost-creme",
+    protein: "pande/shakshuka-hytteost-creme",
+    middelhav: "airfryer/sicilianske-aubergine-koedboller",
   },
 ];
+
+export const JANUARY_WEEK_COLUMNS = [
+  { key: "keto", label: "Keto" },
+  { key: "protein", label: "Højprotein" },
+  { key: "middelhav", label: "Middelhav" },
+] as const;
 
 export function pickRecipes<T>(
   refs: readonly string[],

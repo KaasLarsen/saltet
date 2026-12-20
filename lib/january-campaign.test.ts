@@ -3,8 +3,13 @@ import { describe, it } from "node:test";
 import {
   copenhagenMonthDay,
   isJanuaryCampaignLive,
+  JANUARY_TRACKS,
+  JANUARY_WEEK,
+  JANUARY_WEEK_COLUMNS,
   showJanuaryTeaser,
 } from "./january-campaign.ts";
+
+const RECIPE_REF = /^[a-z0-9-]+\/[a-z0-9-]+$/;
 
 describe("january campaign window", () => {
   it("læser måned og dag i Europe/Copenhagen", () => {
@@ -43,5 +48,34 @@ describe("january campaign window", () => {
     const june = new Date("2026-06-15T12:00:00.000Z");
     assert.equal(isJanuaryCampaignLive(june), false);
     assert.equal(showJanuaryTeaser(june), false);
+  });
+});
+
+describe("january campaign tracks", () => {
+  it("har fire spor med hver sin guide", () => {
+    assert.deepEqual(
+      JANUARY_TRACKS.map((track) => track.id),
+      ["keto", "protein", "middelhav", "faste"]
+    );
+    for (const track of JANUARY_TRACKS) {
+      assert.ok(track.href.startsWith("/guides/"));
+      assert.ok(track.recipes.length >= 6);
+      for (const ref of track.recipes) {
+        assert.match(ref, RECIPE_REF);
+      }
+    }
+  });
+
+  it("har syv dage og tre aftenkolonner", () => {
+    assert.equal(JANUARY_WEEK.length, 7);
+    assert.deepEqual(
+      JANUARY_WEEK_COLUMNS.map((column) => column.key),
+      ["keto", "protein", "middelhav"]
+    );
+    for (const day of JANUARY_WEEK) {
+      assert.match(day.keto, RECIPE_REF);
+      assert.match(day.protein, RECIPE_REF);
+      assert.match(day.middelhav, RECIPE_REF);
+    }
   });
 });

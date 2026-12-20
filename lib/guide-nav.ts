@@ -35,6 +35,8 @@ export const GUIDE_NAV = [
   { slug: "januar-ugeplan", name: "Januar-ugeplan" },
   { slug: "januar-keto-start", name: "Keto i januar" },
   { slug: "sund-hverdag-januar", name: "Sund hverdag i januar" },
+  { slug: "januar-middelhav", name: "Middelhav i januar" },
+  { slug: "januar-16-8", name: "16:8 i januar" },
   { slug: "bedste-salte-elektrolyt-vand", name: "Salte til elektrolyt-vand" },
   { slug: "maillard-low-carb-groentsager", name: "Maillard på low-carb grønt" },
   {
@@ -576,7 +578,7 @@ export const GUIDE_LINKS: {
     slug: "tab-dig-med-maethed",
     title: "Tab dig med mæthed — protein og en stor tallerken",
     description:
-      "Protein først, halv tallerkenen er grønt, og det søde uden mæthed ryger. Ingen kalorietælling.",
+      "Protein først, halv tallerkenen er grønt, og det søde uden mæthed ryger. Keto, højprotein, middelhav eller 16:8.",
     recipes: [
       "pande/keto-kyllingelaar-citron-kaal",
       "pande/spinataeg-ost-pande",
@@ -588,9 +590,9 @@ export const GUIDE_LINKS: {
   },
   {
     slug: "januar-ugeplan",
-    title: "Januar-ugeplan — syv dage, to spor",
+    title: "Januar-ugeplan — syv dage, tre aftener",
     description:
-      "Keto og sund hverdag mandag til søndag. Morgen, frokost og aften uden kalorietælling.",
+      "Keto, højprotein og middelhav mandag til søndag. 16:8 bruger en af aftenerne.",
     recipes: [
       "pande/keto-kyllingelaar-citron-kaal",
       "ovn/keto-lasagne-squash-flaeskesvaer",
@@ -606,6 +608,13 @@ export const GUIDE_LINKS: {
       "airfryer/chili-lime-kyllingenuggets",
       "grill/flanksteak-roedbede-kaal-salat",
       "pande/shakshuka-hytteost-creme",
+      "grill/grillet-lakseside-citron",
+      "plancha/lammekoteletter-rosmarin-plancha",
+      "stobejern/crispy-chicken-thighs-citron-kapers",
+      "grill/yoghurtmarineret-kyllingekebab-spyd",
+      "trykkoger/one-pot-marokkansk-lammebov",
+      "plancha/blaeksprutter-paa-plancha",
+      "airfryer/sicilianske-aubergine-koedboller",
     ],
   },
   {
@@ -640,6 +649,38 @@ export const GUIDE_LINKS: {
       "gryde/one-pot-quinoa-kylling-tomat",
       "airfryer/chili-lime-kyllingenuggets",
       "ovn/viral-hytteost-fladbroed",
+    ],
+  },
+  {
+    slug: "januar-middelhav",
+    title: "Middelhav i januar — fisk, lam og olivenolie",
+    description:
+      "Laks, lam, linser, olivenolie og citron. Brød må være der. Tallerkenen er kød, fisk og grønt.",
+    recipes: [
+      "grill/grillet-lakseside-citron",
+      "plancha/lammekoteletter-rosmarin-plancha",
+      "stobejern/crispy-chicken-thighs-citron-kapers",
+      "grill/yoghurtmarineret-kyllingekebab-spyd",
+      "trykkoger/one-pot-marokkansk-lammebov",
+      "plancha/blaeksprutter-paa-plancha",
+      "airfryer/sicilianske-aubergine-koedboller",
+      "plancha/graesk-halloumi-citron-plancha",
+      "pizzaovn/bouyourdi-feta-oliven-pizzaovn",
+      "trykkoger/hummus-kikaerter-trykkoger",
+    ],
+  },
+  {
+    slug: "januar-16-8",
+    title: "16:8 i januar — et vindue, samme aftener",
+    description:
+      "Kaffe, vand og salt indtil vinduet. Første tallerken er æg, suppe eller bouillon.",
+    recipes: [
+      "pande/spinataeg-ost-pande",
+      "trykkoger/keto-bone-broth-marvben",
+      "gryde/klar-kyllingesuppe-porre-spinat",
+      "pande/shakshuka-hytteost-creme",
+      "palaeg/tun-hytteost-paalaeg",
+      "grill/grillet-lakseside-citron",
     ],
   },
   {

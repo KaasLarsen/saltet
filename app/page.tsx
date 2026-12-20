@@ -74,7 +74,7 @@ export default function HomePage() {
       ? { href: "/hoejtider/nytaar", label: "Efter jul: Nytår" }
       : null;
   const januaryTeaser = showJanuaryTeaser()
-    ? { href: "/januar", label: "Efter nytår: keto og sund mad" }
+    ? { href: "/januar", label: "Efter nytår: fire køkkener" }
     : null;
   const januaryLive = isJanuaryCampaignLive();
   const januaryRecipes = januaryLive
@@ -217,7 +217,7 @@ export default function HomePage() {
               Januar · Nu
             </p>
             <h2 className="font-serif text-3xl uppercase tracking-wide text-bone md:text-4xl">
-              Keto og sund mad
+              Fire køkkener
             </h2>
             <p className="max-w-md text-sm text-bone/50">{JANUARY_DESCRIPTION}</p>
             <Link

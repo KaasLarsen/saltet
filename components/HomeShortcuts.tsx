@@ -48,7 +48,7 @@ export function HomeShortcuts() {
           {
             href: "/januar",
             label: "Januar",
-            hint: "Keto og sund hverdag",
+            hint: "Fire køkkener",
           },
         ]
       : []),
