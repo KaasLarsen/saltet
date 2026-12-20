@@ -1233,6 +1233,13 @@ export const PRICERUNNER_PRODUCTS: Record<string, PriceRunnerProduct> = {
       "Koekkenmaskiner-Foodprocessorer/Wilfa-KM2GY-T70-Probaker-Timer-food-processor-Sammenlign-Priser",
     label: "Wilfa ProBaker Timer KM2GY-T70",
   },
+  "Kenwood Chef XL KVL4100S": {
+    productId: "3907105",
+    categoryId: "1244",
+    slugPath:
+      "Koekkenmaskiner-Foodprocessorer/Kenwood-Chef-XL-KVL4100S-Sammenlign-Priser",
+    label: "Kenwood Chef XL KVL4100S",
+  },
 };
 
 /** Match frontmatter productName til PriceRunner-katalog (præcis eller præfiks). */

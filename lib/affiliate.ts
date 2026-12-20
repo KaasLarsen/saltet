@@ -4026,6 +4026,61 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
     variant: "grej",
     grejSlugs: ["vaelg-roeremaskine"],
   },
+  "bosch-mum58258": {
+    id: "bosch-mum58258",
+    href: fromPriceRunner("Bosch MUM58258"),
+    label: "Bosch MUM58258",
+    merchant: "via PriceRunner",
+    description:
+      "Planetarisk 3,9 L med hakker, rivejern, blender og citruspresser i kassen.",
+    ctaLabel: "Sammenlign priser",
+    variant: "grej",
+    grejSlugs: ["vaelg-roeremaskine", "vaelg-koedhakker"],
+  },
+  "bjoern-teddy-5l": {
+    id: "bjoern-teddy-5l",
+    href: fromPriceRunner("Bjørn Teddy 5L"),
+    label: "Bjørn Teddy 5 L",
+    merchant: "via PriceRunner",
+    description:
+      "Tung dansk planetarisk i 5 L — 300 W der kan gå til 500 W, og den bliver stående.",
+    ctaLabel: "Sammenlign priser",
+    variant: "grej",
+    grejSlugs: ["vaelg-roeremaskine", "spiral-vs-planetarisk-roeremaskine"],
+  },
+  "kenwood-chef-xl-kvl4100s": {
+    id: "kenwood-chef-xl-kvl4100s",
+    href: fromPriceRunner("Kenwood Chef XL KVL4100S"),
+    label: "Kenwood Chef XL KVL4100S",
+    merchant: "via PriceRunner",
+    description:
+      "6,7 L og 1200 W — storesøster til Baker, uden vægt i skålen.",
+    ctaLabel: "Sammenlign priser",
+    variant: "grej",
+    grejSlugs: ["vaelg-roeremaskine", "spiral-vs-planetarisk-roeremaskine"],
+  },
+  "onyx-cookware-koekkenmaskine-6l": {
+    id: "onyx-cookware-koekkenmaskine-6l",
+    href: fromPriceRunner("Onyx Cookware køkkenmaskine 6L"),
+    label: "Onyx Cookware 6 L",
+    merchant: "via PriceRunner",
+    description:
+      "6 L med temperaturføler. Manualen siger 700 W. Hæveprogrammet starter på 28 °C.",
+    ctaLabel: "Sammenlign priser",
+    variant: "grej",
+    grejSlugs: ["vaelg-roeremaskine", "spiral-vs-planetarisk-roeremaskine"],
+  },
+  "kitchenaid-heavy-duty-5kpm5": {
+    id: "kitchenaid-heavy-duty-5kpm5",
+    href: fromPriceRunner("KitchenAid Heavy Duty 5KPM5"),
+    label: "KitchenAid Heavy Duty 5KPM5",
+    merchant: "via PriceRunner",
+    description:
+      "Skål-løft, 4,8 L og 60–265 o/min. Samme melloft som Artisan, mere fart til fløde.",
+    ctaLabel: "Sammenlign priser",
+    variant: "grej",
+    grejSlugs: ["vaelg-roeremaskine", "spiral-vs-planetarisk-roeremaskine"],
+  },
 
   // --- Fase 2+ stubs (enabled: false indtil partneraftale) ---
   nemlig: {
