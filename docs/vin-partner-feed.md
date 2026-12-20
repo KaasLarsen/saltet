@@ -1,6 +1,6 @@
 # Vin — partner-feeds
 
-Søgningen på forsiden og `/vin` matcher en ret til tre kuraterede flasker. Vi slår ikke op i hele XML-feedet ved hvert søg.
+Søgningen på forsiden og `/vin` matcher en ret til tre DH Wines-flasker, én ekstra shop-flaske og ét PriceRunner-bud. Vi slår ikke op i hele XML-feedet ved hvert søg.
 
 ## Live: DH Wines (Partner-ads)
 
@@ -21,7 +21,7 @@ Registreret i [`lib/partner-ads-feeds.ts`](../lib/partner-ads-feeds.ts). Kun vin
 | Lauridsen Vine | `116085` | `4230` | lauridsenvine.dk |
 | Winther Vin | `76708` | `1766` | Produktfeed. Shop og kategorier bliver på banner `76692` |
 
-Pairing-siderne har stadig tre DH Wines-flasker. `extraPick` er én flaske fra en anden shop, kun på selve siden:
+Pairing-siderne har tre DH Wines-flasker. `extraPick` er én flaske fra en anden shop, også i søgeresultatet:
 
 - Flæskesteg: Johnsen, Côtes-du-Rhône Marquis Moulin d'Eole 2024
 - And: Lauridsen, Mommessin Bourgogne Pinot Noir

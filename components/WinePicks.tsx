@@ -3,7 +3,7 @@ import { AffiliateCta } from "@/components/AffiliateCta";
 import { PriceRunnerWidget } from "@/components/PriceRunnerWidget";
 import { getAffiliateOffer, type AffiliateOffer } from "@/lib/affiliate";
 import { PRICERUNNER_PRODUCTS } from "@/lib/pricerunner-products";
-import type { WinePairing } from "@/lib/types";
+import type { WinePairing, WinePick } from "@/lib/types";
 
 function WineBottleImage({
   offer,
@@ -38,8 +38,49 @@ function WineBottleImage({
 
 interface WinePicksProps {
   pairing: WinePairing;
-  /** Én PriceRunner-vare, hvis priceRunner peger på et produkt-id. Hubben viser den ikke. */
+  /** Lang layout på pairing-siden, med PriceRunner under buddene. */
   showPriceRunner?: boolean;
+  /** Søgeresultat: fjerde kort fra en anden shop og PriceRunner under griddet. */
+  showHubExtras?: boolean;
+}
+
+function WinePickCard({
+  pick,
+  offer,
+  eyebrow,
+}: {
+  pick: WinePick;
+  offer: AffiliateOffer;
+  eyebrow?: string;
+}) {
+  return (
+    <article className="flex h-full flex-col rounded-2xl border-2 border-bone/15 bg-ash/40 p-4">
+      <WineBottleImage offer={offer} className="mb-4" />
+      <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-herb">
+        {eyebrow ?? pick.style}
+      </p>
+      <h3 className="mt-2 font-serif text-xl uppercase leading-tight tracking-wide text-bone">
+        {offer.label}
+      </h3>
+      <p className="mt-2 text-[12px] font-bold uppercase tracking-[0.12em] text-smoke">
+        {eyebrow ? `${pick.style} · ${pick.priceHint}` : pick.priceHint}
+      </p>
+      <p className="mt-3 flex-1 text-sm leading-relaxed text-bone/70">
+        {pick.why}
+      </p>
+      <a
+        href={offer.href}
+        target="_blank"
+        rel="nofollow noopener sponsored"
+        className="mt-5 inline-flex items-center justify-center rounded-xl border-2 border-herb bg-herb px-3 py-2.5 text-center text-sm font-semibold text-iron transition-colors hover:bg-bone"
+      >
+        {offer.ctaLabel}
+      </a>
+      <p className="mt-2 text-center text-[10px] font-bold uppercase tracking-[0.14em] text-bone/35">
+        Annonce · {offer.merchant}
+      </p>
+    </article>
+  );
 }
 
 function ExtraWinePick({ pick }: { pick: WinePairing["extraPick"] }) {
@@ -87,48 +128,47 @@ function PriceRunnerWine({ pairing }: { pairing: WinePairing }) {
   );
 }
 
-export function WinePicks({ pairing, showPriceRunner = false }: WinePicksProps) {
+export function WinePicks({
+  pairing,
+  showPriceRunner = false,
+  showHubExtras = false,
+}: WinePicksProps) {
   const picks = pairing.picks.flatMap((pick) => {
     const offer = getAffiliateOffer(pick.offerId);
     return offer ? [{ pick, offer }] : [];
   });
+  const extraOffer = pairing.extraPick
+    ? getAffiliateOffer(pairing.extraPick.offerId)
+    : undefined;
 
   if (picks.length === 0) return null;
 
   if (!showPriceRunner) {
-    return (
-      <div className="grid gap-6 text-left md:grid-cols-3">
+    const cards = (
+      <div
+        className={`grid gap-6 text-left ${
+          showHubExtras ? "md:grid-cols-2 xl:grid-cols-4" : "md:grid-cols-3"
+        }`}
+      >
         {picks.map(({ pick, offer }) => (
-          <article
-            key={pick.offerId}
-            className="flex h-full flex-col rounded-2xl border-2 border-bone/15 bg-ash/40 p-4"
-          >
-            <WineBottleImage offer={offer} className="mb-4" />
-            <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-herb">
-              {pick.style}
-            </p>
-            <h3 className="mt-2 font-serif text-xl uppercase leading-tight tracking-wide text-bone">
-              {offer.label}
-            </h3>
-            <p className="mt-2 text-[12px] font-bold uppercase tracking-[0.12em] text-smoke">
-              {pick.priceHint}
-            </p>
-            <p className="mt-3 flex-1 text-sm leading-relaxed text-bone/70">
-              {pick.why}
-            </p>
-            <a
-              href={offer.href}
-              target="_blank"
-              rel="nofollow noopener sponsored"
-              className="mt-5 inline-flex items-center justify-center rounded-xl border-2 border-herb bg-herb px-3 py-2.5 text-center text-sm font-semibold text-iron transition-colors hover:bg-bone"
-            >
-              {offer.ctaLabel}
-            </a>
-            <p className="mt-2 text-center text-[10px] font-bold uppercase tracking-[0.14em] text-bone/35">
-              Annonce · {offer.merchant}
-            </p>
-          </article>
+          <WinePickCard key={pick.offerId} pick={pick} offer={offer} />
         ))}
+        {showHubExtras && pairing.extraPick && extraOffer ? (
+          <WinePickCard
+            pick={pairing.extraPick}
+            offer={extraOffer}
+            eyebrow={`Også hos ${extraOffer.merchant}`}
+          />
+        ) : null}
+      </div>
+    );
+
+    if (!showHubExtras) return cards;
+
+    return (
+      <div className="space-y-10">
+        {cards}
+        <PriceRunnerWine pairing={pairing} />
       </div>
     );
   }

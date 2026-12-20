@@ -10,7 +10,7 @@ import { getAllWinePairings, matchWinePairing } from "@/lib/wine";
 export const metadata: Metadata = {
   title: "Vin",
   description:
-    "Skriv hvad I skal have at spise, og få tre konkrete vine fra vores partnere — med link til opskrifterne der passer.",
+    "Skriv hvad I skal have at spise, og få tre vine fra DH Wines, én flaske fra en anden shop og priser hos PriceRunner.",
   alternates: { canonical: absoluteUrl("/vin") },
 };
 
@@ -39,8 +39,9 @@ export default async function VinPage({ searchParams }: VinPageProps) {
           Vin
         </h1>
         <p className="mx-auto mt-4 max-w-xl leading-relaxed text-bone/55">
-          Skriv hvad I skal have at spise. Vi matcher tre flasker fra
-          vinpartnerne — og linker til opskrifterne bagefter.
+          Skriv hvad I skal have at spise. Vi matcher tre flasker fra DH
+          Wines, én fra en anden shop og et bud hos PriceRunner — og linker
+          til opskrifterne bagefter.
         </p>
       </div>
 
@@ -54,13 +55,13 @@ export default async function VinPage({ searchParams }: VinPageProps) {
             <>
               <div className="mb-8 text-center">
                 <h2 className="font-serif text-3xl uppercase tracking-wide text-bone">
-                  Tre bud til {match.dish.toLowerCase()}
+                  Vin til {match.dish.toLowerCase()}
                 </h2>
                 <p className="mx-auto mt-3 max-w-lg text-sm text-bone/55">
                   {match.description}
                 </p>
               </div>
-              <WinePicks pairing={match} />
+              <WinePicks pairing={match} showHubExtras />
               <p className="mt-8 text-center">
                 <Link
                   href={`/vin/${match.slug}`}
