@@ -39,7 +39,6 @@ type NavItem = {
 const OPSKRIFTER_PREFIXES = [
   "/opskrifter",
   "/emner",
-  "/grej",
   "/saeson",
   "/hoejtider",
   "/raavare-indeks",
@@ -97,16 +96,6 @@ const navItems: NavItem[] = [
         ],
       },
       {
-        id: "grej",
-        label: "Grej",
-        hubHref: "/grej",
-        hubLabel: "Alt grej",
-        children: GREJ_CATEGORY_NAV.map((g) => ({
-          href: `/grej?kategori=${g.slug}`,
-          label: g.name,
-        })),
-      },
-      {
         id: "saeson",
         label: "Sæson",
         hubHref: "/saeson",
@@ -126,6 +115,17 @@ const navItems: NavItem[] = [
           label: h.name,
         })),
       },
+    ],
+  },
+  {
+    href: "/grej",
+    label: "Grej",
+    children: [
+      { href: "/grej", label: "Alle grej" },
+      ...GREJ_CATEGORY_NAV.map((g) => ({
+        href: `/grej?kategori=${g.slug}`,
+        label: g.name,
+      })),
     ],
   },
   {
