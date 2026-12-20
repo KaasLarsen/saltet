@@ -248,6 +248,8 @@ export type FejlfindingGear =
   | "plancha"
   | "trykkoger"
   | "ovn"
+  | "sous-vide"
+  | "pizzaovn"
   | "generelt";
 
 /** Én fejl i den faste tre-trins-skabelon. */
