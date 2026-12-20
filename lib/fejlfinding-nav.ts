@@ -7,6 +7,8 @@ export const FEJLFINDING_GEAR_NAV = [
   { slug: "plancha", name: "Plancha" },
   { slug: "trykkoger", name: "Trykkoger" },
   { slug: "ovn", name: "Ovn" },
+  { slug: "sous-vide", name: "Sous vide" },
+  { slug: "pizzaovn", name: "Pizzaovn" },
   { slug: "generelt", name: "Generelt" },
 ] as const;
 

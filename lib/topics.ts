@@ -152,11 +152,60 @@ export const topics: Topic[] = [
       "Flæskesteg, ribben, medister og svin på tværs af ovn, grill, gryde og pande.",
   },
   {
+    slug: "lam",
+    name: "Lam",
+    headline: "Lamopskrifter",
+    description:
+      "Lammekølle, koteletter og lam på grill, i gryde og på spyd — til påske, søndag og hverdag.",
+  },
+  {
+    slug: "vildt",
+    name: "Vildt",
+    headline: "Vildtopskrifter",
+    description:
+      "Fasan, vildsvin og gryder med enebær og svampe — vildt i gryde, på bål og i ovn.",
+  },
+  {
+    slug: "and",
+    name: "And",
+    headline: "Andeopskrifter",
+    description:
+      "Hel and, andebryst og sprødt skind — til Mortensaften, jul og en almindelig søndag.",
+  },
+  {
     slug: "frokost",
     name: "Frokost",
     headline: "Frokostopskrifter",
     description:
       "Retter til frokostbordet — smørrebrød, salater, pålæg og det der holder til en lang middagspause.",
+  },
+  {
+    slug: "morgenmad",
+    name: "Morgenmad",
+    headline: "Morgenmad og brunch",
+    description:
+      "Æg, grød, pandekager og det der kan stå på bordet, når folk vågner i utakt.",
+  },
+  {
+    slug: "madpakke",
+    name: "Madpakke",
+    headline: "Madpakkeopskrifter",
+    description:
+      "Mad der tåler en madkasse — boller, salater og rester, der stadig smager godt, når de er kolde.",
+  },
+  {
+    slug: "aftensmad",
+    name: "Aftensmad",
+    headline: "Aftensmad",
+    description:
+      "Hverdagsretter til aftensbordet — gryde, pande og ovn, når klokken er mere sulten end festlig.",
+  },
+  {
+    slug: "vegansk",
+    name: "Vegansk",
+    headline: "Veganske opskrifter",
+    description:
+      "Retter uden animalsk — pesto, dressing og fermenteret, hvor smagen kommer fra fedt, syre og umami.",
   },
   {
     slug: "smoerrebroed",

@@ -220,6 +220,36 @@ export const INGREDIENT_SEO: readonly IngredientSeoEntry[] = [
       label: "Mandolin til rødløg",
     },
   },
+  {
+    slug: "roedspaette",
+    metaDescription:
+      "Rødspætte steges kort i smør, hel eller som filet. Opskrifter til pande, ovn, grill og airfryer.",
+    paragraphs: [
+      "Rødspætte er en fladfisk med tyndt kød. Den er færdig, når kødet lige slipper benet — et minut for længe, og den bliver tør og trevlet.",
+      "Filet på pande: tør fisken, vend i rugmel eller bare salt, og steg i brunt smør. Hel fisk i ovn, på grill eller i salt bager længere, men samme regel: saften skal blive i kødet.",
+      "Persillesovs, rejer og dild er det klassiske følge. Citron til sidst, ikke i panden fra start — syren koger fisken færdig, før skorpen er der.",
+    ],
+  },
+  {
+    slug: "kammusling",
+    metaDescription:
+      "Kammuslinger skal være tørre og panden hård. Kort steg, brunet smør, og de må ikke koge i deres egen væske.",
+    paragraphs: [
+      "En kammusling er færdig på et minut eller to pr. side. Læg den på en pande, der allerede er varm, og lad den ligge, til der er en brun kant. Vend én gang.",
+      "Våde muslinger damper. Dup dem tørre, og salt lige før de rammer panden. Står de i en pyramide, koger de i stedet for at stege — giv dem plads.",
+      "Brunet smør, hasselnød, chili og lime er nok. Sovs, der koger længe, gør den søde muskel sej.",
+    ],
+  },
+  {
+    slug: "oerred",
+    metaDescription:
+      "Ørred er magerere end laks og bliver tør, hvis den står for længe. Opskrifter med hel fisk og filet.",
+    paragraphs: [
+      "Ørred smager finere end laks og har mindre fedt til at redde en for lang stegning. Hel fisk over bål med rugmel og smør, eller filet i sous vide, hvor temperaturen ikke løber løbsk.",
+      "Tør fisken. Salt i god tid på hel fisk, så skindet kan blive sprødt. Filet skal have skorpe på den ene side og stadig være saftig i midten.",
+      "Citron, dild og peberrod hører til. Den tåler ikke den samme hårde rub som en fed laks.",
+    ],
+  },
 ];
 
 const seoBySlug = new Map(INGREDIENT_SEO.map((entry) => [entry.slug, entry]));

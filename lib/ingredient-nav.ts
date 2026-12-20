@@ -369,6 +369,11 @@ export const INGREDIENT_NAV: readonly IngredientNavItem[] = [
     match: ["kalkun", "kalkunbryst", "kalkunkød"],
   },
   {
+    slug: "kammusling",
+    name: "Kammusling",
+    match: ["kammusling", "kammuslinger"],
+  },
+  {
     slug: "kanel",
     name: "Kanel",
     match: ["kanel", "kanelstang", "kanelstænger"],
@@ -539,6 +544,11 @@ export const INGREDIENT_NAV: readonly IngredientNavItem[] = [
 
   // O
   {
+    slug: "oerred",
+    name: "Ørred",
+    match: ["ørred", "ørreder", "ørredfilet", "ørredfileter", "oerred", "oerreder"],
+  },
+  {
     slug: "oksekoed",
     name: "Oksekød",
     match: [
@@ -702,6 +712,20 @@ export const INGREDIENT_NAV: readonly IngredientNavItem[] = [
     name: "Rødkål",
     match: ["rødkål", "roedkaal"],
     seasonSlugs: ["efteraar", "vinter"],
+  },
+  {
+    slug: "roedspaette",
+    name: "Rødspætte",
+    match: [
+      "rødspætte",
+      "rødspætter",
+      "rødspættefilet",
+      "rødspættefileter",
+      "roedspaette",
+      "roedspaetter",
+      "roedspaettefilet",
+      "roedspaettefileter",
+    ],
   },
   {
     slug: "roedvin",

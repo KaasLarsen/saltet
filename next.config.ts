@@ -82,6 +82,17 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       ...topicRedirects,
+      // Stavefejl i slugs — kanonisk URL er den rettede
+      ...[
+        ["trykkoger", "floejsgoed-trykkoger", "floejlsgroed-trykkoger"],
+        ["gryde", "gammeldags-floejsgoed", "gammeldags-floejlsgroed"],
+        ["ovn", "torsaltet-flaeseand", "toersaltet-flaeskeand"],
+        ["roeremaskine", "grydebroad-roeremaskine", "grydebroed-roeremaskine"],
+      ].map(([category, fromSlug, toSlug]) => ({
+        source: `/opskrifter/${category}/${fromSlug}`,
+        destination: `/opskrifter/${category}/${toSlug}`,
+        permanent: true,
+      })),
       // Drikke flyttet fra gryde/sous-vide til /opskrifter/drikke
       ...[
         ["gryde", "gloegg"],

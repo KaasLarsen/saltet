@@ -31,6 +31,9 @@ export const ANMELDELSE_SERIES = [
   { slug: "friture", label: "Friture" },
   { slug: "maelkeskummer", label: "Mælkeskummer" },
   { slug: "espressomaskine", label: "Espressomaskine" },
+  { slug: "termometer", label: "Termometer" },
+  { slug: "sous-vide", label: "Sous vide" },
+  { slug: "pizzaovn", label: "Pizzaovn" },
   { slug: "roeremaskine", label: "Røremaskine" },
 ] as const;
 
