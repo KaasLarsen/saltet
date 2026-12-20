@@ -170,4 +170,52 @@ describe("recipeMatchesIngredient", () => {
     assert.equal(recipeMatchesIngredient(recipe, loeg), true);
     assert.equal(recipeMatchesIngredient(recipe, roedloeg), false);
   });
+
+  const oerred = INGREDIENT_NAV.find((i) => i.slug === "oerred")!;
+  const roedspaette = INGREDIENT_NAV.find((i) => i.slug === "roedspaette")!;
+  const kammusling = INGREDIENT_NAV.find((i) => i.slug === "kammusling")!;
+
+  it("matcher ørredfilet uden at ramme tørrede råvarer", () => {
+    assert.equal(
+      recipeMatchesIngredient(
+        { ingredients: ["4 ørredfileter (à 140–180 g)"] },
+        oerred
+      ),
+      true
+    );
+    assert.equal(
+      recipeMatchesIngredient(
+        { ingredients: ["10 g tørrede karl johan"] },
+        oerred
+      ),
+      false
+    );
+  });
+
+  it("matcher rødspættefilet og hele rødspætter", () => {
+    assert.equal(
+      recipeMatchesIngredient(
+        { ingredients: ["8 rødspættefileter (ca. 600–700 g)"] },
+        roedspaette
+      ),
+      true
+    );
+    assert.equal(
+      recipeMatchesIngredient(
+        { ingredients: ["2 hele rødspætter, renset"] },
+        roedspaette
+      ),
+      true
+    );
+  });
+
+  it("matcher kammuslinger som flertal", () => {
+    assert.equal(
+      recipeMatchesIngredient(
+        { ingredients: ["12 store kammuslinger, tørrede"] },
+        kammusling
+      ),
+      true
+    );
+  });
 });
