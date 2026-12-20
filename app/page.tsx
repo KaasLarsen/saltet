@@ -152,8 +152,8 @@ export default function HomePage() {
             Hvad skal I have at spise?
           </h2>
           <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-bone/55">
-            Skriv retten. Vi matcher tre flasker fra DH Wines, én fra en anden
-            shop og et bud hos PriceRunner.
+            Skriv retten. Vi matcher én flaske fra hver shop og et bud hos
+            PriceRunner.
           </p>
           <div className="mt-6 w-full max-w-lg">
             <WineSearchForm variant="home" />

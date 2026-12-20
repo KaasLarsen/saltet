@@ -40,8 +40,15 @@ interface WinePicksProps {
   pairing: WinePairing;
   /** Lang layout på pairing-siden, med PriceRunner under buddene. */
   showPriceRunner?: boolean;
-  /** Søgeresultat: fjerde kort fra en anden shop og PriceRunner under griddet. */
+  /** Søgeresultat: én flaske pr. shop, PriceRunner under griddet. */
   showHubExtras?: boolean;
+}
+
+function hubGridClass(count: number): string {
+  if (count <= 1) return "mx-auto max-w-sm";
+  if (count === 2) return "mx-auto max-w-3xl md:grid-cols-2";
+  if (count === 3) return "md:grid-cols-2 lg:grid-cols-3";
+  return "md:grid-cols-2 xl:grid-cols-4";
 }
 
 function WinePickCard({
@@ -144,22 +151,44 @@ export function WinePicks({
   if (picks.length === 0) return null;
 
   if (!showPriceRunner) {
+    const seen = new Set<string>();
+    const hubCards = showHubExtras
+      ? [
+          ...picks.flatMap(({ pick, offer }) => {
+            if (seen.has(offer.merchant)) return [];
+            seen.add(offer.merchant);
+            return [{ pick, offer, eyebrow: undefined as string | undefined }];
+          }),
+          ...(pairing.extraPick && extraOffer && !seen.has(extraOffer.merchant)
+            ? [
+                {
+                  pick: pairing.extraPick,
+                  offer: extraOffer,
+                  eyebrow: `Også hos ${extraOffer.merchant}`,
+                },
+              ]
+            : []),
+        ]
+      : picks.map(({ pick, offer }) => ({
+          pick,
+          offer,
+          eyebrow: undefined as string | undefined,
+        }));
+
     const cards = (
       <div
         className={`grid gap-6 text-left ${
-          showHubExtras ? "md:grid-cols-2 xl:grid-cols-4" : "md:grid-cols-3"
+          showHubExtras ? hubGridClass(hubCards.length) : "md:grid-cols-3"
         }`}
       >
-        {picks.map(({ pick, offer }) => (
-          <WinePickCard key={pick.offerId} pick={pick} offer={offer} />
-        ))}
-        {showHubExtras && pairing.extraPick && extraOffer ? (
+        {hubCards.map(({ pick, offer, eyebrow }) => (
           <WinePickCard
-            pick={pairing.extraPick}
-            offer={extraOffer}
-            eyebrow={`Også hos ${extraOffer.merchant}`}
+            key={pick.offerId}
+            pick={pick}
+            offer={offer}
+            eyebrow={eyebrow}
           />
-        ) : null}
+        ))}
       </div>
     );
 

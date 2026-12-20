@@ -152,7 +152,7 @@ export interface WinePairingFrontmatter {
   publishedAt: string;
   updatedAt?: string;
   picks: WinePick[];
-  /** Én flaske fra en anden shop. Fjerde kort i søgningen og under de tre bud på pairing-siden. */
+  /** Én flaske fra en anden shop. Én placering i søgningen og under de tre bud på pairing-siden. */
   extraPick?: WinePick;
   relatedRecipes: string[];
   relatedGuides?: string[];

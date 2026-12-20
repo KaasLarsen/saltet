@@ -10,7 +10,7 @@ import { getAllWinePairings, matchWinePairing } from "@/lib/wine";
 export const metadata: Metadata = {
   title: "Vin",
   description:
-    "Skriv hvad I skal have at spise, og få tre vine fra DH Wines, én flaske fra en anden shop og priser hos PriceRunner.",
+    "Skriv hvad I skal have at spise, og få én flaske fra hver shop plus priser hos PriceRunner.",
   alternates: { canonical: absoluteUrl("/vin") },
 };
 
@@ -39,9 +39,8 @@ export default async function VinPage({ searchParams }: VinPageProps) {
           Vin
         </h1>
         <p className="mx-auto mt-4 max-w-xl leading-relaxed text-bone/55">
-          Skriv hvad I skal have at spise. Vi matcher tre flasker fra DH
-          Wines, én fra en anden shop og et bud hos PriceRunner — og linker
-          til opskrifterne bagefter.
+          Skriv hvad I skal have at spise. Vi matcher én flaske fra hver shop
+          og et bud hos PriceRunner — og linker til opskrifterne bagefter.
         </p>
       </div>
 
