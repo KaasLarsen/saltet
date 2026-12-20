@@ -9,6 +9,10 @@ export const ANMELDELSE_NAV = [
   { slug: "friture", name: "Friture" },
   { slug: "maelkeskummer", name: "Mælkeskummer" },
   { slug: "espressomaskine", name: "Espressomaskine" },
+  { slug: "termometer", name: "Termometer" },
+  { slug: "sous-vide", name: "Sous vide" },
+  { slug: "pizzaovn", name: "Pizzaovn" },
+  { slug: "roeremaskine", name: "Røremaskine" },
 ] as const;
 
 export type AnmeldelseNavSlug = (typeof ANMELDELSE_NAV)[number]["slug"];
