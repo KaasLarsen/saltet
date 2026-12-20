@@ -209,9 +209,44 @@ export const TOPIC_NAV: readonly TopicNavItem[] = [
     matchTagSlugs: ["svinekoed", "flaeskesteg", "ribben", "medister"],
   },
   {
+    slug: "lam",
+    name: "Lam",
+    matchTagSlugs: ["lam", "lammekoelle", "lammekoteletter", "lammerack"],
+  },
+  {
+    slug: "vildt",
+    name: "Vildt",
+    matchTagSlugs: ["vildt", "fasan", "vildsvin"],
+  },
+  {
+    slug: "and",
+    name: "And",
+    matchTagSlugs: ["and", "andesteg", "andebryst", "andelaar"],
+  },
+  {
     slug: "frokost",
     name: "Frokost",
     matchTagSlugs: ["frokost"],
+  },
+  {
+    slug: "morgenmad",
+    name: "Morgenmad",
+    matchTagSlugs: ["morgenmad", "brunch"],
+  },
+  {
+    slug: "madpakke",
+    name: "Madpakke",
+    matchTagSlugs: ["madpakke"],
+  },
+  {
+    slug: "aftensmad",
+    name: "Aftensmad",
+    matchTagSlugs: ["aftensmad"],
+  },
+  {
+    slug: "vegansk",
+    name: "Vegansk",
+    matchTagSlugs: ["vegansk"],
   },
   {
     slug: "smoerrebroed",
