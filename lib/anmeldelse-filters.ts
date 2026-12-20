@@ -31,6 +31,7 @@ export const ANMELDELSE_SERIES = [
   { slug: "friture", label: "Friture" },
   { slug: "maelkeskummer", label: "Mælkeskummer" },
   { slug: "espressomaskine", label: "Espressomaskine" },
+  { slug: "roeremaskine", label: "Røremaskine" },
 ] as const;
 
 export type AnmeldelseSeriesSlug = (typeof ANMELDELSE_SERIES)[number]["slug"];

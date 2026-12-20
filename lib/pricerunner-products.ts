@@ -1205,6 +1205,34 @@ export const PRICERUNNER_PRODUCTS: Record<string, PriceRunnerProduct> = {
     slugPath: "Vine/Bodegas-Muga-Rioja-Blanco-2022-Sammenlign-Priser",
     label: "Bodegas Muga Blanco Rioja",
   },
+  "Ankarsrum Assistent Original AKM 6230": {
+    productId: "3209765720",
+    categoryId: "1244",
+    slugPath:
+      "Koekkenmaskiner-Foodprocessorer/Ankarsrum-Assistent-AKM-6230-Matt-Black-Sammenlign-Priser",
+    label: "Ankarsrum AKM 6230 Matt Black",
+  },
+  "KitchenAid Artisan 5KSM175": {
+    productId: "5169602",
+    categoryId: "1244",
+    slugPath:
+      "Koekkenmaskiner-Foodprocessorer/KitchenAid-Artisan-5KSM175PSEDR-Sammenlign-Priser",
+    label: "KitchenAid Artisan 5KSM175",
+  },
+  "Kenwood Titanium Chef Baker KVC85": {
+    productId: "3200334334",
+    categoryId: "1244",
+    slugPath:
+      "Koekkenmaskiner-Foodprocessorer/Kenwood-Titanium-Chef-Baker-KVC85.004-Sammenlign-Priser",
+    label: "Kenwood Titanium Chef Baker KVC85.004SI",
+  },
+  "Wilfa ProBaker Timer KM2GY-T70": {
+    productId: "3209844435",
+    categoryId: "1244",
+    slugPath:
+      "Koekkenmaskiner-Foodprocessorer/Wilfa-KM2GY-T70-Probaker-Timer-food-processor-Sammenlign-Priser",
+    label: "Wilfa ProBaker Timer KM2GY-T70",
+  },
 };
 
 /** Match frontmatter productName til PriceRunner-katalog (præcis eller præfiks). */

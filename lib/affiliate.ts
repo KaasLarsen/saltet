@@ -3971,6 +3971,62 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
     variant: "meal_kit",
   },
 
+  "ankarsrum-assistent-akm-6230": {
+    id: "ankarsrum-assistent-akm-6230",
+    href: fromPriceRunner("Ankarsrum Assistent Original AKM 6230"),
+    label: "Ankarsrum Assistent Original AKM 6230",
+    merchant: "via PriceRunner",
+    description:
+      "Roterende 7 L-kittel og degrulle — op til 5 kg dej uden at piske den varm.",
+    ctaLabel: "Sammenlign priser",
+    variant: "grej",
+    grejSlugs: ["vaelg-roeremaskine", "spiral-vs-planetarisk-roeremaskine"],
+  },
+  "kitchenaid-artisan-5ksm175": {
+    id: "kitchenaid-artisan-5ksm175",
+    href: fromPriceRunner("KitchenAid Artisan 5KSM175"),
+    label: "KitchenAid Artisan 5KSM175",
+    merchant: "via PriceRunner",
+    description:
+      "Planetarisk tip-hoved, 4,8 L plus 3 L — kage, fløde og almindelig dej.",
+    ctaLabel: "Sammenlign priser",
+    variant: "grej",
+    grejSlugs: ["vaelg-roeremaskine", "spiral-vs-planetarisk-roeremaskine"],
+  },
+  "kenwood-titanium-chef-baker-kvc85": {
+    id: "kenwood-titanium-chef-baker-kvc85",
+    href: fromPriceRunner("Kenwood Titanium Chef Baker KVC85"),
+    label: "Kenwood Titanium Chef Baker KVC85",
+    merchant: "via PriceRunner",
+    description:
+      "Planetarisk bager med EasyWeigh og DuoBowl 5 L + 3,5 L.",
+    ctaLabel: "Sammenlign priser",
+    variant: "grej",
+    grejSlugs: ["vaelg-roeremaskine", "koekkenvaegt-vs-maalebaeger"],
+  },
+  "wilfa-probaker-timer": {
+    id: "wilfa-probaker-timer",
+    href: fromPriceRunner("Wilfa ProBaker Timer KM2GY-T70"),
+    label: "Wilfa ProBaker Timer",
+    merchant: "via PriceRunner",
+    description:
+      "Dual-Action, 7 L og op til 5 kg dej — timer med stopur og nedtælling.",
+    ctaLabel: "Sammenlign priser",
+    variant: "grej",
+    grejSlugs: ["vaelg-roeremaskine", "spiral-vs-planetarisk-roeremaskine"],
+  },
+  "severin-km-3898": {
+    id: "severin-km-3898",
+    href: fromPriceRunner("Severin KM 3898"),
+    label: "Severin KM 3898",
+    merchant: "via PriceRunner",
+    description:
+      "Planetarisk 5,5 L med vægt og timer — første maskine til kage og almindelig dej.",
+    ctaLabel: "Sammenlign priser",
+    variant: "grej",
+    grejSlugs: ["vaelg-roeremaskine"],
+  },
+
   // --- Fase 2+ stubs (enabled: false indtil partneraftale) ---
   nemlig: {
     id: "nemlig",
