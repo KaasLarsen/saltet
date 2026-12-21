@@ -7,12 +7,14 @@ interface WineSearchFormProps {
   initialQuery?: string;
   variant?: "home" | "page";
   className?: string;
+  autoFocus?: boolean;
 }
 
 export function WineSearchForm({
   initialQuery = "",
   variant = "page",
   className = "",
+  autoFocus = false,
 }: WineSearchFormProps) {
   const router = useRouter();
   const inputId = useId();
@@ -48,6 +50,7 @@ export function WineSearchForm({
             isHome ? "text-base md:text-lg" : "text-sm"
           }`}
           autoComplete="off"
+          autoFocus={autoFocus}
         />
         <button
           type="submit"
