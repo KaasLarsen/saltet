@@ -1148,6 +1148,8 @@ export const GUIDE_LINKS: {
       "Riller, tør svær, liggende steg, 200 °C start og 160 °C finish. Skæv svær rettet.",
     recipes: [
       "airfryer/flaeskesteg",
+      "ovn/klassisk-flaeskesteg",
+      "ovn/nem-flaeskesteg",
       "ovn/gammeldags-flaeskesteg-sproede-svaer",
       "airfryer/flaeskestegssandwich",
       "sous-vide/flaeskesteg-sous-vide",
@@ -1451,6 +1453,8 @@ export const GUIDE_LINKS: {
       "palaeg/waldorfsalat",
       "palaeg/skinkesalat",
       "palaeg/koldskaalssalat",
+      "ovn/klassisk-flaeskesteg",
+      "ovn/nem-flaeskesteg",
       "ovn/gammeldags-flaeskesteg-sproede-svaer",
       "airfryer/flaeskesteg",
       "trykkoger/flaeskesteg-trykkoger",
@@ -1471,6 +1475,9 @@ export const GUIDE_LINKS: {
     description:
       "Køreplan 21.–24. december: rødkål, and dagen før, flæskesteg, sovs og brunede kartofler time for time.",
     recipes: [
+      "ovn/klassisk-flaeskesteg",
+      "ovn/nem-flaeskesteg",
+      "ovn/toersaltet-flaeskesteg",
       "ovn/gammeldags-flaeskesteg-sproede-svaer",
       "airfryer/flaeskesteg",
       "ovn/sproedstegt-andesteg-aebler-svesker",
@@ -1508,6 +1515,9 @@ export const GUIDE_LINKS: {
       "gryde/risalamande-kirsebaersauce",
       "gryde/kirsebaersauce",
       "gryde/brunede-kartofler",
+      "ovn/klassisk-flaeskesteg",
+      "ovn/nem-flaeskesteg",
+      "ovn/toersaltet-flaeskesteg",
       "ovn/gammeldags-flaeskesteg-sproede-svaer",
       "airfryer/flaeskesteg",
     ],
@@ -1601,6 +1611,8 @@ export const GUIDE_LINKS: {
     description:
       "And dagen før eller i airfryer/grill — så flæskestegen får ovnen til sprøde svær.",
     recipes: [
+      "ovn/klassisk-flaeskesteg",
+      "ovn/nem-flaeskesteg",
       "ovn/gammeldags-flaeskesteg-sproede-svaer",
       "airfryer/flaeskesteg",
       "ovn/sproedstegt-andesteg-aebler-svesker",
@@ -2285,6 +2297,8 @@ export const GUIDE_LINKS: {
     recipes: [
       "sous-vide/flaeskesteg-sous-vide",
       "airfryer/flaeskesteg",
+      "ovn/klassisk-flaeskesteg",
+      "ovn/nem-flaeskesteg",
       "ovn/gammeldags-flaeskesteg-sproede-svaer",
       "pande/flaeskestegssovs",
       "airfryer/flaeskesvaer-raa-svinehud",
