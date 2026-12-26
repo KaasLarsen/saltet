@@ -630,6 +630,31 @@ export const PRICERUNNER_PRODUCTS: Record<string, PriceRunnerProduct> = {
     categoryId: "82",
     label: "Sage The Barista Express",
   },
+  "Sage Barista Pro": {
+    productId: "3204519810",
+    categoryId: "82",
+    slugPath: "Kaffemaskiner/Sage-SES878-Sammenlign-Priser",
+    label: "Sage The Barista Pro",
+  },
+  "Sage Bambino Plus": {
+    productId: "3532346321",
+    categoryId: "82",
+    slugPath:
+      "Kaffemaskiner-Tilbehoer/Sage-The-Bambino-Plus-Espressomaskine-Boerstet-Staal-Sammenlign-Priser",
+    label: "Sage The Bambino Plus",
+  },
+  "De'Longhi Magnifica S": {
+    productId: "3229481349",
+    categoryId: "82",
+    slugPath: "Kaffemaskiner/De-Longhi-Magnifica-S-ECAM22.110.B-Sammenlign-Priser",
+    label: "De'Longhi Magnifica S ECAM22.110.B",
+  },
+  "Wilfa Classic Tall": {
+    productId: "3200020479",
+    categoryId: "82",
+    slugPath: "Kaffemaskiner/Wilfa-Classic-Tall-CM2S-A125-Sammenlign-Priser",
+    label: "Wilfa Classic Tall CM2S-A125",
+  },
   "RIG-TIG Foodie mælkeskummer": {
     productId: "3433754640",
     categoryId: "82",
