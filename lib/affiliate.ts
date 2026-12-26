@@ -3628,7 +3628,7 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
       "Klare henkogningsglas med skruelåg — til asier, pickles og det der skal på hylden.",
     ctaLabel: "Se sylteglas",
     variant: "grej",
-    grejSlugs: ["sildekrukker-patentglas"],
+    grejSlugs: ["sildekrukker-patentglas", "sylteglas-skruelaag"],
     categories: ["sylte"],
   },
   rullepoelsepresser: {

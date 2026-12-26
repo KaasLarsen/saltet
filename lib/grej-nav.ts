@@ -107,6 +107,18 @@ export const GREJ_NAV = [
     slug: "maelkeskummer-mikroskum",
     name: "Mælkeskummer — mikroskum",
   },
+  { slug: "trykkoger-tilbehoer", name: "Trykkoger-tilbehør" },
+  { slug: "dampkurv-trykkoger", name: "Dampkurv til trykkoger" },
+  { slug: "taetningsring-trykkoger", name: "Tætningsring til trykkoger" },
+  { slug: "frugtlaeder-ark", name: "Frugtlæder-ark" },
+  { slug: "pulverkvaern-dehydrator", name: "Pulverkværn" },
+  { slug: "dehydrator-vs-ovn", name: "Dehydrator vs. ovn" },
+  { slug: "sylteglas-skruelaag", name: "Sylteglas med skruelåg" },
+  { slug: "syltetragt-og-paafyldning", name: "Syltetragt" },
+  { slug: "sylte-vandbad", name: "Sylte og vandbad" },
+  { slug: "foodprocessor-antipasti", name: "Foodprocessor til antipasti" },
+  { slug: "ostehoevl", name: "Ostehøvl" },
+  { slug: "citruspresser", name: "Citruspresser" },
 ] as const;
 
 export type GrejNavSlug = (typeof GREJ_NAV)[number]["slug"];
