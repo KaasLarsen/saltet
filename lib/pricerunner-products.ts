@@ -1240,6 +1240,131 @@ export const PRICERUNNER_PRODUCTS: Record<string, PriceRunnerProduct> = {
       "Koekkenmaskiner-Foodprocessorer/Kenwood-Chef-XL-KVL4100S-Sammenlign-Priser",
     label: "Kenwood Chef XL KVL4100S",
   },
+  "dampstativ rustfrit stål": {
+    productId: "3517572454",
+    categoryId: "1266",
+    slugPath:
+      "Kasseroller-Stegepander/Stainless-Steel-Steaming-Rack-Sammenlign-Priser",
+    label: "Dampstativ i rustfrit stål",
+  },
+  "Grandado dampkurv": {
+    productId: "3698358802",
+    categoryId: "1266",
+    slugPath:
+      "Kasseroller-Stegepander/Grandado-Dampkurv-i-Rustfrit-Staal-Sammenlign-Priser",
+    label: "Grandado dampkurv i rustfrit stål",
+  },
+  "Instant Pot tætningsring 6/8 L": {
+    productId: "3738854046",
+    categoryId: "249",
+    slugPath:
+      "Madkogere/Instant-Pot-Silikone-Taetningsring-til-Instant-Pot-Elektrisk-Trykkoger-6-8-L-Roed-Sammenlign-Priser",
+    label: "Instant Pot silikonering 6/8 L",
+  },
+  "Nostik silikone bagemåtte": {
+    productId: "3208165102",
+    categoryId: "1268",
+    slugPath:
+      "Bagetilbehoer/Nostik-Bagemaatte-i-Silikone-38-x-58-cm-Sammenlign-Priser",
+    label: "Nostik silikonebagemåtte",
+  },
+  "Otego silikone bagemåtte": {
+    productId: "3402129993",
+    categoryId: "1268",
+    slugPath: "Bagetilbehoer/Otego-Silikone-Non-Stick-40x60-cm-Sammenlign-Priser",
+    label: "Otego silikone bagemåtte 40×60",
+  },
+  "OBH Nordica Easy Grind": {
+    productId: "3503083",
+    categoryId: "621",
+    slugPath: "Kaffekvaerne/OBH-Nordica-Easy-Grind-GD4008S0-Sammenlign-Priser",
+    label: "OBH Nordica Easy Grind",
+  },
+  "Kamille elektrisk krydderikværn": {
+    productId: "3709182470",
+    categoryId: "461",
+    slugPath:
+      "Koekkentilbehoer/Kamille-7061-Elektrisk-Krydderikvaern-Sammenlign-Priser",
+    label: "Kamille 7061 elektrisk krydderikværn",
+  },
+  "Wellgro sylteglas skruelåg": {
+    productId: "3630178499",
+    categoryId: "461",
+    slugPath:
+      "Koekkentilbehoer/Wellgro-Sylteglas-Med-Skruelaag-400-ml-4-Pak-Roed-Koekkenbeholder-Sammenlign-Priser",
+    label: "Wellgro sylteglas med skruelåg 400 ml",
+  },
+  "Steel Function syltetragt": {
+    productId: "3311776282",
+    categoryId: "461",
+    slugPath:
+      "Koekkentilbehoer/Steel-Function-Tragt-i-rustfrit-staal-OE-10.5-cm-Soelv-Sammenlign-Priser",
+    label: "Steel Function ståltragt 10,5 cm",
+  },
+  "INF ståltragte": {
+    productId: "3403396666",
+    categoryId: "461",
+    slugPath:
+      "Koekkentilbehoer/INF-304-Rustfri-Staaltragte-Paafyldning-Flasker-3-Stoerrelse-3-Delt-Tragt-3stk-Sammenlign-Priser",
+    label: "INF rustfri ståltragte, 3 stk.",
+  },
+  "Arebos konserveringsmaskine": {
+    productId: "3402117717",
+    categoryId: "249",
+    slugPath:
+      "Madkogere/Arebos-Automatisk-Konserveringsmaskine-28L-Thermostat-Sammenlign-Priser",
+    label: "Arebos konserveringsmaskine 28 L",
+  },
+  "Weck henkogningsautomat": {
+    productId: "3524429219",
+    categoryId: "249",
+    slugPath: "Madkogere/Weck-Einkochautomat-WAT-15-A-Emaille-Sammenlign-Priser",
+    label: "Weck Einkochautomat WAT 15 A",
+  },
+  "Kenwood FDP22.130GY": {
+    productId: "3203651298",
+    categoryId: "1244",
+    slugPath:
+      "Koekkenmaskiner-Foodprocessorer/Kenwood-FDP22.130GY-Sammenlign-Priser",
+    label: "Kenwood FDP22.130GY",
+  },
+  "Ninja BN650EU": {
+    productId: "3200041824",
+    categoryId: "1244",
+    slugPath: "Koekkenmaskiner-Foodprocessorer/Ninja-BN650EU-Sammenlign-Priser",
+    label: "Ninja BN650EU",
+  },
+  "Wilfa FP1B-1000": {
+    productId: "3207890285",
+    categoryId: "1244",
+    slugPath:
+      "Koekkenmaskiner-Foodprocessorer/Wilfa-FP1B-1000-Sammenlign-Priser",
+    label: "Wilfa FP1B-1000",
+  },
+  "Osti ostehøvl": {
+    productId: "3201697448",
+    categoryId: "461",
+    label: "Osti ostehøvl",
+  },
+  "Boska ostehøvl": {
+    productId: "3415748791",
+    categoryId: "461",
+    slugPath: "Koekkentilbehoer/Boska-Amigo-Kaesereibe-Reibe-Sammenlign-Priser",
+    label: "Boska Amigo ostehøvl",
+  },
+  "Joseph Joseph JuiceMax": {
+    productId: "3200181254",
+    categoryId: "83",
+    slugPath:
+      "Juicere/Joseph-Joseph-JuiceMax-Dual-Action-Juicer-Sammenlign-Priser",
+    label: "Joseph Joseph JuiceMax citruspresser",
+  },
+  "Hendi citruspresser": {
+    productId: "3403373830",
+    categoryId: "83",
+    slugPath: "Juicere/Hendi-Citruspresser-Rustfrit-Staal-Sammenlign-Priser",
+    label: "Hendi citruspresser i rustfrit stål",
+  },
 };
 
 /** Match frontmatter productName til PriceRunner-katalog (præcis eller præfiks). */

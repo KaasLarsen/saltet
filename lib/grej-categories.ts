@@ -132,8 +132,17 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "vaelg-trykkoger",
     "bedste-trykkoger",
     "trykkoger-vs-slowcooker",
+    "trykkoger-tilbehoer",
+    "dampkurv-trykkoger",
+    "taetningsring-trykkoger",
   ],
-  dehydrator: ["vaelg-dehydrator", "dehydrator-koebsguide"],
+  dehydrator: [
+    "vaelg-dehydrator",
+    "dehydrator-koebsguide",
+    "frugtlaeder-ark",
+    "pulverkvaern-dehydrator",
+    "dehydrator-vs-ovn",
+  ],
   fermentering: [
     "vaelg-fermentering",
     "fermenteringsglas",
@@ -161,7 +170,22 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "roegpistol-smoking-gun",
     "laksekniv-fleksibel",
   ],
-  sylte: ["sildekrukker-patentglas", "fermenteringsglas"],
+  sylte: [
+    "sildekrukker-patentglas",
+    "fermenteringsglas",
+    "sylteglas-skruelaag",
+    "syltetragt-og-paafyldning",
+    "sylte-vandbad",
+    "mandolinjern",
+  ],
+  antipasti: [
+    "foodprocessor-antipasti",
+    "ostehoevl",
+    "citruspresser",
+    "microplane-vs-kasserivejern",
+    "mandolinjern",
+    "stavblender",
+  ],
   dips: [
     "vaelg-stavblender",
     "vaelg-koldroegning",
@@ -218,6 +242,8 @@ export const GREJ_CATEGORY_NAV = [
   { slug: "trykkoger", name: "Trykkoger" },
   { slug: "dehydrator", name: "Dehydrator" },
   { slug: "fermentering", name: "Fermentering" },
+  { slug: "sylte", name: "Sylte" },
+  { slug: "antipasti", name: "Antipasti" },
 ] as const;
 
 export type GrejCategoryNavSlug = (typeof GREJ_CATEGORY_NAV)[number]["slug"];
