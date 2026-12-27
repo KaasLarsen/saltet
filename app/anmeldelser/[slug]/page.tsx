@@ -98,18 +98,29 @@ export default async function AnmeldelsePage({ params }: AnmeldelsePageProps) {
       <JsonLd data={jsonLd} />
 
       <article>
-        <div className="relative aspect-[16/10] w-full overflow-hidden bg-iron md:aspect-[21/9] md:max-h-[520px]">
+        <div
+          className={`relative aspect-[16/10] w-full overflow-hidden md:aspect-[21/9] md:max-h-[520px] ${
+            item.productShot ? "bg-white" : "bg-iron"
+          }`}
+        >
           <Image
             src={item.image}
             alt={item.imageAlt}
             fill
             quality={75}
-            className="object-cover"
+            className={item.productShot ? "object-contain p-6 md:p-10" : "object-cover"}
             sizes="100vw"
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-stone via-transparent to-iron/40" />
+          {item.productShot ? null : (
+            <div className="absolute inset-0 bg-gradient-to-t from-stone via-transparent to-iron/40" />
+          )}
         </div>
+        {item.imageCredit ? (
+          <p className="bg-stone px-5 pt-3 text-center text-[11px] font-bold uppercase tracking-[0.14em] text-bone/40 md:px-8">
+            {item.imageCredit}
+          </p>
+        ) : null}
 
         <div className="mx-auto max-w-5xl px-5 md:px-8">
           <div className="mx-auto max-w-2xl py-10 md:py-14">

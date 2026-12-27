@@ -621,9 +621,11 @@ export const PRICERUNNER_PRODUCTS: Record<string, PriceRunnerProduct> = {
     label: "Køkkenpincet",
   },
   "Moccamaster KBG Select": {
-    productId: "4090783",
+    productId: "3201373918",
     categoryId: "82",
-    label: "Moccamaster Select KBG741",
+    slugPath:
+      "Kaffemaskiner/Moccamaster-KBG-741-SSB-Select-Brushed-Silver-Sammenlign-Priser",
+    label: "Moccamaster KBG Select børstet stål",
   },
   "Sage Barista Express": {
     productId: "3042458",
