@@ -524,6 +524,64 @@ export const PROSHOP_PRODUCTS = {
     "https://www.proshop.dk/Grill-og-tilbehoer/Ninja-Woodfire-Electric-BBQ-Grill-Smoker/3254512",
   ninjaWoodfireProXl:
     "https://www.proshop.dk/Grill-og-tilbehoer/Ninja-Woodfire-Pro-Connect-XL-Electric-BBQ-Grill-Smoker/3350444",
+  philipsEp2334:
+    "https://www.proshop.dk/Kaffe-og-Espresso/Philips-Series-2300-EP2334-automatic-coffee-machine-with-cappuccinatore-15-bar-blackshiny-cashmere-gray/3241074",
+  philipsEp3321:
+    "https://www.proshop.dk/Kaffe-og-Espresso/Philips-3300-series-EP3321-automatic-coffee-machine-with-milk-frother-15-bar-black-lacquered/3314846",
+  philipsEp5447:
+    "https://www.proshop.dk/Kaffe-og-Espresso/Philips-5400-series-EP5447-automatic-coffee-machine-with-cappuccinatore-15-bar-black/3265979",
+  delonghiMagnificaS:
+    "https://www.proshop.dk/Kaffe-og-Espresso/DeLonghi-Magnifica-S-ECAM-22110SB/2338933",
+  sageBaristaExpress:
+    "https://www.proshop.dk/Kaffe-og-Espresso/Sage-SES875BTR-Barista-Express-Espresso-machine-Black-Truffle/3444372",
+  sageBaristaPro:
+    "https://www.proshop.dk/Kaffe-og-Espresso/Sage-Barista-Pro-SES-878-BSS-Soelv/2884181",
+  severinSm3585:
+    "https://www.proshop.dk/Kaffe-og-Espresso/SEVERIN-SM-3585-Spuma-500-milk-frother-brushed-stainless-steelblack/2932921",
+  smegMff11:
+    "https://www.proshop.dk/Kaffe-og-Espresso/SMEG-50s-Style-MFF11CREU-milk-frother-cream/3373509",
+  kenwoodChefXlKvl4100s:
+    "https://www.proshop.dk/Koekkenmaskiner-Foodprocessor/Kenwood-Koekkenmaskine-KVL4100S-Chef-XL/2675120",
+  kitchenaidArtisan5ksm125:
+    "https://www.proshop.dk/Koekkenmaskiner-Foodprocessor/KitchenAid-Koekkenmaskine-5KSM125ECU-Artisan-Contour-Silver/2587472",
+  kitchenaidArtisan5ksm175:
+    "https://www.proshop.dk/Koekkenmaskiner-Foodprocessor/KitchenAid-Koekkenmaskine-5KSM175EDR-Artisan-47-L-Dried-rose/2878789",
+  ninjaCrispi4i1:
+    "https://www.proshop.dk/Airfryer/Ninja-Crispi-FN101EUGY-Cyberspace-Blue/3423219",
+  ninjaCrispiPro:
+    "https://www.proshop.dk/Airfryer/Ninja-CRISPi-PRO-AS101EUGY-Ash-Grey/3545035",
+  ninjaDoubleStackXl:
+    "https://www.proshop.dk/Airfryer/Ninja-SL400EU/3271504",
+  ninjaFlexdrawerAf500:
+    "https://www.proshop.dk/Airfryer/Ninja-AF500EU-Flex-Drawer/3243985",
+  ninjaFoodiMaxDualZoneAf400:
+    "https://www.proshop.dk/Airfryer/Ninja-Foodi-MAX-Dual-Zone-AF400EU-black/3100073",
+  ninjaMaxProAf180:
+    "https://www.proshop.dk/Airfryer/Ninja-Foodi-AF180EU/3243982",
+  ninjaFoodiMaxSmartlid:
+    "https://www.proshop.dk/Multicooker/Ninja-Foodi-Max-14-in-1-Smartlid-Multi-cooker/3077677",
+  obhNordicaEasyFryMega:
+    "https://www.proshop.dk/Airfryer/OBH-Nordica-Easy-Fry-Mega-75L-Detachable-front-w-Baking-tray-Coal/3533837",
+  cosoriDualBlazeTwinfry:
+    "https://www.proshop.dk/Airfryer/Cosori-Dual-Blaze-Twinfry-Chef-Edition/3473462",
+  ooniKoda12:
+    "https://www.proshop.dk/Broedrister/Ooni-Broedrister-Koda-12-pizzaovn-til-gas-30-mbar/2998247",
+  philipsHd9880Combi7000:
+    "https://www.proshop.dk/Airfryer/Philips-7000-Series-HD9880-Airfryer-Combi-XXL/3250562",
+  philipsNa352DualBasket:
+    "https://www.proshop.dk/Airfryer/Philips-Series-3000-NA352-charcoal-greycopper/3310246",
+  philipsNa555DualBasket:
+    "https://www.proshop.dk/Andre-koekkenapparater/Philips-Series-5000-NA555-double-hot-air-fryer-silver/3395680",
+  taurusSteakMax2600:
+    "https://www.proshop.dk/Bordgrill/Taurus-Flat-Griddle-Steakmax-2600/3373824",
+  tefalDualEasyFryEy901n:
+    "https://www.proshop.dk/Andre-koekkenapparater/Tefal-Dual-Easy-Fry-EY901N10-double-hot-air-fryer-black/3542568",
+  tefalEasyFryGrillPrecisionEy5058:
+    "https://www.proshop.dk/Andre-koekkenapparater/Tefal-Easy-Fry-Grill-EY505815-hot-air-fryergrill-black/3264839",
+  tefalSecure5Neo:
+    "https://www.proshop.dk/Andre-koekkenapparater/Tefal-Secure-5-Neo-6-L/2776817",
+  xiaomiSmartAirFryer65l:
+    "https://www.proshop.dk/Airfryer/Xiaomi-Smart-Air-Fryer-65L-White/3226945",
 } as const;
 
 /** KitchenOne — Instant Pot / trykkogere */

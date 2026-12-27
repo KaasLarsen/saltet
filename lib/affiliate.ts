@@ -4082,6 +4082,369 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
     grejSlugs: ["vaelg-roeremaskine", "spiral-vs-planetarisk-roeremaskine"],
   },
 
+  "proshop-philips-ep2334": {
+    id: "proshop-philips-ep2334",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.philipsEp2334
+    ),
+    label: "Philips Series 2300 EP2334",
+    merchant: "Proshop",
+    description:
+      "LatteGo og cappuccino på knap. Samme Series 2300 som i anmeldelsen.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-philips-ep3321": {
+    id: "proshop-philips-ep3321",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.philipsEp3321
+    ),
+    label: "Philips 3300 Series EP3321",
+    merchant: "Proshop",
+    description:
+      "Klassisk mælkeskummer og sortlakeret front. Samme EP3321 som i anmeldelsen.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-philips-ep5447": {
+    id: "proshop-philips-ep5447",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.philipsEp5447
+    ),
+    label: "Philips 5400 Series EP5447",
+    merchant: "Proshop",
+    description:
+      "Profiler, LatteGo og flere drikke. Samme EP5447 som i anmeldelsen.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-delonghi-magnifica-s": {
+    id: "proshop-delonghi-magnifica-s",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.delonghiMagnificaS
+    ),
+    label: "De'Longhi Magnifica S ECAM 22.110.SB",
+    merchant: "Proshop",
+    description:
+      "Stålfront og manuel mælkeskummer. Samme ECAM 22.110.SB som i anmeldelsen.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-sage-barista-express": {
+    id: "proshop-sage-barista-express",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.sageBaristaExpress
+    ),
+    label: "Sage Barista Express",
+    merchant: "Proshop",
+    description:
+      "Indbygget kværn, portafilter og damparm. Proshop sælger den som SES875.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-sage-barista-pro": {
+    id: "proshop-sage-barista-pro",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.sageBaristaPro
+    ),
+    label: "Sage Barista Pro",
+    merchant: "Proshop",
+    description:
+      "Hurtigere opvarmning og LCD. Samme Barista Pro, her som SES 878 i sølv.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-severin-sm-3585": {
+    id: "proshop-severin-sm-3585",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.severinSm3585
+    ),
+    label: "Severin SM 3585 Spuma 500",
+    merchant: "Proshop",
+    description:
+      "Induktionskande til varm og kold skum. Samme SM 3585 som i anmeldelsen.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-smeg-mff11": {
+    id: "proshop-smeg-mff11",
+    href: partnerAdsProductUrl(PROSHOP_BANNER_ID, PROSHOP_PRODUCTS.smegMff11),
+    label: "Smeg MFF11",
+    merchant: "Proshop",
+    description:
+      "50's Style-mælkeskummer i creme, tættest på det lyse anmeldelsesfoto.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-kenwood-chef-xl-kvl4100s": {
+    id: "proshop-kenwood-chef-xl-kvl4100s",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.kenwoodChefXlKvl4100s
+    ),
+    label: "Kenwood Chef XL KVL4100S",
+    merchant: "Proshop",
+    description: "6,7 L skål og 1200 W. Samme Chef XL som i anmeldelsen.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-kitchenaid-artisan-5ksm125": {
+    id: "proshop-kitchenaid-artisan-5ksm125",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.kitchenaidArtisan5ksm125
+    ),
+    label: "KitchenAid Artisan 5KSM125",
+    merchant: "Proshop",
+    description:
+      "4,8 L Artisan i Contour Silver. Samme 5KSM125 som i anmeldelsen.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-kitchenaid-artisan-5ksm175": {
+    id: "proshop-kitchenaid-artisan-5ksm175",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.kitchenaidArtisan5ksm175
+    ),
+    label: "KitchenAid Artisan 5KSM175",
+    merchant: "Proshop",
+    description:
+      "4,7 L Artisan i dried rose, samme farve som anmeldelsesfotoet.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-ninja-crispi-4-i-1": {
+    id: "proshop-ninja-crispi-4-i-1",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.ninjaCrispi4i1
+    ),
+    label: "Ninja CRISPi FN101",
+    merchant: "Proshop",
+    description:
+      "Glasbeholdere og PowerPod. Samme CRISPi 4-i-1 som i anmeldelsen.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-ninja-crispi-pro": {
+    id: "proshop-ninja-crispi-pro",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.ninjaCrispiPro
+    ),
+    label: "Ninja CRISPi PRO AS101",
+    merchant: "Proshop",
+    description:
+      "5,7 L glas og gråt kabinet. Samme CRISPi PRO som i anmeldelsen.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-ninja-double-stack-xl": {
+    id: "proshop-ninja-double-stack-xl",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.ninjaDoubleStackXl
+    ),
+    label: "Ninja Double Stack SL400",
+    merchant: "Proshop",
+    description: "To zoner oven på hinanden. Samme SL400EU som i anmeldelsen.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-ninja-flexdrawer-af500": {
+    id: "proshop-ninja-flexdrawer-af500",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.ninjaFlexdrawerAf500
+    ),
+    label: "Ninja FlexDrawer AF500",
+    merchant: "Proshop",
+    description:
+      "10,4 L MegaZone eller to skuffer. Samme sorte AF500EU som i anmeldelsen.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-ninja-foodi-max-dual-zone-af400": {
+    id: "proshop-ninja-foodi-max-dual-zone-af400",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.ninjaFoodiMaxDualZoneAf400
+    ),
+    label: "Ninja Foodi MAX Dual Zone AF400",
+    merchant: "Proshop",
+    description: "To zoner på 4,75 L. Samme AF400EU som i anmeldelsen.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-ninja-max-pro-af180": {
+    id: "proshop-ninja-max-pro-af180",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.ninjaMaxProAf180
+    ),
+    label: "Ninja AF180",
+    merchant: "Proshop",
+    description: "6,2 L kurv og 2000 W. Samme AF180EU som i anmeldelsen.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-ninja-foodi-max-smartlid": {
+    id: "proshop-ninja-foodi-max-smartlid",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.ninjaFoodiMaxSmartlid
+    ),
+    label: "Ninja Foodi MAX SmartLid OL750",
+    merchant: "Proshop",
+    description:
+      "Tryk, airfry og kombi-damp under ét låg. Samme OL750EU med 7,5 L.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-obh-nordica-easy-fry-mega": {
+    id: "proshop-obh-nordica-easy-fry-mega",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.obhNordicaEasyFryMega
+    ),
+    label: "OBH Nordica Easy Fry Mega 7,5 L",
+    merchant: "Proshop",
+    description:
+      "7,5 L og aftagelig front. Samme Easy Fry Mega som i anmeldelsen.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-cosori-dual-blaze-twinfry": {
+    id: "proshop-cosori-dual-blaze-twinfry",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.cosoriDualBlazeTwinfry
+    ),
+    label: "Cosori Dual Blaze TwinFry",
+    merchant: "Proshop",
+    description:
+      "10 L og to kurve. Chef Edition, ikke den mindre TwinFry Compact.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-ooni-koda-12": {
+    id: "proshop-ooni-koda-12",
+    href: partnerAdsProductUrl(PROSHOP_BANNER_ID, PROSHOP_PRODUCTS.ooniKoda12),
+    label: "Ooni Koda 12",
+    merchant: "Proshop",
+    description:
+      "Gasovn til én 12-tommer pizza. Samme Koda 12 som i anmeldelsen.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-philips-hd9880-combi-7000": {
+    id: "proshop-philips-hd9880-combi-7000",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.philipsHd9880Combi7000
+    ),
+    label: "Philips HD9880 Combi XXL",
+    merchant: "Proshop",
+    description: "8,3 L combi-airfryer. Samme HD9880 som i anmeldelsen.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-philips-na352-dual-basket": {
+    id: "proshop-philips-na352-dual-basket",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.philipsNa352DualBasket
+    ),
+    label: "Philips NA352 Dual Basket",
+    merchant: "Proshop",
+    description:
+      "Asymmetriske skuffer i charcoal og kobber. Samme NA352 som i anmeldelsen.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-philips-na555-dual-basket": {
+    id: "proshop-philips-na555-dual-basket",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.philipsNa555DualBasket
+    ),
+    label: "Philips NA555 Dual Basket",
+    merchant: "Proshop",
+    description: "9 L dobbelt airfryer i sølv. Samme NA555 som i anmeldelsen.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-taurus-steak-max-2600": {
+    id: "proshop-taurus-steak-max-2600",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.taurusSteakMax2600
+    ),
+    label: "Taurus Steakmax 2600",
+    merchant: "Proshop",
+    description: "Flad grillplade på 2600 W. Samme Steakmax som i anmeldelsen.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-tefal-dual-easy-fry-ey901n": {
+    id: "proshop-tefal-dual-easy-fry-ey901n",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.tefalDualEasyFryEy901n
+    ),
+    label: "Tefal Dual Easy Fry EY901N",
+    merchant: "Proshop",
+    description: "To skuffer og 8,3 L. Samme EY901N som i anmeldelsen.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-tefal-easy-fry-grill-precision-ey5058": {
+    id: "proshop-tefal-easy-fry-grill-precision-ey5058",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.tefalEasyFryGrillPrecisionEy5058
+    ),
+    label: "Tefal Easy Fry & Grill EY5058",
+    merchant: "Proshop",
+    description:
+      "Airfry og grill i samme maskine. Samme EY5058 som i anmeldelsen.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-tefal-secure-5-neo": {
+    id: "proshop-tefal-secure-5-neo",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.tefalSecure5Neo
+    ),
+    label: "Tefal Secure 5 Neo 6 L",
+    merchant: "Proshop",
+    description:
+      "Trykkoger på 6 L i rustfrit stål. Samme Secure 5 Neo som i anmeldelsen.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+  "proshop-xiaomi-smart-air-fryer-65l": {
+    id: "proshop-xiaomi-smart-air-fryer-65l",
+    href: partnerAdsProductUrl(
+      PROSHOP_BANNER_ID,
+      PROSHOP_PRODUCTS.xiaomiSmartAirFryer65l
+    ),
+    label: "Xiaomi Smart Air Fryer 6,5 L",
+    merchant: "Proshop",
+    description: "6,5 L i hvid, samme farve som anmeldelsesfotoet.",
+    ctaLabel: "Se hos Proshop",
+    variant: "grej",
+  },
+
   // --- Fase 2+ stubs (enabled: false indtil partneraftale) ---
   nemlig: {
     id: "nemlig",
