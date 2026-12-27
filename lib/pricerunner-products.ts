@@ -655,6 +655,25 @@ export const PRICERUNNER_PRODUCTS: Record<string, PriceRunnerProduct> = {
     slugPath: "Kaffemaskiner/Wilfa-Classic-Tall-CM2S-A125-Sammenlign-Priser",
     label: "Wilfa Classic Tall CM2S-A125",
   },
+  "Philips Series 2200 EP2220": {
+    productId: "5062018",
+    categoryId: "82",
+    slugPath: "Kaffemaskiner/Philips-Series-2200-EP2220-10-Sammenlign-Priser",
+    label: "Philips Series 2200 EP2220/10",
+  },
+  "Philips Series 2300 EP2334": {
+    productId: "3213890031",
+    categoryId: "82",
+    slugPath:
+      "Kaffemaskiner/Philips-Series-2300-Fuldautomatisk-Espressomaskine-EP2330-10-Sammenlign-Priser",
+    label: "Philips Series 2300 LatteGo",
+  },
+  "Philips Series 5400 EP5447": {
+    productId: "5309706",
+    categoryId: "82",
+    slugPath: "Kaffemaskiner/Philips-Series-5400-EP5447-Sammenlign-Priser",
+    label: "Philips Series 5400 EP5447/90",
+  },
   "RIG-TIG Foodie mælkeskummer": {
     productId: "3433754640",
     categoryId: "82",
