@@ -670,6 +670,12 @@ export const PRICERUNNER_PRODUCTS: Record<string, PriceRunnerProduct> = {
       "Kaffemaskiner/Philips-Series-2300-Fuldautomatisk-Espressomaskine-EP2330-10-Sammenlign-Priser",
     label: "Philips Series 2300 LatteGo",
   },
+  "Philips Series 3300 EP3347": {
+    productId: "3213889021",
+    categoryId: "82",
+    slugPath: "Kaffemaskiner/Philips-EP3347-90-Sammenlign-Priser",
+    label: "Philips Series 3300 EP3347/90",
+  },
   "Philips Series 5400 EP5447": {
     productId: "5309706",
     categoryId: "82",
