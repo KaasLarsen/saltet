@@ -21,12 +21,59 @@ export const AFFILIATE_FEED_IMAGES: Record<string, string> = {
    * Proshop — feed 67757/1399.
    * CDN (`www.proshop.dk/Images/…`) giver 403 uden browser-UA, så billederne
    * er cached lokalt fra feedets billedurl (produkt-id i filnavnet).
+   * Smeg MFF11 creme og CRISPi PRO havde tom billedurl i feedet; kortene
+   * bruger anmeldelsens produktfoto af samme model.
    */
   "meater-plus": "/affiliate/proshop/meater-plus.jpg",
   "meater-pro": "/affiliate/proshop/meater-pro.jpg",
   "meater-pro-duo": "/affiliate/proshop/meater-pro-duo.png",
   "ninja-woodfire": "/affiliate/proshop/ninja-woodfire.jpg",
   "ninja-woodfire-pro-xl": "/affiliate/proshop/ninja-woodfire-pro-xl.jpg",
+  "proshop-philips-ep2334": "/affiliate/proshop/proshop-philips-ep2334.jpg",
+  "proshop-philips-ep3321": "/affiliate/proshop/proshop-philips-ep3321.jpg",
+  "proshop-philips-ep5447": "/affiliate/proshop/proshop-philips-ep5447.jpg",
+  "proshop-delonghi-magnifica-s": "/affiliate/proshop/proshop-delonghi-magnifica-s.jpg",
+  "proshop-sage-barista-express": "/affiliate/proshop/proshop-sage-barista-express.jpg",
+  "proshop-sage-barista-pro": "/affiliate/proshop/proshop-sage-barista-pro.jpg",
+  "proshop-severin-sm-3585": "/affiliate/proshop/proshop-severin-sm-3585.jpg",
+  "proshop-smeg-mff11": "/affiliate/proshop/proshop-smeg-mff11.jpg",
+  "proshop-kenwood-chef-xl-kvl4100s":
+    "/affiliate/proshop/proshop-kenwood-chef-xl-kvl4100s.jpg",
+  "proshop-kitchenaid-artisan-5ksm125":
+    "/affiliate/proshop/proshop-kitchenaid-artisan-5ksm125.jpg",
+  "proshop-kitchenaid-artisan-5ksm175":
+    "/affiliate/proshop/proshop-kitchenaid-artisan-5ksm175.jpg",
+  "proshop-ninja-crispi-4-i-1": "/affiliate/proshop/proshop-ninja-crispi-4-i-1.jpg",
+  "proshop-ninja-crispi-pro": "/affiliate/proshop/proshop-ninja-crispi-pro.jpg",
+  "proshop-ninja-double-stack-xl":
+    "/affiliate/proshop/proshop-ninja-double-stack-xl.jpg",
+  "proshop-ninja-flexdrawer-af500":
+    "/affiliate/proshop/proshop-ninja-flexdrawer-af500.jpg",
+  "proshop-ninja-foodi-max-dual-zone-af400":
+    "/affiliate/proshop/proshop-ninja-foodi-max-dual-zone-af400.jpg",
+  "proshop-ninja-max-pro-af180": "/affiliate/proshop/proshop-ninja-max-pro-af180.jpg",
+  "proshop-ninja-foodi-max-smartlid":
+    "/affiliate/proshop/proshop-ninja-foodi-max-smartlid.jpg",
+  "proshop-obh-nordica-easy-fry-mega":
+    "/affiliate/proshop/proshop-obh-nordica-easy-fry-mega.jpg",
+  "proshop-cosori-dual-blaze-twinfry":
+    "/affiliate/proshop/proshop-cosori-dual-blaze-twinfry.jpg",
+  "proshop-ooni-koda-12": "/affiliate/proshop/proshop-ooni-koda-12.jpg",
+  "proshop-philips-hd9880-combi-7000":
+    "/affiliate/proshop/proshop-philips-hd9880-combi-7000.jpg",
+  "proshop-philips-na352-dual-basket":
+    "/affiliate/proshop/proshop-philips-na352-dual-basket.jpg",
+  "proshop-philips-na555-dual-basket":
+    "/affiliate/proshop/proshop-philips-na555-dual-basket.jpg",
+  "proshop-taurus-steak-max-2600":
+    "/affiliate/proshop/proshop-taurus-steak-max-2600.jpg",
+  "proshop-tefal-dual-easy-fry-ey901n":
+    "/affiliate/proshop/proshop-tefal-dual-easy-fry-ey901n.jpg",
+  "proshop-tefal-easy-fry-grill-precision-ey5058":
+    "/affiliate/proshop/proshop-tefal-easy-fry-grill-precision-ey5058.jpg",
+  "proshop-tefal-secure-5-neo": "/affiliate/proshop/proshop-tefal-secure-5-neo.jpg",
+  "proshop-xiaomi-smart-air-fryer-65l":
+    "/affiliate/proshop/proshop-xiaomi-smart-air-fryer-65l.jpg",
 
   // KitchenOne — feed 79283/1862
   "kitchenone-instant-pot":
