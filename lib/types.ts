@@ -219,6 +219,10 @@ export interface AnmeldelseFrontmatter {
   tags: string[];
   image: string;
   imageAlt: string;
+  /** Produktfoto på lys baggrund — vis hele maskinen i stedet for at beskære. */
+  productShot?: boolean;
+  /** Kreditering under heroen, fx partnerfoto. */
+  imageCredit?: string;
   publishedAt: string;
   updatedAt?: string;
   faq: AnmeldelseFaq[];
