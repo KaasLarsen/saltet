@@ -40,19 +40,20 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
   const showFilters = recipes.length >= MIN_RECIPES_FOR_FILTERS;
 
   return (
-    <div className="mx-auto max-w-5xl px-5 py-12 text-center md:px-8 md:py-16">
+    <div data-no-auto-ads="before" className="mx-auto max-w-5xl px-5 py-12 text-center md:px-8 md:py-16">
       <div
         id="adsense-listing-header"
-        className="adsense-keep-clear google-anno-skip"
+        className="google-anno-skip"
+        data-no-auto-ads="before|inside"
       >
-      <div className="flex justify-center">
-        <Breadcrumbs
-          items={[
-            { label: "Forside", href: "/" },
-            { label: "Opskrifter", href: "/opskrifter" },
-            { label: category.name },
-          ]}
-        />
+        <div className="flex justify-center">
+          <Breadcrumbs
+            items={[
+              { label: "Forside", href: "/" },
+              { label: "Opskrifter", href: "/opskrifter" },
+              { label: category.name },
+            ]}
+          />
       </div>
       <h1 className="break-words font-serif text-3xl uppercase tracking-wide text-bone sm:text-4xl md:text-5xl">
         {category.headline}

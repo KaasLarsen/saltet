@@ -18,6 +18,7 @@ import {
   getRelatedGuideRecipes,
   getRelatedGuides,
 } from "@/lib/guides";
+import { adsenseSlotFor, withInArticleAd } from "@/lib/adsense";
 import { formatDate } from "@/lib/format";
 import {
   absoluteUrl,
@@ -78,8 +79,8 @@ export default async function GuidePage({ params }: GuidePageProps) {
     <>
       <JsonLd data={jsonLd} />
 
-      <article>
-        <div className="relative aspect-[16/10] w-full overflow-hidden bg-iron md:aspect-[21/9] md:max-h-[520px]">
+      <article data-no-auto-ads="before">
+        <div data-no-auto-ads="all" className="relative aspect-[16/10] w-full overflow-hidden bg-iron md:aspect-[21/9] md:max-h-[520px]">
           <Image
             src={guide.image}
             alt={guide.imageAlt}
@@ -92,33 +93,34 @@ export default async function GuidePage({ params }: GuidePageProps) {
           <div className="absolute inset-0 bg-gradient-to-t from-stone via-transparent to-iron/40" />
         </div>
 
-        <div className="mx-auto max-w-5xl px-5 md:px-8">
-          <div className="mx-auto max-w-2xl py-10 md:py-14">
+        <div data-no-auto-ads="before" className="mx-auto max-w-5xl px-5 md:px-8">
+          <div data-no-auto-ads="before" className="mx-auto max-w-2xl py-10 md:py-14">
             <div
               id="adsense-article-header"
-              className="adsense-keep-clear google-anno-skip"
+              className="google-anno-skip"
+              data-no-auto-ads="before|inside"
             >
-            <div className="flex justify-center">
-              <Breadcrumbs
-                items={[
-                  { label: "Forside", href: "/" },
-                  { label: "Guides", href: "/guides" },
-                  { label: guide.title },
-                ]}
-              />
-            </div>
+              <div className="flex justify-center">
+                <Breadcrumbs
+                  items={[
+                    { label: "Forside", href: "/" },
+                    { label: "Guides", href: "/guides" },
+                    { label: guide.title },
+                  ]}
+                />
+              </div>
 
-            <header className="text-center">
-              <h1 className="font-serif text-4xl uppercase leading-tight tracking-wide text-bone md:text-5xl md:leading-[1.05]">
-                {guide.title}
-              </h1>
-              <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-bone/60">
-                {guide.description}
-              </p>
-              <p className="mt-4 text-[11px] font-bold uppercase tracking-[0.14em] text-smoke">
-                Opdateret {formatDate(guide.updatedAt ?? guide.publishedAt)}
-              </p>
-            </header>
+              <header className="text-center">
+                <h1 className="font-serif text-4xl uppercase leading-tight tracking-wide text-bone md:text-5xl md:leading-[1.05]">
+                  {guide.title}
+                </h1>
+                <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-bone/60">
+                  {guide.description}
+                </p>
+                <p className="mt-4 text-[11px] font-bold uppercase tracking-[0.14em] text-smoke">
+                  Opdateret {formatDate(guide.updatedAt ?? guide.publishedAt)}
+                </p>
+              </header>
             </div>
 
             {toc.length > 0 && (
@@ -144,13 +146,15 @@ export default async function GuidePage({ params }: GuidePageProps) {
               </nav>
             )}
 
-            <AdSenseInArticle />
-
             <div className="mt-10 text-left">
-              <GuideContent source={guide.content} />
+              <GuideContent
+                source={
+                  adsenseSlotFor("in-article")
+                    ? withInArticleAd(guide.content)
+                    : guide.content
+                }
+              />
             </div>
-
-            <AdSenseInArticle />
 
             {relatedGrej.length > 0 && (
               <section
@@ -199,6 +203,8 @@ export default async function GuidePage({ params }: GuidePageProps) {
               </section>
             )}
 
+            <AdSenseInArticle />
+
             <RecipeFaqSection items={guide.faq} />
           </div>
         </div>
@@ -229,9 +235,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
           </section>
         )}
 
-        <div className="mx-auto max-w-5xl px-5 md:px-8">
-          <AdSenseMultiplex />
-        </div>
+        <AdSenseMultiplex />
       </article>
     </>
   );

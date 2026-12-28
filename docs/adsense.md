@@ -4,15 +4,9 @@ Sitet loader Auto ads via scriptet i [`app/layout.tsx`](../app/layout.tsx). Manu
 
 ## 1. EU-samtykke
 
-Google kræver en certificeret CMP for personlige annoncer i EØS.
+Google kræver en certificeret CMP for personlige annoncer i EØS. Googles egen EU-samtykkebesked er allerede publiceret på dansk for saltet.dk. Den vedligeholdes i AdSense under **Privacy & messaging → European regulations**.
 
-1. Log ind på [AdSense](https://www.google.com/adsense/).
-2. Gå til **Privacy & messaging**.
-3. Opret **European regulations**-beskeden.
-4. Vælg saltet.dk, sprog **dansk**, og privatlivs-URL `https://saltet.dk/privatliv`.
-5. Publicér beskeden.
-
-Den eksisterende AdSense-kode viser beskeden. Footer, cookies og privatliv har linket **Privatlivs- og cookieindstillinger**, som genåbner valget.
+Knappen **Privatlivs- og cookieindstillinger** i footer, cookies og privatliv genåbner beskeden. Den vises kun for besøgende, som beskeden gælder for. Test den med `?fc=alwaysshow&fctype=gdpr` efter en URL.
 
 ## 2. Stram Auto ads
 
@@ -27,6 +21,8 @@ I **Annoncer → saltet.dk → Rediger**:
 - Når de manuelle enheder kører: slå **Find more ad placements on article pages** til.
 
 Koden markerer allerede header, genveje, opskriftskort, ingredienser, fremgangsmåde og fejl-matrix med `google-anno-skip`, så ad intent-links og chips ikke lander dér.
+
+Artikeloverskrifter, header, genveje og opskriftskort har desuden `data-no-auto-ads`, som holder in-page Auto ads ude. Google dokumenterer ikke attributten, så behold også **Excluded areas** i AdSense.
 
 ## 3. Opret manuelle enheder
 
@@ -43,7 +39,7 @@ Sæt værdierne i Vercel (Production) og deploy igen. Uden slot-id renderer site
 
 Placering:
 
-- In-article: opskrift efter intro og efter fremgangsmåde; guide/anmeldelse efter intro og efter brødtekst; fejlfinding efter titel og efter matrix.
+- In-article: opskrift efter intro og efter fremgangsmåde; guide før anden sektion og før FAQ; fejlfinding efter intro og efter matrix; anmeldelse før FAQ, efter købslinks.
 - In-feed: efter 6 kort i opskriftsgitre.
 - Display: forside efter genveje, og under listing-overskrift.
 - Multiplex: nederst på artikel-, grej- og anmeldelsessider.

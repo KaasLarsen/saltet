@@ -16,7 +16,10 @@ export function RecipeCard({ recipe, priority = false }: RecipeCardProps) {
   const href = `/opskrifter/${recipe.category}/${recipe.slug}`;
 
   return (
-    <article className="google-anno-skip min-w-0 text-center sm:text-left">
+    <article
+      className="google-anno-skip min-w-0 text-center sm:text-left"
+      data-no-auto-ads="inside"
+    >
       <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border-2 border-bone/20 bg-ash shadow-[4px_4px_0_0_rgba(212,255,0,0.35)] transition-[transform,box-shadow,border-color] duration-300 has-[a:hover]:-translate-y-1 has-[a:hover]:border-herb has-[a:hover]:shadow-[6px_6px_0_0_rgba(212,255,0,0.7)]">
         <Link href={href} className="group absolute inset-0 block">
           {/* eslint-disable-next-line @next/next/no-img-element -- grid CDN budget: skip optimizer */}

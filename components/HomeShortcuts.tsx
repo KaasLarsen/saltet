@@ -70,6 +70,7 @@ export function HomeShortcuts() {
     <section
       className="google-anno-skip border-y border-bone/10 bg-ash/50"
       aria-label="Hurtige genveje"
+      data-no-auto-ads="inside"
     >
       <div
         className={`mx-auto grid max-w-5xl grid-cols-2 gap-3 px-5 py-8 md:gap-4 md:px-8 md:py-10 ${columnsClass}`}

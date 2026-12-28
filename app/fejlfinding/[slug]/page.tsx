@@ -75,40 +75,39 @@ export default async function FejlfindingPage({
     <>
       <JsonLd data={jsonLd} />
 
-      <article>
-        <div className="mx-auto max-w-5xl px-5 md:px-8">
-          <div className="mx-auto max-w-2xl py-10 md:py-14">
+      <article data-no-auto-ads="before">
+        <div data-no-auto-ads="before" className="mx-auto max-w-5xl px-5 md:px-8">
+          <div data-no-auto-ads="before" className="mx-auto max-w-2xl py-10 md:py-14">
             <div
               id="adsense-article-header"
-              className="adsense-keep-clear google-anno-skip"
+              className="google-anno-skip"
+              data-no-auto-ads="before|inside"
             >
-            <div className="flex justify-center">
-              <Breadcrumbs
-                items={[
-                  { label: "Forside", href: "/" },
-                  { label: "Fejlfinding", href: "/fejlfinding" },
-                  { label: item.title },
-                ]}
-              />
-            </div>
+              <div className="flex justify-center">
+                <Breadcrumbs
+                  items={[
+                    { label: "Forside", href: "/" },
+                    { label: "Fejlfinding", href: "/fejlfinding" },
+                    { label: item.title },
+                  ]}
+                />
+              </div>
 
-            <header className="text-center">
-              <p className="mb-4 inline-flex rotate-[-2deg] rounded-lg border-2 border-iron bg-wood px-3 py-1 text-[11px] font-bold uppercase tracking-[0.18em] text-iron">
-                {gearName} · Fejlfinding
-              </p>
-              <h1 className="font-serif text-4xl uppercase leading-tight tracking-wide text-bone md:text-5xl md:leading-[1.05]">
-                {item.title}
-              </h1>
-              <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-bone/60">
-                {item.description}
-              </p>
-              <p className="mt-4 text-[11px] font-bold uppercase tracking-[0.14em] text-smoke">
-                Opdateret {formatDate(item.updatedAt ?? item.publishedAt)}
-              </p>
-            </header>
+              <header className="text-center">
+                <p className="mb-4 inline-flex rotate-[-2deg] rounded-lg border-2 border-iron bg-wood px-3 py-1 text-[11px] font-bold uppercase tracking-[0.18em] text-iron">
+                  {gearName} · Fejlfinding
+                </p>
+                <h1 className="font-serif text-4xl uppercase leading-tight tracking-wide text-bone md:text-5xl md:leading-[1.05]">
+                  {item.title}
+                </h1>
+                <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-bone/60">
+                  {item.description}
+                </p>
+                <p className="mt-4 text-[11px] font-bold uppercase tracking-[0.14em] text-smoke">
+                  Opdateret {formatDate(item.updatedAt ?? item.publishedAt)}
+                </p>
+              </header>
             </div>
-
-            <AdSenseInArticle />
 
             <div className="mt-10">
               <FailSuccessCompare
@@ -134,6 +133,8 @@ export default async function FejlfindingPage({
                 {item.content}
               </p>
             ) : null}
+
+            <AdSenseInArticle />
 
             <div className="mt-10">
               <h2 className="mb-6 text-center font-serif text-2xl uppercase tracking-wide text-bone">
@@ -192,7 +193,6 @@ export default async function FejlfindingPage({
                 </div>
               </section>
             ) : null}
-
           </div>
         </div>
 
@@ -225,9 +225,7 @@ export default async function FejlfindingPage({
           </section>
         ) : null}
 
-        <div className="mx-auto max-w-5xl px-5 md:px-8">
-          <AdSenseMultiplex />
-        </div>
+        <AdSenseMultiplex />
       </article>
     </>
   );

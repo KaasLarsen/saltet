@@ -29,9 +29,7 @@ export function PaginatedRecipeGrid({
             <RecipeCard recipe={recipe} />
             {index + 1 === LISTING_IN_FEED_AFTER &&
             visible.length > LISTING_IN_FEED_AFTER ? (
-              <div className="sm:col-span-2 lg:col-span-3">
-                <AdSenseInFeed className="my-2" />
-              </div>
+              <AdSenseInFeed />
             ) : null}
           </Fragment>
         ))}

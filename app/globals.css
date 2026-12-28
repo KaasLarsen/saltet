@@ -140,12 +140,8 @@ body {
   border: 2px solid var(--bone);
 }
 
-.adsense-keep-clear {
-  clear: both;
-}
-
-.adsense-slot ins.adsbygoogle {
-  background: transparent;
+.adsense-slot:has(ins[data-ad-status^="unfill"]) {
+  display: none;
 }
 
 .recipe-prose table {

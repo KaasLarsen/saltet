@@ -101,8 +101,9 @@ export default async function AnmeldelsePage({ params }: AnmeldelsePageProps) {
     <>
       <JsonLd data={jsonLd} />
 
-      <article>
+      <article data-no-auto-ads="before">
         <div
+          data-no-auto-ads="all"
           className={`relative aspect-[16/10] w-full overflow-hidden md:aspect-[21/9] md:max-h-[520px] ${
             item.productShot ? "bg-white" : "bg-iron"
           }`}
@@ -121,56 +122,57 @@ export default async function AnmeldelsePage({ params }: AnmeldelsePageProps) {
           )}
         </div>
         {item.imageCredit ? (
-          <p className="bg-stone px-5 pt-3 text-center text-[11px] font-bold uppercase tracking-[0.14em] text-bone/40 md:px-8">
+          <p data-no-auto-ads="all" className="bg-stone px-5 pt-3 text-center text-[11px] font-bold uppercase tracking-[0.14em] text-bone/40 md:px-8">
             {item.imageCredit}
           </p>
         ) : null}
 
-        <div className="mx-auto max-w-5xl px-5 md:px-8">
-          <div className="mx-auto max-w-2xl py-10 md:py-14">
+        <div data-no-auto-ads="before" className="mx-auto max-w-5xl px-5 md:px-8">
+          <div data-no-auto-ads="before" className="mx-auto max-w-2xl py-10 md:py-14">
             <div
               id="adsense-article-header"
-              className="adsense-keep-clear google-anno-skip"
+              className="google-anno-skip"
+              data-no-auto-ads="before|inside"
             >
-            <div className="flex justify-center">
-              <Breadcrumbs
-                items={[
-                  { label: "Forside", href: "/" },
-                  { label: "Anmeldelser", href: "/anmeldelser" },
-                  { label: item.title },
-                ]}
-              />
-            </div>
-
-            <header className="text-center">
-              <p className="mb-4 text-[11px] font-bold uppercase tracking-[0.16em] text-herb">
-                Anmeldelse
-              </p>
-              <h1 className="font-serif text-4xl uppercase leading-tight tracking-wide text-bone md:text-5xl md:leading-[1.05]">
-                {item.title}
-              </h1>
-              {rating != null ? (
-                <AnmeldelseStars
-                  rating={rating}
-                  count={ratingCount}
-                  className="mt-5"
+              <div className="flex justify-center">
+                <Breadcrumbs
+                  items={[
+                    { label: "Forside", href: "/" },
+                    { label: "Anmeldelser", href: "/anmeldelser" },
+                    { label: item.title },
+                  ]}
                 />
-              ) : null}
-              <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-bone/60">
-                {item.description}
-              </p>
-              {item.verdict ? (
-                <p className="mx-auto mt-5 max-w-xl rounded-2xl border-2 border-herb/40 bg-herb/10 px-5 py-4 text-left text-sm leading-relaxed text-bone/80">
-                  <span className="mb-1 block text-[11px] font-bold uppercase tracking-[0.14em] text-herb">
-                    Dom
-                  </span>
-                  {item.verdict}
+              </div>
+
+              <header className="text-center">
+                <p className="mb-4 text-[11px] font-bold uppercase tracking-[0.16em] text-herb">
+                  Anmeldelse
                 </p>
-              ) : null}
-              <p className="mt-4 text-[11px] font-bold uppercase tracking-[0.14em] text-smoke">
-                Opdateret {formatDate(item.updatedAt ?? item.publishedAt)}
-              </p>
-            </header>
+                <h1 className="font-serif text-4xl uppercase leading-tight tracking-wide text-bone md:text-5xl md:leading-[1.05]">
+                  {item.title}
+                </h1>
+                {rating != null ? (
+                  <AnmeldelseStars
+                    rating={rating}
+                    count={ratingCount}
+                    className="mt-5"
+                  />
+                ) : null}
+                <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-bone/60">
+                  {item.description}
+                </p>
+                {item.verdict ? (
+                  <p className="mx-auto mt-5 max-w-xl rounded-2xl border-2 border-herb/40 bg-herb/10 px-5 py-4 text-left text-sm leading-relaxed text-bone/80">
+                    <span className="mb-1 block text-[11px] font-bold uppercase tracking-[0.14em] text-herb">
+                      Dom
+                    </span>
+                    {item.verdict}
+                  </p>
+                ) : null}
+                <p className="mt-4 text-[11px] font-bold uppercase tracking-[0.14em] text-smoke">
+                  Opdateret {formatDate(item.updatedAt ?? item.publishedAt)}
+                </p>
+              </header>
             </div>
 
             {toc.length > 0 && (
@@ -195,8 +197,6 @@ export default async function AnmeldelsePage({ params }: AnmeldelsePageProps) {
                 </ol>
               </nav>
             )}
-
-            <AdSenseInArticle />
 
             <div className="mt-10 text-left">
               <AnmeldelseContent source={item.content} />
@@ -248,6 +248,8 @@ export default async function AnmeldelsePage({ params }: AnmeldelsePageProps) {
               </section>
             )}
 
+            <AdSenseInArticle />
+
             <RecipeFaqSection items={item.faq} />
           </div>
         </div>
@@ -287,9 +289,7 @@ export default async function AnmeldelsePage({ params }: AnmeldelsePageProps) {
           </section>
         )}
 
-        <div className="mx-auto max-w-5xl px-5 md:px-8">
-          <AdSenseMultiplex />
-        </div>
+        <AdSenseMultiplex />
       </article>
     </>
   );

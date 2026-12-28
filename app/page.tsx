@@ -141,9 +141,7 @@ export default function HomePage() {
 
       <HomeShortcuts />
 
-      <div className="mx-auto max-w-5xl px-5 md:px-8">
-        <AdSenseDisplay />
-      </div>
+      <AdSenseDisplay className="mx-auto max-w-5xl px-5 pt-8 md:px-8" />
 
       {activeHoliday && holidayRecipes.length > 0 ? (
         <section className="mx-auto max-w-5xl px-5 py-16 md:px-8 md:py-20">
@@ -275,6 +273,7 @@ export default function HomePage() {
       <section
         className="border-y-2 border-wood/40 bg-stone"
         aria-labelledby="vaelg-grej-heading"
+        data-no-auto-ads="inside"
       >
         <div className="mx-auto max-w-5xl px-5 py-16 md:px-8 md:py-20">
           <div className="mb-10 text-center">

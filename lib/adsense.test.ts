@@ -1,17 +1,28 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { ADSENSE_CLIENT, adsenseFormatReady, adsenseSlotFor } from "./adsense";
+import { adsenseSlotFor, readSlot, withInArticleAd } from "./adsense";
 
 describe("adsense config", () => {
-  it("keeps the publisher id used on the site", () => {
-    assert.equal(ADSENSE_CLIENT, "ca-pub-7373148222153531");
+  it("ignores blank slot values", () => {
+    assert.equal(readSlot("  "), undefined);
+    assert.equal(readSlot(" 123 "), "123");
+    assert.equal(adsenseSlotFor("in-article", {}), undefined);
   });
 
-  it("treats missing slot env as not ready", () => {
-    assert.equal(adsenseSlotFor("in-article"), undefined);
-    assert.equal(adsenseFormatReady("in-article"), false);
-    assert.equal(adsenseFormatReady("in-feed"), false);
-    assert.equal(adsenseFormatReady("multiplex"), false);
-    assert.equal(adsenseFormatReady("display"), false);
+  it("requires a layout key for in-feed units", () => {
+    assert.equal(adsenseSlotFor("in-feed", { inFeed: "1" }), undefined);
+    assert.equal(
+      adsenseSlotFor("in-feed", { inFeed: "1", inFeedLayoutKey: "k" }),
+      "1"
+    );
+  });
+
+  it("places the in-article unit before the second section", () => {
+    const source = "Intro\n\n## A\n\nTekst\n\n## B\n\nMere";
+    assert.equal(
+      withInArticleAd(source),
+      "Intro\n\n## A\n\nTekst\n\n<AdSenseInArticle />\n\n## B\n\nMere"
+    );
+    assert.equal(withInArticleAd("Kun tekst"), "Kun tekst");
   });
 });

@@ -56,12 +56,14 @@ export default function CookiesPage() {
           indlæse tredjepartsscripts på sider, hvor annoncer vises.
         </p>
         <p>
-          Når du besøger sitet fra EU, bliver du bedt om at vælge, om Google må
-          bruge cookies til statistik og personlige annoncer. Du kan ændre
-          valget senere via{" "}
-          <ConsentSettingsButton className="font-semibold text-herb underline decoration-herb/40 underline-offset-4 transition-colors hover:decoration-herb" />
-          .
+          Besøger du sitet fra EØS, Storbritannien eller Schweiz, spørger vi om
+          dit samtykke, før Google bruger cookies til personlige annoncer.
         </p>
+        <ConsentSettingsButton
+          prefix="Du kan altid ændre eller trække dit samtykke tilbage under "
+          suffix="."
+          className="font-semibold text-herb underline decoration-herb/40 underline-offset-4 transition-colors hover:decoration-herb"
+        />
         <p>
           Du kan altid slette eller blokere cookies i din browsers
           indstillinger. Bemærk, at sitet kan fungere dårligere, hvis

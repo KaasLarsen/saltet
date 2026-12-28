@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Children, isValidElement, type ReactNode } from "react";
+import { AdSenseInArticle } from "@/components/AdSenseUnit";
 import { AffiliateCta } from "@/components/AffiliateCta";
 import { PartnerBanner } from "@/components/PartnerBanner";
 import { PriceRunnerWidget } from "@/components/PriceRunnerWidget";
@@ -96,6 +97,7 @@ function AffiliateAwareLink({
 }
 
 export const guideMdxComponents = {
+  AdSenseInArticle,
   Tip,
   RecipeGrid,
   AffiliateCta,

@@ -77,8 +77,8 @@ export default async function GrejPage({ params }: GrejPageProps) {
     <>
       <JsonLd data={jsonLd} />
 
-      <article>
-        <div className="relative aspect-[16/10] w-full overflow-hidden bg-iron md:aspect-[21/9] md:max-h-[520px]">
+      <article data-no-auto-ads="before">
+        <div data-no-auto-ads="all" className="relative aspect-[16/10] w-full overflow-hidden bg-iron md:aspect-[21/9] md:max-h-[520px]">
           <Image
             src={item.image}
             alt={item.imageAlt}
@@ -91,36 +91,37 @@ export default async function GrejPage({ params }: GrejPageProps) {
           <div className="absolute inset-0 bg-gradient-to-t from-stone via-transparent to-iron/40" />
         </div>
 
-        <div className="mx-auto max-w-5xl px-5 md:px-8">
-          <div className="mx-auto max-w-2xl py-10 md:py-14">
+        <div data-no-auto-ads="before" className="mx-auto max-w-5xl px-5 md:px-8">
+          <div data-no-auto-ads="before" className="mx-auto max-w-2xl py-10 md:py-14">
             <div
               id="adsense-article-header"
-              className="adsense-keep-clear google-anno-skip"
+              className="google-anno-skip"
+              data-no-auto-ads="before|inside"
             >
-            <div className="flex justify-center">
-              <Breadcrumbs
-                items={[
-                  { label: "Forside", href: "/" },
-                  { label: "Grej", href: "/grej" },
-                  { label: item.title },
-                ]}
-              />
-            </div>
+              <div className="flex justify-center">
+                <Breadcrumbs
+                  items={[
+                    { label: "Forside", href: "/" },
+                    { label: "Grej", href: "/grej" },
+                    { label: item.title },
+                  ]}
+                />
+              </div>
 
-            <header className="text-center">
-              <p className="mb-4 text-[11px] font-bold uppercase tracking-[0.16em] text-herb">
-                {trackLabel}
-              </p>
-              <h1 className="font-serif text-4xl uppercase leading-tight tracking-wide text-bone md:text-5xl md:leading-[1.05]">
-                {item.title}
-              </h1>
-              <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-bone/60">
-                {item.description}
-              </p>
-              <p className="mt-4 text-[11px] font-bold uppercase tracking-[0.14em] text-smoke">
-                Opdateret {formatDate(item.updatedAt ?? item.publishedAt)}
-              </p>
-            </header>
+              <header className="text-center">
+                <p className="mb-4 text-[11px] font-bold uppercase tracking-[0.16em] text-herb">
+                  {trackLabel}
+                </p>
+                <h1 className="font-serif text-4xl uppercase leading-tight tracking-wide text-bone md:text-5xl md:leading-[1.05]">
+                  {item.title}
+                </h1>
+                <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-bone/60">
+                  {item.description}
+                </p>
+                <p className="mt-4 text-[11px] font-bold uppercase tracking-[0.14em] text-smoke">
+                  Opdateret {formatDate(item.updatedAt ?? item.publishedAt)}
+                </p>
+              </header>
             </div>
 
             {toc.length > 0 && (
@@ -182,7 +183,6 @@ export default async function GrejPage({ params }: GrejPageProps) {
             )}
 
             <RecipeFaqSection items={item.faq} />
-
           </div>
         </div>
 
@@ -212,9 +212,7 @@ export default async function GrejPage({ params }: GrejPageProps) {
           </section>
         )}
 
-        <div className="mx-auto max-w-5xl px-5 md:px-8">
-          <AdSenseMultiplex />
-        </div>
+        <AdSenseMultiplex />
       </article>
     </>
   );

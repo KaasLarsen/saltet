@@ -86,11 +86,14 @@ export default function PrivacyPage() {
         <p>
           Google AdSense kan vise annoncer på sitet. Når det sker, kan Google
           sætte cookies og behandle data til annoncer efter samme politik.
-          Besøgende i EU bliver spurgt om samtykke, før personlige annoncer
-          vises. Du kan ændre dit valg via{" "}
-          <ConsentSettingsButton className="font-semibold text-herb underline decoration-herb/40 underline-offset-4 transition-colors hover:decoration-herb" />
-          .
+          Besøgende fra EØS, Storbritannien og Schweiz bliver spurgt om
+          samtykke, før personlige annoncer vises.
         </p>
+        <ConsentSettingsButton
+          prefix="Du kan altid ændre eller trække dit samtykke tilbage under "
+          suffix="."
+          className="font-semibold text-herb underline decoration-herb/40 underline-offset-4 transition-colors hover:decoration-herb"
+        />
         <p>
           Vi samarbejder også med Partner-ads, Adtraction og andre
           affiliate-partnere.

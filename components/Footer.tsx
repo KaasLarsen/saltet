@@ -52,9 +52,10 @@ export function Footer() {
             </Link>
           ))}
         </nav>
-        <p className="mt-4">
-          <ConsentSettingsButton className="text-[11px] font-semibold uppercase tracking-[0.14em] text-bone/45 underline decoration-bone/20 underline-offset-4 transition-colors hover:text-bone" />
-        </p>
+        <ConsentSettingsButton
+          wrapperClassName="mt-4"
+          className="text-[11px] font-semibold uppercase tracking-[0.14em] text-bone/45 underline decoration-bone/20 underline-offset-4 transition-colors hover:text-bone"
+        />
         <p className="mt-6 text-xs text-bone/30">
           © {new Date().getFullYear()} {siteConfig.name} — salt on everything
         </p>

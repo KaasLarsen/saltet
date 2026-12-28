@@ -241,7 +241,7 @@ export default async function AllRecipesPage({
         <SearchForm variant="page" initialQuery={query} />
       </div>
 
-      <AdSenseDisplay />
+      {query && !hasAnyResults ? null : <AdSenseDisplay />}
 
       {query && hasAnyResults ? (
         <SearchTypeFilters
