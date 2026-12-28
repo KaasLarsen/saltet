@@ -1423,6 +1423,38 @@ export const PRICERUNNER_PRODUCTS: Record<string, PriceRunnerProduct> = {
     slugPath: "Juicere/Hendi-Citruspresser-Rustfrit-Staal-Sammenlign-Priser",
     label: "Hendi citruspresser i rustfrit stål",
   },
+  "Frøken Jensens Kogebog": {
+    productId: "3200443291",
+    categoryId: "802",
+    slugPath: "Boeger/Froeken-Jensens-Kogebog-(Indbundet)-Sammenlign-Priser",
+    label: "Frøken Jensens Kogebog",
+  },
+  "Valdemarsro Aftensmad": {
+    productId: "2001679690",
+    categoryId: "802",
+    slugPath: "Boeger/Valdemarsro-Aftensmad-(Indbundet-2019)-Sammenlign-Priser",
+    label: "Valdemarsro – Aftensmad",
+  },
+  "Mummum nemme retter": {
+    productId: "3205008798",
+    categoryId: "802",
+    slugPath:
+      "Boeger/mummum-nemme-retter-paa-budget-(Indbundet-2023)-Sammenlign-Priser",
+    label: "Mummum – nemme retter på budget",
+  },
+  "Hvad Spiser Koch'en": {
+    productId: "3572201684",
+    categoryId: "802",
+    slugPath:
+      "Boeger/Hvad-Spiser-Koch-en-Jesper-Koch-(Indbundet-2026)-Sammenlign-Priser",
+    label: "Hvad Spiser Koch'en",
+  },
+  "Ottolenghi kogebog 1": {
+    productId: "2000497097",
+    categoryId: "802",
+    slugPath: "Boeger/Ottolenghi-kogebog-1-(Indbundet-2017)-Sammenlign-Priser",
+    label: "Ottolenghi – kogebog 1",
+  },
 };
 
 /** Match frontmatter productName til PriceRunner-katalog (præcis eller præfiks). */

@@ -224,6 +224,34 @@ body {
   }
 }
 
+/* Widgetten vælger desktop-layout ud fra viewport, ikke popup-bredde.
+   Dialogen er derfor bred nok til kolonnerne. På mobil må butiksnavnet
+   bruge resten af rækken, så det ikke klippes af den generelle 42%-regel. */
+.daily-find-widget .pr-widget-app .base-layout {
+  min-width: 0 !important;
+}
+
+@media (max-width: 599px) {
+  .daily-find-widget .pr-widget-app .offer-logo {
+    max-width: none !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+  }
+
+  .daily-find-widget .pr-widget-app .offer-price {
+    white-space: nowrap !important;
+  }
+
+  .daily-find-widget .pr-widget-app .list-item {
+    padding: 8px 6px !important;
+  }
+
+  .daily-find-widget .pr-widget-app .offer-logo > a > span > div > div:first-child {
+    width: 28px !important;
+    height: 28px !important;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .salt-sprinkle,
   .animate-rise,

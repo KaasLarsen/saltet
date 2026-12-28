@@ -61,13 +61,15 @@ export default function PrivacyPage() {
         <p>
           Når du gemmer en opskrift som favorit (hjertet), lagres oplysningerne
           kun lokalt i din browser. Vi modtager ikke listen over dine
-          favoritter.
+          favoritter. Det samme gælder, når du lukker “Dagens fund” på
+          forsiden: vi gemmer kun dagens dato lokalt, så popup’en ikke vises
+          igen samme dag.
         </p>
         <p>
-          På grej-sider vises prissammenligning fra PriceRunner. Hvis du
-          klikker videre til en butik, behandler PriceRunner og butikken data
-          efter deres egne politikker. Vi kan modtage provision på køb. Vi
-          sælger ikke din e-mail eller opretter profiler selv.
+          På forsiden og på grej-sider vises prissammenligning fra PriceRunner.
+          Hvis du klikker videre til en butik, behandler PriceRunner og
+          butikken data efter deres egne politikker. Vi kan modtage provision
+          på køb. Vi sælger ikke din e-mail eller opretter profiler selv.
         </p>
         <p>
           Via Google Tag Manager bruger vi Google Analytics til statistik om

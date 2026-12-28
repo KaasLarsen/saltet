@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { CardCarousel, CarouselSlide } from "@/components/CardCarousel";
+import { DailyFindPopup } from "@/components/DailyFindPopup";
 import { FeaturedRecipeSpotlight } from "@/components/FeaturedRecipeSpotlight";
 import { GuideCard } from "@/components/GuideCard";
 import { HomeShortcuts } from "@/components/HomeShortcuts";
@@ -106,6 +107,7 @@ export default function HomePage() {
 
   return (
     <>
+      <DailyFindPopup />
       <section className="relative min-h-[88vh]">
         <div className="absolute inset-0 overflow-hidden">
           <Image
