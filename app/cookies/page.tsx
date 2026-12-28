@@ -30,13 +30,17 @@ export default function CookiesPage() {
           Favorit-opskrifter (hjertet) gemmes lokalt i din browsers{" "}
           <span className="text-bone/80">localStorage</span> — ikke som cookies
           og ikke på vores server. De forsvinder, hvis du rydder sidens data i
-          browseren.
+          browseren. Når du lukker “Dagens fund” på forsiden, gemmer vi også
+          dagens dato i{" "}
+          <span className="text-bone/80">localStorage</span>, så popup’en ikke
+          vises igen samme dag.
         </p>
         <p>
-          På grej-, guide- og udvalgte opskriftssider indlejrer vi
-          PriceRunner-widgets, så du kan se aktuelle priser. PriceRunner kan
-          sætte egne cookies og måle klik, når du interagerer med widgetten
-          eller åbner deres site. Vi bruger adrunner-id{" "}
+          På forsiden (Dagens fund) og på grej-, guide- og udvalgte
+          opskriftssider indlejrer vi PriceRunner-widgets, så du kan se aktuelle
+          priser. PriceRunner kan sætte egne cookies og måle klik, når du
+          interagerer med widgetten eller åbner deres site. Vi bruger
+          adrunner-id{" "}
           <span className="text-bone/80">adrunner_dk_online-opskrift</span>, så
           provision kan tilskrives Saltet.
         </p>
