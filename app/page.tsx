@@ -3,6 +3,7 @@ import Image from "next/image";
 import { CardCarousel, CarouselSlide } from "@/components/CardCarousel";
 import { FeaturedRecipeSpotlight } from "@/components/FeaturedRecipeSpotlight";
 import { GuideCard } from "@/components/GuideCard";
+import { AdSenseDisplay } from "@/components/AdSenseUnit";
 import { HomeShortcuts } from "@/components/HomeShortcuts";
 import { PartnerBanner } from "@/components/PartnerBanner";
 import { RecipeCard } from "@/components/RecipeCard";
@@ -139,6 +140,10 @@ export default function HomePage() {
       </section>
 
       <HomeShortcuts />
+
+      <div className="mx-auto max-w-5xl px-5 md:px-8">
+        <AdSenseDisplay />
+      </div>
 
       {activeHoliday && holidayRecipes.length > 0 ? (
         <section className="mx-auto max-w-5xl px-5 py-16 md:px-8 md:py-20">

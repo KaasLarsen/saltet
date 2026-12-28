@@ -2,6 +2,10 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import {
+  AdSenseInArticle,
+  AdSenseMultiplex,
+} from "@/components/AdSenseUnit";
 import { AffiliateCta } from "@/components/AffiliateCta";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FavoriteButton } from "@/components/FavoriteButton";
@@ -149,6 +153,10 @@ export default async function RecipePage({ params }: RecipePageProps) {
 
         <div className="mx-auto max-w-5xl px-5 md:px-8">
           <div className="mx-auto max-w-2xl py-10 text-center md:py-14">
+            <div
+              id="adsense-article-header"
+              className="adsense-keep-clear google-anno-skip"
+            >
             <div className="flex justify-center">
               <Breadcrumbs
                 items={[
@@ -226,10 +234,13 @@ export default async function RecipePage({ params }: RecipePageProps) {
                 <FavoriteButton recipe={recipe} />
               </div>
             </header>
+            </div>
 
             <div className="mt-10 text-left">
               <RecipeContent source={recipe.content} />
             </div>
+
+            <AdSenseInArticle />
 
             <div className="mt-12 grid gap-12 text-left lg:grid-cols-2">
               <section>
@@ -257,6 +268,8 @@ export default async function RecipePage({ params }: RecipePageProps) {
             {beerOffer ? (
               <AffiliateCta offer={beerOffer} className="mt-10 mb-0" />
             ) : null}
+
+            <AdSenseInArticle />
 
             <RecipeTags tags={recipe.tags} className="mt-12" />
 
@@ -360,6 +373,10 @@ export default async function RecipePage({ params }: RecipePageProps) {
             </div>
           </section>
         )}
+
+        <div className="mx-auto max-w-5xl px-5 md:px-8">
+          <AdSenseMultiplex />
+        </div>
       </article>
     </>
   );

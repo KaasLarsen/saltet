@@ -8,7 +8,7 @@ export function FejlMatrix({ rows }: FejlMatrixProps) {
   if (!rows.length) return null;
 
   return (
-    <div className="space-y-8">
+    <div className="google-anno-skip space-y-8">
       {rows.map((row, index) => (
         <article
           key={`${row.symptom}-${index}`}

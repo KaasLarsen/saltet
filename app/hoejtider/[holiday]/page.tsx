@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { AdSenseDisplay } from "@/components/AdSenseUnit";
 import { CategoryFilters } from "@/components/CategoryFilters";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { getHoliday, getAllHolidaySlugs, getRecipesByHoliday } from "@/lib/holidays";
@@ -57,6 +58,8 @@ export default async function HolidayPage({ params }: HolidayPageProps) {
       <p className="mx-auto mt-4 max-w-xl leading-relaxed text-bone/55">
         {holiday.description}
       </p>
+
+      <AdSenseDisplay />
 
       <CategoryFilters recipes={recipes} showFilters={showFilters} />
     </div>

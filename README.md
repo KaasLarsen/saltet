@@ -163,6 +163,10 @@ Fra populære opskrifter: send trafik ind via `<GrejPromo href="/grej/slug">…<
 
 **Widgets øverst, ikke kun før «Kort sagt».** Utålmodige købere skal kunne klikke i TL;DR.
 
+## AdSense
+
+Auto ads kører via scriptet i [`app/layout.tsx`](app/layout.tsx). Manuelle in-article-, in-feed-, multiplex- og display-enheder vises først, når slot-id’erne i [`.env.example`](.env.example) er sat i Vercel. Opsætning, samtykke og måling står i [`docs/adsense.md`](docs/adsense.md).
+
 ## SEO
 
 Sitet genererer automatisk:

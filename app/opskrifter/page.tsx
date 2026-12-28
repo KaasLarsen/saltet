@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import { AdSenseDisplay } from "@/components/AdSenseUnit";
 import { GuideCard } from "@/components/GuideCard";
 import { ListingPagination } from "@/components/ListingPagination";
 import { RecipeCard } from "@/components/RecipeCard";
+import { RecipeGridWithAds } from "@/components/RecipeGridWithAds";
 import { SearchForm } from "@/components/SearchForm";
 import { SearchMethodFilters } from "@/components/SearchMethodFilters";
 import { SearchTypeFilters } from "@/components/SearchTypeFilters";
@@ -239,6 +241,8 @@ export default async function AllRecipesPage({
         <SearchForm variant="page" initialQuery={query} />
       </div>
 
+      <AdSenseDisplay />
+
       {query && hasAnyResults ? (
         <SearchTypeFilters
           query={query}
@@ -367,18 +371,12 @@ export default async function AllRecipesPage({
               {matchedRecipes.length}
             </p>
           ) : null}
-          <div
+          <RecipeGridWithAds
+            recipes={recipes}
             className={`grid gap-10 text-left sm:grid-cols-2 lg:grid-cols-3 ${
               browseTotalPages > 1 ? "mt-8" : "mt-12"
             }`}
-          >
-            {recipes.map((recipe) => (
-              <RecipeCard
-                key={`${recipe.category}-${recipe.slug}`}
-                recipe={recipe}
-              />
-            ))}
-          </div>
+          />
           <ListingPagination
             currentPage={browsePage}
             totalPages={browseTotalPages}

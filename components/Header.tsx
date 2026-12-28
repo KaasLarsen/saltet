@@ -775,7 +775,7 @@ export function Header() {
 
   return (
     <header
-      className={`isolate z-50 flex flex-col border-b-2 border-bone/15 ${
+      className={`google-anno-skip isolate z-50 flex flex-col border-b-2 border-bone/15 ${
         open
           ? "fixed inset-0 bg-iron md:sticky md:inset-auto md:top-0 md:bg-iron/95 md:backdrop-blur-sm"
           : "sticky top-0 bg-iron/95 backdrop-blur-sm"

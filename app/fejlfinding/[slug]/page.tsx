@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import {
+  AdSenseInArticle,
+  AdSenseMultiplex,
+} from "@/components/AdSenseUnit";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
 import { RecipeCard } from "@/components/RecipeCard";
@@ -74,6 +78,10 @@ export default async function FejlfindingPage({
       <article>
         <div className="mx-auto max-w-5xl px-5 md:px-8">
           <div className="mx-auto max-w-2xl py-10 md:py-14">
+            <div
+              id="adsense-article-header"
+              className="adsense-keep-clear google-anno-skip"
+            >
             <div className="flex justify-center">
               <Breadcrumbs
                 items={[
@@ -98,6 +106,9 @@ export default async function FejlfindingPage({
                 Opdateret {formatDate(item.updatedAt ?? item.publishedAt)}
               </p>
             </header>
+            </div>
+
+            <AdSenseInArticle />
 
             <div className="mt-10">
               <FailSuccessCompare
@@ -130,6 +141,8 @@ export default async function FejlfindingPage({
               </h2>
               <FejlMatrix rows={item.matrices} />
             </div>
+
+            <AdSenseInArticle />
 
             <RecipeFaqSection items={item.faq} />
 
@@ -179,6 +192,7 @@ export default async function FejlfindingPage({
                 </div>
               </section>
             ) : null}
+
           </div>
         </div>
 
@@ -210,6 +224,10 @@ export default async function FejlfindingPage({
             </div>
           </section>
         ) : null}
+
+        <div className="mx-auto max-w-5xl px-5 md:px-8">
+          <AdSenseMultiplex />
+        </div>
       </article>
     </>
   );

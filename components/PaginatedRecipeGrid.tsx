@@ -1,8 +1,9 @@
 "use client";
 
-import { useState } from "react";
+import { Fragment, useState } from "react";
+import { AdSenseInFeed } from "@/components/AdSenseUnit";
 import { RecipeCard } from "@/components/RecipeCard";
-import { LISTING_PAGE_SIZE } from "@/lib/listing";
+import { LISTING_IN_FEED_AFTER, LISTING_PAGE_SIZE } from "@/lib/listing";
 import type { RecipeListItem } from "@/lib/types";
 
 interface PaginatedRecipeGridProps {
@@ -23,11 +24,16 @@ export function PaginatedRecipeGrid({
   return (
     <>
       <div className={className}>
-        {visible.map((recipe) => (
-          <RecipeCard
-            key={`${recipe.category}-${recipe.slug}`}
-            recipe={recipe}
-          />
+        {visible.map((recipe, index) => (
+          <Fragment key={`${recipe.category}-${recipe.slug}`}>
+            <RecipeCard recipe={recipe} />
+            {index + 1 === LISTING_IN_FEED_AFTER &&
+            visible.length > LISTING_IN_FEED_AFTER ? (
+              <div className="sm:col-span-2 lg:col-span-3">
+                <AdSenseInFeed className="my-2" />
+              </div>
+            ) : null}
+          </Fragment>
         ))}
       </div>
       {remaining > 0 ? (

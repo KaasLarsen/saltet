@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { AdSenseDisplay } from "@/components/AdSenseUnit";
 import { CategoryFilters } from "@/components/CategoryFilters";
 import { GuideCard } from "@/components/GuideCard";
 import { getGuide } from "@/lib/guides";
@@ -128,6 +129,7 @@ export default async function SeasonPage({ params }: SeasonPageProps) {
             </p>
           </div>
         ) : null}
+        <AdSenseDisplay />
         <CategoryFilters recipes={recipes} showFilters={showFilters} />
       </div>
     </div>

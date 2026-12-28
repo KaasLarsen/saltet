@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ConsentSettingsButton } from "@/components/ConsentSettingsButton";
 import { absoluteUrl, siteConfig } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -53,6 +54,13 @@ export default function CookiesPage() {
           kan se, hvordan sitet bruges (fx sidevisninger). Det kan sætte cookies
           eller lignende lagring til statistik. Google AdSense kan desuden
           indlæse tredjepartsscripts på sider, hvor annoncer vises.
+        </p>
+        <p>
+          Når du besøger sitet fra EU, bliver du bedt om at vælge, om Google må
+          bruge cookies til statistik og personlige annoncer. Du kan ændre
+          valget senere via{" "}
+          <ConsentSettingsButton className="font-semibold text-herb underline decoration-herb/40 underline-offset-4 transition-colors hover:decoration-herb" />
+          .
         </p>
         <p>
           Du kan altid slette eller blokere cookies i din browsers

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { AdSenseDisplay } from "@/components/AdSenseUnit";
 import { CategoryFilters } from "@/components/CategoryFilters";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { getCategory } from "@/lib/categories";
@@ -40,6 +41,10 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
 
   return (
     <div className="mx-auto max-w-5xl px-5 py-12 text-center md:px-8 md:py-16">
+      <div
+        id="adsense-listing-header"
+        className="adsense-keep-clear google-anno-skip"
+      >
       <div className="flex justify-center">
         <Breadcrumbs
           items={[
@@ -55,6 +60,9 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
       <p className="mx-auto mt-4 max-w-xl leading-relaxed text-bone/55">
         {category.description}
       </p>
+      </div>
+
+      <AdSenseDisplay />
 
       <CategoryFilters recipes={recipes} showFilters={showFilters} />
     </div>

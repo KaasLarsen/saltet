@@ -56,7 +56,7 @@ interface IngredientsProps {
 
 export function Ingredients({ items }: IngredientsProps) {
   return (
-    <ul className="divide-y divide-bone/10 overflow-hidden rounded-2xl border-2 border-bone/20 bg-ash/40">
+    <ul className="google-anno-skip divide-y divide-bone/10 overflow-hidden rounded-2xl border-2 border-bone/20 bg-ash/40">
       {items.map((item) => (
         <li
           key={item}
@@ -76,7 +76,7 @@ interface StepsProps {
 
 export function Steps({ items }: StepsProps) {
   return (
-    <ol className="space-y-5">
+    <ol className="google-anno-skip space-y-5">
       {items.map((step, index) => (
         <li key={step} className="flex gap-4">
           <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border-2 border-herb bg-herb/15 font-serif text-sm text-herb">

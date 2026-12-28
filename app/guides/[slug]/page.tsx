@@ -2,6 +2,10 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import {
+  AdSenseInArticle,
+  AdSenseMultiplex,
+} from "@/components/AdSenseUnit";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
 import { RecipeCard } from "@/components/RecipeCard";
@@ -90,6 +94,10 @@ export default async function GuidePage({ params }: GuidePageProps) {
 
         <div className="mx-auto max-w-5xl px-5 md:px-8">
           <div className="mx-auto max-w-2xl py-10 md:py-14">
+            <div
+              id="adsense-article-header"
+              className="adsense-keep-clear google-anno-skip"
+            >
             <div className="flex justify-center">
               <Breadcrumbs
                 items={[
@@ -111,6 +119,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
                 Opdateret {formatDate(guide.updatedAt ?? guide.publishedAt)}
               </p>
             </header>
+            </div>
 
             {toc.length > 0 && (
               <nav
@@ -135,9 +144,13 @@ export default async function GuidePage({ params }: GuidePageProps) {
               </nav>
             )}
 
+            <AdSenseInArticle />
+
             <div className="mt-10 text-left">
               <GuideContent source={guide.content} />
             </div>
+
+            <AdSenseInArticle />
 
             {relatedGrej.length > 0 && (
               <section
@@ -215,6 +228,10 @@ export default async function GuidePage({ params }: GuidePageProps) {
             </div>
           </section>
         )}
+
+        <div className="mx-auto max-w-5xl px-5 md:px-8">
+          <AdSenseMultiplex />
+        </div>
       </article>
     </>
   );

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { AdSenseMultiplex } from "@/components/AdSenseUnit";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
 import { PriceRunnerWidget } from "@/components/PriceRunnerWidget";
@@ -92,6 +93,10 @@ export default async function GrejPage({ params }: GrejPageProps) {
 
         <div className="mx-auto max-w-5xl px-5 md:px-8">
           <div className="mx-auto max-w-2xl py-10 md:py-14">
+            <div
+              id="adsense-article-header"
+              className="adsense-keep-clear google-anno-skip"
+            >
             <div className="flex justify-center">
               <Breadcrumbs
                 items={[
@@ -116,6 +121,7 @@ export default async function GrejPage({ params }: GrejPageProps) {
                 Opdateret {formatDate(item.updatedAt ?? item.publishedAt)}
               </p>
             </header>
+            </div>
 
             {toc.length > 0 && (
               <nav
@@ -176,6 +182,7 @@ export default async function GrejPage({ params }: GrejPageProps) {
             )}
 
             <RecipeFaqSection items={item.faq} />
+
           </div>
         </div>
 
@@ -204,6 +211,10 @@ export default async function GrejPage({ params }: GrejPageProps) {
             </div>
           </section>
         )}
+
+        <div className="mx-auto max-w-5xl px-5 md:px-8">
+          <AdSenseMultiplex />
+        </div>
       </article>
     </>
   );

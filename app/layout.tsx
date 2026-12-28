@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Suspense } from "react";
 import { Archivo_Black, Barlow } from "next/font/google";
 import Script from "next/script";
@@ -52,6 +52,10 @@ export const metadata: Metadata = {
   other: {
     "google-adsense-account": "ca-pub-7373148222153531",
   },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#111111",
 };
 
 export default function RootLayout({

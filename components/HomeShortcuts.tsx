@@ -68,7 +68,7 @@ export function HomeShortcuts() {
 
   return (
     <section
-      className="border-y border-bone/10 bg-ash/50"
+      className="google-anno-skip border-y border-bone/10 bg-ash/50"
       aria-label="Hurtige genveje"
     >
       <div

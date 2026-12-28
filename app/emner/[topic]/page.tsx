@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { AdSenseDisplay } from "@/components/AdSenseUnit";
 import { CategoryFilters } from "@/components/CategoryFilters";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JanuarCampaignLink } from "@/components/JanuarCampaignLink";
@@ -54,6 +55,8 @@ export default async function TopicPage({ params }: TopicPageProps) {
       <p className="mx-auto mt-4 max-w-xl leading-relaxed text-bone/55">
         {topic.description}
       </p>
+
+      <AdSenseDisplay />
 
       {topic.slug === "keto" ? (
         <JanuarCampaignLink className="mx-auto mt-6 max-w-xl" />
