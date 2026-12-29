@@ -1,15 +1,12 @@
 import Link from "next/link";
 import { CategoryIcon } from "@/components/EquipmentSvg";
-import { CATEGORY_NAV, type CategoryNavSlug } from "@/lib/category-nav";
+import { CATEGORY_NAV } from "@/lib/category-nav";
 
-/** Bløde bindestreger, så lange navne brydes pænt på smalle skærme. */
-const HYPHENATED_NAMES: Partial<Record<CategoryNavSlug, string>> = {
-  dehydrator: "Dehy\u00addrator",
-  fermentering: "Fermen\u00adtering",
-  roeremaskine: "Røre\u00admaskine",
-  stobejern: "Støbe\u00adjern",
-  trykkoger: "Tryk\u00adkoger",
-};
+/** To rækker: 4 kolonner på mobil, 5 fra md. */
+const MOBILE_COUNT = 8;
+const DESKTOP_COUNT = 10;
+
+const VISIBLE_CATEGORIES = CATEGORY_NAV.slice(0, DESKTOP_COUNT);
 
 export function HomeShortcuts() {
   return (
@@ -19,8 +16,13 @@ export function HomeShortcuts() {
     >
       <div className="mx-auto max-w-5xl px-3 py-8 sm:px-5 md:px-8 md:py-10">
         <ul className="grid grid-cols-4 gap-1.5 sm:gap-3 md:grid-cols-5 md:gap-4">
-          {CATEGORY_NAV.map((category, index) => (
-            <li key={category.slug} className="min-w-0">
+          {VISIBLE_CATEGORIES.map((category, index) => (
+            <li
+              key={category.slug}
+              className={
+                index < MOBILE_COUNT ? "min-w-0" : "hidden min-w-0 md:block"
+              }
+            >
               <Link
                 href={`/opskrifter/${category.slug}`}
                 aria-label={category.name}
@@ -32,7 +34,7 @@ export function HomeShortcuts() {
                   className="h-6 w-6 shrink-0 text-herb md:h-8 md:w-8"
                 />
                 <span className="w-full text-[11px] font-semibold leading-tight text-bone transition-colors group-hover:text-herb sm:text-sm md:text-base">
-                  {HYPHENATED_NAMES[category.slug] ?? category.name}
+                  {category.name}
                 </span>
               </Link>
             </li>
@@ -43,7 +45,7 @@ export function HomeShortcuts() {
             href="/opskrifter"
             className="text-[12px] font-bold uppercase tracking-[0.14em] text-pool transition-colors hover:text-herb"
           >
-            Se alle opskrifter →
+            Se flere kategorier →
           </Link>
         </p>
       </div>
