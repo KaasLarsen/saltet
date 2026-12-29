@@ -707,7 +707,7 @@ const SOUSVIDE: GrejDecisionConfig = {
         {
           id: "steak",
           label: "Steak og weekend",
-          hint: "Hjul + display slår appen",
+          hint: "Drejeknap + display slår appen",
           outcomeId: "steba",
         },
         {
@@ -722,13 +722,13 @@ const SOUSVIDE: GrejDecisionConfig = {
   outcomes: [
     {
       id: "steba",
-      title: "Steba SV 80",
+      title: "Steba SV 50",
       summary:
-        "Solid clip, hjul og display. Til ribeye og weekend — uden konto, firmware og cloud.",
+        "Drejeknap og display. Til ribeye og weekend — uden konto, firmware og cloud.",
       buy: "I laver steak og culotte i bad, og vil have ±0,5 °C uden app-teater.",
       skip: "I kører ofte 24–36 timers bade væk hjemmefra og vil have fjernalarm.",
-      query: "sous vide stav",
-      label: "Steba SV 80",
+      query: "Steba SV 50",
+      label: "Steba SV 50",
       guideHref: "/grej/sous-vide-stave",
       guideLabel: "Sous vide-stav-guiden",
     },
@@ -738,7 +738,7 @@ const SOUSVIDE: GrejDecisionConfig = {
       summary:
         "Samme præcisionsklasse, plus app til lange bade. Køb Wi-Fi til brisket/pulled pork — ikke til første ribeye.",
       buy: "I er ofte væk under lange bade og vil have alarm på telefonen.",
-      skip: "I kun laver steak i weekenden — så er hjul + display nok.",
+      skip: "I kun laver steak i weekenden — så er SV 50 med drejeknap og display nok.",
       query: "Anova sous vide",
       label: "Anova Precision Cooker 3.0",
       guideHref: "/grej/sous-vide-stave",

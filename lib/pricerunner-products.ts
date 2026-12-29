@@ -74,10 +74,43 @@ export const PRICERUNNER_PRODUCTS: Record<string, PriceRunnerProduct> = {
     categoryId: "335", label: "Gozney Roccbox" },
   "sous vide stav": { productId: "4857989",
     categoryId: "249", label: "Steba SV 80" },
+  "Steba SV 50": {
+    productId: "3835400",
+    categoryId: "249",
+    label: "Steba SV 50",
+    slugPath: "Madkogere/Steba-SV-50-Sammenlign-Priser",
+  },
+  "Steba SV 80": {
+    productId: "4857989",
+    categoryId: "249",
+    label: "Steba SV 80",
+    slugPath: "Madkogere/Steba-SV-80-Sammenlign-Priser",
+  },
+  "Caso SV 1200 Pro": {
+    productId: "3207452244",
+    categoryId: "249",
+    label: "Caso SV 1200 Pro Smart",
+    slugPath:
+      "Madkogere/Caso-SV-1200-Pro-Smart-LED-Rustfrit-Staal-Sammenlign-Priser",
+  },
+  "OBH Nordica Immersion Sous Vide Pro": {
+    productId: "4872303",
+    categoryId: "249",
+    label: "OBH Nordica Immersion Sous Vide Pro",
+    slugPath:
+      "Madkogere/OBH-Nordica-Immersion-Sous-Vide-Pro-Sammenlign-Priser",
+  },
   "Anova sous vide": {
     productId: "3329373820",
     categoryId: "249",
     label: "Anova Precision Cooker 3.0",
+  },
+  "Anova Precision Cooker Pro": {
+    productId: "5082679",
+    categoryId: "249",
+    label: "Anova Precision Cooker Pro",
+    slugPath:
+      "Madkogere/Anova-Precision-Cooker-Pro-AN600-EU00-Sammenlign-Priser",
   },
   "trådløst stegetermometer": {
     productId: "3394504716",
