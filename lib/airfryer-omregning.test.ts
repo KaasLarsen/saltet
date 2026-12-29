@@ -1,7 +1,8 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import { convertOvenToAirfryer } from "./airfryer-omregning.ts";
-import { resolveEquipment } from "./recipe-equipment.ts";
+import { CATEGORY_NAV_ORDER } from "./category-nav.ts";
+import { categoryIconId, resolveEquipment } from "./recipe-equipment.ts";
 
 describe("convertOvenToAirfryer", () => {
   it("varmluft: 200 °C / 40 min → 180 °C / 32 min", () => {
@@ -40,5 +41,23 @@ describe("resolveEquipment", () => {
         { id: "meater", label: "MEATER-probe" },
       ],
     );
+  });
+});
+
+describe("categoryIconId", () => {
+  it("gives every category its own icon", () => {
+    const ids = CATEGORY_NAV_ORDER.map(categoryIconId);
+    assert.ok(ids.every(Boolean));
+    assert.equal(new Set(ids).size, CATEGORY_NAV_ORDER.length);
+  });
+
+  it("uses dedicated icons without changing recipe equipment", () => {
+    assert.equal(categoryIconId("dips"), "dips");
+    assert.equal(categoryIconId("drikke"), "drikke");
+    assert.equal(categoryIconId("antipasti"), "antipasti");
+    assert.equal(categoryIconId("baalmad"), "baal");
+    assert.equal(resolveEquipment({ category: "dips" })[0].id, "gryde");
+    assert.equal(resolveEquipment({ category: "drikke" })[0].id, "gryde");
+    assert.equal(resolveEquipment({ category: "antipasti" })[0].id, "pande");
   });
 });
