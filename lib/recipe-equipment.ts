@@ -1,3 +1,4 @@
+import type { CategoryNavSlug } from "./category-nav";
 import type { RecipeEquipmentItem, RecipeFrontmatter } from "./types";
 
 export type EquipmentId =
@@ -69,6 +70,20 @@ const CATEGORY_EQUIPMENT: Record<string, EquipmentId> = {
   sylte: "sylte",
   trykkoger: "trykkoger",
 };
+
+export type CategoryIconId = EquipmentId | "antipasti" | "dips" | "drikke";
+
+/** Kategorier med eget forside-ikon. Påvirker ikke grej-chips på opskrifter. */
+const CATEGORY_ICON_OVERRIDES: Partial<Record<CategoryNavSlug, CategoryIconId>> = {
+  antipasti: "antipasti",
+  dips: "dips",
+  drikke: "drikke",
+};
+
+/** Opskriftskategori → ikon til forsidens kategorifliser. */
+export function categoryIconId(slug: CategoryNavSlug): CategoryIconId {
+  return CATEGORY_ICON_OVERRIDES[slug] ?? CATEGORY_EQUIPMENT[slug];
+}
 
 export function equipmentLabel(id: string, override?: string): string {
   if (override?.trim()) return override.trim();
