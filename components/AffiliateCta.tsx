@@ -78,7 +78,7 @@ export function AffiliateCta({
           </a>
         ) : null}
         <div className="px-5 py-5">
-          <p className="font-serif text-xl uppercase tracking-wide text-bone">
+          <p className="wrap-break-word font-serif text-xl uppercase tracking-wide text-bone">
             {offer.label}
           </p>
           <p className="mt-2 text-sm leading-relaxed text-bone/65">
@@ -88,7 +88,7 @@ export function AffiliateCta({
             href={offer.href}
             target="_blank"
             rel="nofollow noopener sponsored"
-            className="mt-4 inline-flex items-center gap-2 rounded-xl border-2 border-herb bg-herb/15 px-4 py-2.5 text-sm font-semibold text-herb transition-colors hover:bg-herb hover:text-iron"
+            className="mt-4 inline-flex max-w-full flex-wrap items-center gap-2 rounded-xl border-2 border-herb bg-herb/15 px-4 py-2.5 text-sm font-semibold text-herb transition-colors hover:bg-herb hover:text-iron"
           >
             {offer.ctaLabel}
             <span className="text-xs text-bone/50" aria-hidden>

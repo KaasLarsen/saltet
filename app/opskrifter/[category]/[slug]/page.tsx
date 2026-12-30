@@ -232,7 +232,7 @@ export default async function RecipePage({ params }: RecipePageProps) {
             </div>
 
             <div className="mt-12 grid gap-12 text-left lg:grid-cols-2">
-              <section>
+              <section className="min-w-0">
                 <h2 className="mb-5 font-serif text-2xl uppercase tracking-wide text-bone">
                   Ingredienser
                 </h2>
@@ -242,7 +242,7 @@ export default async function RecipePage({ params }: RecipePageProps) {
                 ) : null}
               </section>
 
-              <section>
+              <section className="min-w-0">
                 <h2 className="mb-5 font-serif text-2xl uppercase tracking-wide text-bone">
                   Fremgangsmåde
                 </h2>

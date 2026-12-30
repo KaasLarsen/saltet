@@ -58,6 +58,29 @@ body {
   color: var(--iron);
 }
 
+/* Lange danske sammensætninger i Archivo Black kan ellers gøre siden
+   bredere end mobil-viewporten. html har lang="da", så hyphens kan dele pænt. */
+h1,
+h2,
+h3 {
+  overflow-wrap: anywhere;
+  hyphens: auto;
+  max-width: 100%;
+}
+
+p,
+li,
+a,
+dt,
+dd {
+  overflow-wrap: anywhere;
+}
+
+/* Grid-børn må ikke tvinge kolonnen bredere end viewporten. */
+.grid > * {
+  min-width: 0;
+}
+
 @keyframes rise {
   from {
     opacity: 0;

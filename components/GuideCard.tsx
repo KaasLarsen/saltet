@@ -42,7 +42,7 @@ export function GuideCard({
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-iron/40 via-transparent to-transparent" />
           )}
         </div>
-        <h2 className="mt-4 font-serif text-xl uppercase leading-snug tracking-wide text-bone transition-colors group-hover:text-herb sm:text-2xl">
+        <h2 className="mt-4 wrap-break-word font-serif text-xl uppercase leading-snug tracking-wide text-bone transition-colors group-hover:text-herb sm:text-2xl">
           {guide.title}
         </h2>
         {rating != null && rating > 0 ? (
