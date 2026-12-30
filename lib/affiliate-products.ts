@@ -584,7 +584,7 @@ export const PROSHOP_PRODUCTS = {
     "https://www.proshop.dk/Airfryer/Xiaomi-Smart-Air-Fryer-65L-White/3226945",
 } as const;
 
-/** KitchenOne — Instant Pot / trykkogere */
+/** KitchenOne — Instant Pot / trykkogere og blendere (feed 79283/1862) */
 export const KITCHENONE_PRODUCTS = {
   shop: "https://www.kitchenone.dk/",
   trykkogerCategory:
@@ -593,6 +593,15 @@ export const KITCHENONE_PRODUCTS = {
     "https://www.kitchenone.dk/p/instant-pot-duo-plus-trykkoger_65827/",
   instantDuoCrisp:
     "https://www.kitchenone.dk/p/instant-duo-crisp-airfryer-trykkoger-11-i-1-5-7-liter_65815/",
+  /** Trådløs to-go-blender — default grej på smoothie-opskrifter */
+  ninjaBlastDenim:
+    "https://www.kitchenone.dk/p/ninja-blast-traadloes-baerbar-blender-denimblaa_71014/",
+  /** Kandeblender med Detect — hub og købsguide */
+  ninjaDetectPro:
+    "https://www.kitchenone.dk/p/ninja-tb201eu-detect-pro-blender_71017/",
+  /** Nutribullet Power Core 2 L — ekstra kande på hub */
+  nutribulletPowerCore:
+    "https://www.kitchenone.dk/p/nutribullet-power-core-nbf431mb-blender-2-liter-graa_84163/",
 } as const;
 
 /** Freehand Coffee Club — 1 kg bønner (feed 106500/3312) */
