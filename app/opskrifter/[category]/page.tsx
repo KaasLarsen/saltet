@@ -35,7 +35,12 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
   const category = getCategory(categorySlug);
   if (!category) notFound();
 
-  const recipes = getRecipesByCategory(categorySlug).map(toRecipeListItem);
+  const enableSmoothieFinder = categorySlug === "smoothies";
+  const recipes = getRecipesByCategory(categorySlug).map((recipe) =>
+    enableSmoothieFinder
+      ? { ...toRecipeListItem(recipe), ingredients: recipe.ingredients }
+      : toRecipeListItem(recipe)
+  );
   const showFilters = recipes.length >= MIN_RECIPES_FOR_FILTERS;
 
   return (
@@ -56,7 +61,11 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
         {category.description}
       </p>
 
-      <CategoryFilters recipes={recipes} showFilters={showFilters} />
+      <CategoryFilters
+        recipes={recipes}
+        showFilters={showFilters}
+        enableSmoothieFinder={enableSmoothieFinder}
+      />
     </div>
   );
 }
