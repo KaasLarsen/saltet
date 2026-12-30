@@ -205,8 +205,8 @@ export const CATEGORY_GREJ: Record<string, readonly string[]> = {
     "koekkenvaegt-vs-maalebaeger",
   ],
   smoothies: [
-    "vaelg-stavblender",
-    "stavblender",
+    "vaelg-blender",
+    "blender",
   ],
   pande: [
     "vaelg-mandolin",

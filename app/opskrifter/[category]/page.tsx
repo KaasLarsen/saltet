@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CategoryFilters } from "@/components/CategoryFilters";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { SmoothieHubModule } from "@/components/SmoothieHubModule";
 import { getCategory } from "@/lib/categories";
 import { MIN_RECIPES_FOR_FILTERS } from "@/lib/recipe-filters";
 import { getRecipesByCategory, toRecipeListItem } from "@/lib/recipes";
@@ -35,7 +36,12 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
   const category = getCategory(categorySlug);
   if (!category) notFound();
 
-  const recipes = getRecipesByCategory(categorySlug).map(toRecipeListItem);
+  const enableSmoothieFinder = categorySlug === "smoothies";
+  const recipes = getRecipesByCategory(categorySlug).map((recipe) =>
+    enableSmoothieFinder
+      ? { ...toRecipeListItem(recipe), ingredients: recipe.ingredients }
+      : toRecipeListItem(recipe)
+  );
   const showFilters = recipes.length >= MIN_RECIPES_FOR_FILTERS;
 
   return (
@@ -56,7 +62,13 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
         {category.description}
       </p>
 
-      <CategoryFilters recipes={recipes} showFilters={showFilters} />
+      {categorySlug === "smoothies" ? <SmoothieHubModule /> : null}
+
+      <CategoryFilters
+        recipes={recipes}
+        showFilters={showFilters}
+        enableSmoothieFinder={enableSmoothieFinder}
+      />
     </div>
   );
 }

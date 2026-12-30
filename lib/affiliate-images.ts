@@ -78,6 +78,12 @@ export const AFFILIATE_FEED_IMAGES: Record<string, string> = {
   // KitchenOne — feed 79283/1862
   "kitchenone-instant-pot":
     "https://media.enad.io/20dccf88-6cf1-4912-a8a3-40dbcf6e8e0f/ygvdpXfuJEyL-instant-pot-duo-plus-trykkoger-81-112-3079-01-eu-65827-1.jpg?format=jpeg",
+  "kitchenone-ninja-blast":
+    "https://media.enad.io/20dccf88-6cf1-4912-a8a3-40dbcf6e8e0f/wyIBIa-71014_1.jpg?format=jpeg",
+  "kitchenone-ninja-detect-pro":
+    "https://media.enad.io/20dccf88-6cf1-4912-a8a3-40dbcf6e8e0f/kCZIyI-71017_1.jpg?format=jpeg",
+  "kitchenone-nutribullet-power-core":
+    "https://media.enad.io/20dccf88-6cf1-4912-a8a3-40dbcf6e8e0f/84163-1.jpg?format=jpeg",
 
   // Boligcenter — feed 106581/3324
   "boligcenter-stegepande":
