@@ -14,6 +14,7 @@ const RECIPE_PRICERUNNER_DEFAULTS: Record<string, string> = {
   sylte: "patentglas",
   dips: "stavblender",
   drikke: "Sage Barista Express",
+  smoothies: "stavblender",
   "sous-vide": "Anova sous vide",
   trykkoger: "Instant Pot trykkoger",
   dehydrator: "dehydrator skuffer",
