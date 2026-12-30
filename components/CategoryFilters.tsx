@@ -224,32 +224,28 @@ export function CategoryFilters({
 
   const updateFilters = useCallback(
     (patch: Partial<CategoryFilterValues> & { clear?: boolean }) => {
-      setFilters((current) => {
-        const next: CategoryFilterValues = patch.clear
-          ? {}
-          : {
-              ...current,
-              ...patch,
-            };
-        const nextFinder = patch.clear ? {} : finder;
-        if (patch.clear) setFinder({});
-        replaceUrl(next, nextFinder);
-        return next;
-      });
+      const next: CategoryFilterValues = patch.clear
+        ? {}
+        : {
+            ...filters,
+            ...patch,
+          };
+      const nextFinder = patch.clear ? {} : finder;
+      setFilters(next);
+      if (patch.clear) setFinder({});
+      replaceUrl(next, nextFinder);
     },
-    [finder, replaceUrl]
+    [filters, finder, replaceUrl]
   );
 
   const updateFinder = useCallback(
     (patch: Partial<SmoothieFinderValues>) => {
       if (!enableSmoothieFinder) return;
-      setFinder((current) => {
-        const next = compactFinder({ ...current, ...patch });
-        replaceUrl(filters, next);
-        return next;
-      });
+      const next = compactFinder({ ...finder, ...patch });
+      setFinder(next);
+      replaceUrl(filters, next);
     },
-    [enableSmoothieFinder, filters, replaceUrl]
+    [enableSmoothieFinder, filters, finder, replaceUrl]
   );
 
   function clearAll() {
