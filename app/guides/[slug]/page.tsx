@@ -101,7 +101,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
             </div>
 
             <header className="text-center">
-              <h1 className="font-serif text-4xl uppercase leading-tight tracking-wide text-bone md:text-5xl md:leading-[1.05]">
+              <h1 className="break-words font-serif text-3xl uppercase leading-tight tracking-wide text-bone sm:text-4xl md:text-5xl md:leading-[1.05]">
                 {guide.title}
               </h1>
               <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-bone/60">

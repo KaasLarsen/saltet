@@ -75,7 +75,7 @@ export default async function SeasonPage({ params }: SeasonPageProps) {
       <p className="mb-3 inline-flex rotate-[-2deg] rounded-lg border-2 border-iron bg-herb px-3 py-1 text-[11px] font-bold uppercase tracking-[0.18em] text-iron">
         Sæson
       </p>
-      <h1 className="font-serif text-4xl uppercase tracking-wide text-bone md:text-5xl">
+      <h1 className="break-words font-serif text-3xl uppercase tracking-wide text-bone sm:text-4xl md:text-5xl">
         {season.headline}
       </h1>
       <p className="mx-auto mt-4 max-w-xl leading-relaxed text-bone/55">

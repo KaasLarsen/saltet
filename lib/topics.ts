@@ -7,35 +7,35 @@ export const topics: Topic[] = [
   {
     slug: "sovs",
     name: "Sovs",
-    headline: "Sovsopskrifter",
+    headline: "Sovs opskrifter",
     description:
       "Bearnaise, brun sovs, aioli, remoulade og dips — saucer og tilbehør på tværs af pande, grill, ovn og airfryer.",
   },
   {
     slug: "olier",
     name: "Olier",
-    headline: "Olieopskrifter",
+    headline: "Olie opskrifter",
     description:
       "Chiliolie, urteolier og smagsolier — hjemmelavede olier til pasta, grill, salat og dumplings.",
   },
   {
     slug: "kage",
     name: "Kage",
-    headline: "Kageopskrifter",
+    headline: "Kage opskrifter",
     description:
       "Banankage, scones, muffins og pandekager — bagværk fra airfryer, ovn og pande uden unødig fuss.",
   },
   {
     slug: "dessert",
     name: "Dessert",
-    headline: "Dessertopskrifter",
+    headline: "Dessert opskrifter",
     description:
       "Dessert, is og chokolade — sødt til sidst, uanset om du bager, steger eller køler ned.",
   },
   {
     slug: "kaffe",
     name: "Kaffe",
-    headline: "Kaffeopskrifter",
+    headline: "Kaffe opskrifter",
     description:
       "Kaffe med kant — koldbryg, espresso tonic, bulletproof og iskaffe. Fokus på temperatur, kværn, udtræk og grej, ikke café-menu.",
   },
@@ -49,133 +49,133 @@ export const topics: Topic[] = [
   {
     slug: "pasta",
     name: "Pasta",
-    headline: "Pastaopskrifter",
+    headline: "Pasta opskrifter",
     description:
       "Pasta i alle afskygninger — hurtige hverdagsretter og festmad med sauce, kød eller grønt.",
   },
   {
     slug: "suppe",
     name: "Suppe",
-    headline: "Suppeopskrifter",
+    headline: "Suppe opskrifter",
     description:
       "Varmende supper til efterår og vinter — gryde, trykkoger og det der gør en kedelig dag bedre.",
   },
   {
     slug: "salat",
     name: "Salat",
-    headline: "Salatopskrifter",
+    headline: "Salat opskrifter",
     description:
       "Salater til frokost og middag — friske, mættende og nemme at skalere op til flere.",
   },
   {
     slug: "kylling",
     name: "Kylling",
-    headline: "Kyllingeopskrifter",
+    headline: "Kyllinge opskrifter",
     description:
       "Hel kylling, bryst og lår — fra hurtig hverdagsmad til grill og ovn med sprødt skind.",
   },
   {
     slug: "fisk",
     name: "Fisk",
-    headline: "Fiskeopskrifter",
+    headline: "Fiske opskrifter",
     description:
       "Laks, torsk, sild og aborre — fisk på pande, i ovn, på grill og som pålæg.",
   },
   {
     slug: "vegetar",
     name: "Vegetar",
-    headline: "Vegetaropskrifter",
+    headline: "Vegetar opskrifter",
     description:
       "Grønt, bælgfrugter og svampe — mættende vegetarmad uden at det bliver kedeligt.",
   },
   {
     slug: "broed",
     name: "Brød",
-    headline: "Brødopskrifter",
+    headline: "Brød opskrifter",
     description:
       "Hvedebrød, rugbrød, focaccia og fladbrød — bagt i ovn, Dutch Oven, pizzaovn og airfryer.",
   },
   {
     slug: "snack",
     name: "Snack",
-    headline: "Snackopskrifter",
+    headline: "Snack opskrifter",
     description:
       "Snacks, forretter og småretter — til madpakke, fest eller når sulten melder sig mellem måltiderne.",
   },
   {
     slug: "noedder",
     name: "Nødder",
-    headline: "Nøddeopskrifter",
+    headline: "Nødde opskrifter",
     description:
       "Mandler, cashew, valnødder, peanuts, pistacier — plus græskarkerner, solsikkekerner, edamame og kikærter som snack.",
   },
   {
     slug: "palaeg",
     name: "Pålæg",
-    headline: "Pålægsopskrifter",
+    headline: "Pålægs opskrifter",
     description:
       "Hjemmelavet pålæg til smørrebrød — sild, salater, fedt og det der gør frokosten bedre.",
   },
   {
     slug: "kartofler",
     name: "Kartofler",
-    headline: "Kartoffelopskrifter",
+    headline: "Kartoffel opskrifter",
     description:
       "Kartofler, rösti, pommes og fritter — det klassiske tilbehør i alle afskygninger.",
   },
   {
     slug: "ost",
     name: "Ost",
-    headline: "Ostopskrifter",
+    headline: "Ost opskrifter",
     description:
       "Retter med ost i centrum — gratin, pizza, dips og det der smelter godt.",
   },
   {
     slug: "tilbehoer",
     name: "Tilbehør",
-    headline: "Tilbehørsopskrifter",
+    headline: "Tilbehørs opskrifter",
     description:
       "Grønt, kartofler og det ekstra til hovedretten — sides der holder hele måltidet sammen.",
   },
   {
     slug: "oksekoed",
     name: "Oksekød",
-    headline: "Oksekødsopskrifter",
+    headline: "Oksekøds opskrifter",
     description:
       "Bøf, entrecôte og mørbrad — oksekød på grill, pande, ovn og støbejern.",
   },
   {
     slug: "svinekoed",
     name: "Svinekød",
-    headline: "Svinekødsopskrifter",
+    headline: "Svinekøds opskrifter",
     description:
       "Flæskesteg, ribben, medister og svin på tværs af ovn, grill, gryde og pande.",
   },
   {
     slug: "lam",
     name: "Lam",
-    headline: "Lamopskrifter",
+    headline: "Lam opskrifter",
     description:
       "Lammekølle, koteletter og lam på grill, i gryde og på spyd — til påske, søndag og hverdag.",
   },
   {
     slug: "vildt",
     name: "Vildt",
-    headline: "Vildtopskrifter",
+    headline: "Vildt opskrifter",
     description:
       "Fasan, vildsvin og gryder med enebær og svampe — vildt i gryde, på bål og i ovn.",
   },
   {
     slug: "and",
     name: "And",
-    headline: "Andeopskrifter",
+    headline: "Ande opskrifter",
     description:
       "Hel and, andebryst og sprødt skind — til Mortensaften, jul og en almindelig søndag.",
   },
   {
     slug: "frokost",
     name: "Frokost",
-    headline: "Frokostopskrifter",
+    headline: "Frokost opskrifter",
     description:
       "Retter til frokostbordet — smørrebrød, salater, pålæg og det der holder til en lang middagspause.",
   },
@@ -189,7 +189,7 @@ export const topics: Topic[] = [
   {
     slug: "madpakke",
     name: "Madpakke",
-    headline: "Madpakkeopskrifter",
+    headline: "Madpakke opskrifter",
     description:
       "Mad der tåler en madkasse — boller, salater og rester, der stadig smager godt, når de er kolde.",
   },
@@ -210,14 +210,14 @@ export const topics: Topic[] = [
   {
     slug: "smoerrebroed",
     name: "Smørrebrød",
-    headline: "Smørrebrødsopskrifter",
+    headline: "Smørrebrøds opskrifter",
     description:
       "Klassisk dansk frokost — hjemmelavet pålæg, sild og salater til det åbne ansigt.",
   },
   {
     slug: "bacon",
     name: "Bacon",
-    headline: "Baconopskrifter",
+    headline: "Bacon opskrifter",
     description:
       "Sprødt bacon som hovedrolle — breakfast, topping, wrap og det der gør det hele bedre.",
   },
@@ -231,14 +231,14 @@ export const topics: Topic[] = [
   {
     slug: "pizza",
     name: "Pizza",
-    headline: "Pizzaopskrifter",
+    headline: "Pizza opskrifter",
     description:
       "Pizza og calzone — fra pizzaovn og grill til airfryer og støbejern.",
   },
   {
     slug: "chili",
     name: "Chili",
-    headline: "Chiliopskrifter",
+    headline: "Chili opskrifter",
     description:
       "Chili con carne, vegetar-chili og varme gryderetter med bid i.",
   },
@@ -273,7 +273,7 @@ export const topics: Topic[] = [
   {
     slug: "hvidloeg",
     name: "Hvidløg",
-    headline: "Hvidløgsopskrifter",
+    headline: "Hvidløgs opskrifter",
     description:
       "Retter med hvidløg i centrum — rost, confiteret, marinader og alt det aromatiske.",
   },
