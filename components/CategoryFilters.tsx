@@ -29,12 +29,25 @@ import {
   type CategoryFilterValues,
   type TimeFilter,
 } from "@/lib/recipe-filters";
+import {
+  filterSmoothieFinderRecipes,
+  hasActiveSmoothieFinder,
+  parseSmoothieFinder,
+  serializeSmoothieFinder,
+  SMOOTHIE_FINDER_QUESTIONS,
+  type SmoothieFinderRecipe,
+  type SmoothieFinderValues,
+} from "@/lib/smoothie-finder";
 import type { Difficulty, RecipeListItem } from "@/lib/types";
 
+type CategoryFilterRecipe = RecipeListItem &
+  Pick<SmoothieFinderRecipe, "ingredients">;
+
 interface CategoryFiltersProps {
-  recipes: RecipeListItem[];
+  recipes: CategoryFilterRecipe[];
   showFilters?: boolean;
   searchPlaceholder?: string;
+  enableSmoothieFinder?: boolean;
 }
 
 function chipClass(active: boolean): string {
@@ -62,18 +75,56 @@ function FilterGroup({
   );
 }
 
-function readFiltersFromLocation(): CategoryFilterValues {
+function readFiltersFromLocation(
+  enableSmoothieFinder: boolean
+): CategoryFilterValues {
   if (typeof window === "undefined") return {};
   const params = new URLSearchParams(window.location.search);
   return {
     tid: parseTimeFilter(params.get("tid") ?? undefined),
     svar: parseDifficultyFilter(params.get("svar") ?? undefined),
-    emne: params.get("emne") ?? undefined,
+    emne: enableSmoothieFinder ? undefined : (params.get("emne") ?? undefined),
     hoejtid: parseHolidayFilter(params.get("hoejtid") ?? undefined),
     saeson: parseSeasonFilter(params.get("saeson") ?? undefined),
     metode: parseMetodeFilter(params.get("metode") ?? undefined),
     q: params.get("q") ?? undefined,
   };
+}
+
+function readFinderFromLocation(
+  enableSmoothieFinder: boolean
+): SmoothieFinderValues {
+  if (!enableSmoothieFinder || typeof window === "undefined") return {};
+  return parseSmoothieFinder(window.location.search);
+}
+
+function writeFilterParams(
+  filters: CategoryFilterValues,
+  finder: SmoothieFinderValues,
+  enableSmoothieFinder: boolean
+): URLSearchParams {
+  const params = new URLSearchParams();
+  if (filters.tid != null) params.set("tid", String(filters.tid));
+  if (filters.svar) params.set("svar", filters.svar);
+  if (!enableSmoothieFinder && filters.emne) params.set("emne", filters.emne);
+  if (filters.hoejtid) params.set("hoejtid", filters.hoejtid);
+  if (filters.saeson) params.set("saeson", filters.saeson);
+  if (filters.metode) params.set("metode", filters.metode);
+  if (filters.q?.trim()) params.set("q", filters.q.trim());
+  if (enableSmoothieFinder) {
+    serializeSmoothieFinder(finder).forEach((value, key) => {
+      params.set(key, value);
+    });
+  }
+  return params;
+}
+
+function compactFinder(values: SmoothieFinderValues): SmoothieFinderValues {
+  const next: SmoothieFinderValues = {};
+  if (values.i) next.i = values.i;
+  if (values.smag) next.smag = values.smag;
+  if (values.glas) next.glas = values.glas;
+  return next;
 }
 
 function LoopIcon({ className }: { className?: string }) {
@@ -98,6 +149,7 @@ export function CategoryFilters({
   recipes,
   showFilters = true,
   searchPlaceholder = "Søg i kategorien…",
+  enableSmoothieFinder = false,
 }: CategoryFiltersProps) {
   const router = useRouter();
   const pathname = usePathname();
@@ -105,13 +157,15 @@ export function CategoryFilters({
   const searchRef = useRef<HTMLInputElement>(null);
   const searchWrapRef = useRef<HTMLDivElement>(null);
   const [filters, setFilters] = useState<CategoryFilterValues>({});
+  const [finder, setFinder] = useState<SmoothieFinderValues>({});
   const [searchOpen, setSearchOpen] = useState(false);
 
   useEffect(() => {
-    const next = readFiltersFromLocation();
+    const next = readFiltersFromLocation(enableSmoothieFinder);
     setFilters(next);
+    setFinder(readFinderFromLocation(enableSmoothieFinder));
     if (next.q?.trim()) setSearchOpen(true);
-  }, []);
+  }, [enableSmoothieFinder]);
 
   useEffect(() => {
     if (searchOpen) searchRef.current?.focus();
@@ -147,37 +201,51 @@ export function CategoryFilters({
   const seasons = useMemo(() => getAvailableSeasons(recipes), [recipes]);
   const methods = useMemo(() => getAvailableMethods(recipes), [recipes]);
   const topTags = useMemo(() => getTopTagsForRecipes(recipes), [recipes]);
-  const filtered = useMemo(
-    () => filterRecipes(recipes, filters),
-    [recipes, filters]
+  const filtered = useMemo(() => {
+    const matched = filterRecipes(recipes, filters);
+    if (!enableSmoothieFinder) return matched;
+    return filterSmoothieFinderRecipes(matched, finder);
+  }, [recipes, filters, finder, enableSmoothieFinder]);
+  const active =
+    hasActiveFilters(filters) ||
+    (enableSmoothieFinder && hasActiveSmoothieFinder(finder));
+
+  const replaceUrl = useCallback(
+    (nextFilters: CategoryFilterValues, nextFinder: SmoothieFinderValues) => {
+      const qs = writeFilterParams(
+        nextFilters,
+        nextFinder,
+        enableSmoothieFinder
+      ).toString();
+      router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
+    },
+    [enableSmoothieFinder, pathname, router]
   );
-  const active = hasActiveFilters(filters);
 
   const updateFilters = useCallback(
     (patch: Partial<CategoryFilterValues> & { clear?: boolean }) => {
-      setFilters((current) => {
-        const next: CategoryFilterValues = patch.clear
-          ? {}
-          : {
-              ...current,
-              ...patch,
-            };
-
-        const params = new URLSearchParams();
-        if (next.tid != null) params.set("tid", String(next.tid));
-        if (next.svar) params.set("svar", next.svar);
-        if (next.emne) params.set("emne", next.emne);
-        if (next.hoejtid) params.set("hoejtid", next.hoejtid);
-        if (next.saeson) params.set("saeson", next.saeson);
-        if (next.metode) params.set("metode", next.metode);
-        if (next.q?.trim()) params.set("q", next.q.trim());
-
-        const qs = params.toString();
-        router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
-        return next;
-      });
+      const next: CategoryFilterValues = patch.clear
+        ? {}
+        : {
+            ...filters,
+            ...patch,
+          };
+      const nextFinder = patch.clear ? {} : finder;
+      setFilters(next);
+      if (patch.clear) setFinder({});
+      replaceUrl(next, nextFinder);
     },
-    [pathname, router]
+    [filters, finder, replaceUrl]
+  );
+
+  const updateFinder = useCallback(
+    (patch: Partial<SmoothieFinderValues>) => {
+      if (!enableSmoothieFinder) return;
+      const next = compactFinder({ ...finder, ...patch });
+      setFinder(next);
+      replaceUrl(filters, next);
+    },
+    [enableSmoothieFinder, filters, finder, replaceUrl]
   );
 
   function clearAll() {
@@ -191,6 +259,44 @@ export function CategoryFilters({
     <div className="mt-10">
       {showFilters ? (
         <div className="flex flex-col items-center gap-4">
+        {enableSmoothieFinder
+          ? SMOOTHIE_FINDER_QUESTIONS.map((question) => {
+              const selected = finder[question.param];
+              return (
+                <FilterGroup key={question.param} label={question.label}>
+                  <button
+                    type="button"
+                    className={chipClass(selected == null)}
+                    onClick={() =>
+                      updateFinder({ [question.param]: undefined })
+                    }
+                    aria-pressed={selected == null}
+                  >
+                    {question.allLabel}
+                  </button>
+                  {question.options.map((option) => (
+                    <button
+                      key={option.value}
+                      type="button"
+                      className={chipClass(selected === option.value)}
+                      onClick={() =>
+                        updateFinder({
+                          [question.param]:
+                            selected === option.value
+                              ? undefined
+                              : option.value,
+                        })
+                      }
+                      aria-pressed={selected === option.value}
+                    >
+                      {option.label}
+                    </button>
+                  ))}
+                </FilterGroup>
+              );
+            })
+          : null}
+
         <FilterGroup label="Tid">
           <button
             type="button"
@@ -342,7 +448,7 @@ export function CategoryFilters({
           </FilterGroup>
         ) : null}
 
-        {topTags.length > 0 ? (
+        {!enableSmoothieFinder && topTags.length > 0 ? (
           <FilterGroup label="Tag">
             <button
               type="button"
@@ -438,6 +544,9 @@ export function CategoryFilters({
             filters.saeson ?? "",
             filters.metode ?? "",
             filters.q ?? "",
+            finder.i ?? "",
+            finder.smag ?? "",
+            finder.glas ?? "",
           ].join("|")}
           recipes={filtered}
         />
