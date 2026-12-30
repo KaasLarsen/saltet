@@ -4,6 +4,7 @@ import type { RecipeEquipmentItem, RecipeFrontmatter } from "./types";
 export type EquipmentId =
   | "airfryer"
   | "baal"
+  | "blender"
   | "dehydrator"
   | "fermentering"
   | "grill"
@@ -29,6 +30,7 @@ export interface ResolvedEquipment {
 const DEFAULT_LABELS: Record<string, string> = {
   airfryer: "Airfryer",
   baal: "Bål",
+  blender: "Blender",
   dehydrator: "Dehydrator",
   fermentering: "Fermentering",
   grill: "Grill",
@@ -65,19 +67,26 @@ const CATEGORY_EQUIPMENT: Record<string, EquipmentId> = {
   plancha: "plancha",
   roeg: "roeg",
   roeremaskine: "roeremaskine",
+  smoothies: "blender",
   "sous-vide": "sous-vide",
   stobejern: "stobejern",
   sylte: "sylte",
   trykkoger: "trykkoger",
 };
 
-export type CategoryIconId = EquipmentId | "antipasti" | "dips" | "drikke";
+export type CategoryIconId =
+  | EquipmentId
+  | "antipasti"
+  | "dips"
+  | "drikke"
+  | "smoothies";
 
 /** Kategorier med eget forside-ikon. Påvirker ikke grej-chips på opskrifter. */
 const CATEGORY_ICON_OVERRIDES: Partial<Record<CategoryNavSlug, CategoryIconId>> = {
   antipasti: "antipasti",
   dips: "dips",
   drikke: "drikke",
+  smoothies: "smoothies",
 };
 
 /** Opskriftskategori → ikon til forsidens kategorifliser. */

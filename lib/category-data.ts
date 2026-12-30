@@ -80,6 +80,13 @@ export const categories: Category[] = [
     headline: "Drikke opskrifter",
   },
   {
+    slug: "smoothies",
+    name: "Smoothies",
+    description:
+      "Blendede drikke med bær, frugt, grønt og protein — tykke i glasset, med syre, struktur og et nip salt.",
+    headline: "Smoothies opskrifter",
+  },
+  {
     slug: "sous-vide",
     name: "Sous Vide",
     description:

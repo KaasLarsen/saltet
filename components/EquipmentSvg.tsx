@@ -102,6 +102,15 @@ export function EquipmentSvg({ id, className }: EquipmentSvgProps) {
           <path d="M5 21h14" />
         </svg>
       );
+    case "blender":
+      return (
+        <svg {...common}>
+          <path d="M8 3h8v3H8z" />
+          <path d="M7.5 6h9l-1 9H8.5L7.5 6z" />
+          <path d="M8 15h8v4a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1v-4z" />
+          <path d="M10 18h4" />
+        </svg>
+      );
     case "ovn":
       return (
         <svg {...common}>
@@ -182,7 +191,7 @@ interface CategoryIconProps {
   className?: string;
 }
 
-/** Ikon for en opskriftskategori. Dips, Drikke og Antipasti har egne ikoner. */
+/** Ikon for en opskriftskategori. Dips, Drikke, Antipasti og Smoothies har egne ikoner. */
 export function CategoryIcon({ slug, className }: CategoryIconProps) {
   const id = categoryIconId(slug);
   const common = svgProps(className);
@@ -211,6 +220,14 @@ export function CategoryIcon({ slug, className }: CategoryIconProps) {
           <path d="M3 12h18" />
           <circle cx="8" cy="15.5" r="1" fill="currentColor" stroke="none" />
           <circle cx="15" cy="15.5" r="1.25" fill="currentColor" stroke="none" />
+        </svg>
+      );
+    case "smoothies":
+      return (
+        <svg {...common}>
+          <path d="M8 4h8l-1.2 16H9.2L8 4z" />
+          <path d="M8.6 9h6.8" />
+          <path d="M13.5 4V2.5L16 2" />
         </svg>
       );
     default:
