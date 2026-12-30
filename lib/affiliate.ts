@@ -16,6 +16,7 @@ import {
   JOHNSEN_WINE_PRODUCTS,
   BUUS_VINE_PRODUCTS,
   KAFFE_KONCEPT_PRODUCTS,
+  ESPRESSO_TOOLS_PRODUCTS,
   LAURIDSEN_VINE_PRODUCTS,
   WINTHER_PRODUCTS,
   SABLEN_PRODUCTS,
@@ -45,6 +46,8 @@ import {
   HOMESHOP_BANNER_ID,
   KAFFE_KONCEPT_BANNER_ID,
   KAFFE_KONCEPT_SHOP_URL,
+  ESPRESSO_TOOLS_BANNER_ID,
+  ESPRESSO_TOOLS_SHOP_URL,
   KAFFEPRO_TRACKING,
   JOHNSEN_WINE_BANNER_ID,
   KITCHENONE_BANNER_ID,
@@ -3709,6 +3712,140 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
     merchant: "Partner-ads",
     description: "Dit eget barsæt — til drinks der matcher det fede køkkenbord.",
     ctaLabel: "Se tilbud",
+    variant: "grej",
+  },
+
+  // --- Espresso Tools (Partner-ads feed 118105/4449) ---
+  // Kaffevægten står først, så espresso-opskrifter får den som grej-CTA.
+  "espresso-tools-kaffevaegt": {
+    id: "espresso-tools-kaffevaegt",
+    href: partnerAdsProductUrl(
+      ESPRESSO_TOOLS_BANNER_ID,
+      ESPRESSO_TOOLS_PRODUCTS.kaffevaegt
+    ),
+    label: "Kaffevægt med timer",
+    merchant: "Espresso Tools",
+    description:
+      "Vej dosis og tag tid på shotet i samme display — 0,1 g, så espressoen ikke gættes i skeer.",
+    ctaLabel: "Se kaffevægten",
+    variant: "grej",
+    grejSlugs: ["espresso-vs-moccamaster"],
+  },
+  "espresso-tools": {
+    id: "espresso-tools",
+    href: partnerAdsProductUrl(
+      ESPRESSO_TOOLS_BANNER_ID,
+      ESPRESSO_TOOLS_SHOP_URL
+    ),
+    label: "Espresso Tools — barista-tilbehør",
+    merchant: "Espresso Tools",
+    description:
+      "Portafiltre, vægt, mælkekande og rens til hjemmeespresso. Sage-maskinerne her er 54 mm.",
+    ctaLabel: "Se Espresso Tools",
+    variant: "grej",
+  },
+  "espresso-tools-barista-saet": {
+    id: "espresso-tools-barista-saet",
+    href: partnerAdsProductUrl(
+      ESPRESSO_TOOLS_BANNER_ID,
+      ESPRESSO_TOOLS_PRODUCTS.baristaSaetSage54
+    ),
+    label: "Barista-sæt til Sage 54 mm",
+    merchant: "Espresso Tools",
+    description:
+      "Doseringsring, tampermåtte og knockbox — mindre spild og en fast plads til pucken.",
+    ctaLabel: "Se barista-sættet",
+    variant: "grej",
+  },
+  "espresso-tools-portafilter-sage-54": {
+    id: "espresso-tools-portafilter-sage-54",
+    href: partnerAdsProductUrl(
+      ESPRESSO_TOOLS_BANNER_ID,
+      ESPRESSO_TOOLS_PRODUCTS.portafilterSage54
+    ),
+    label: "Portafilter til Sage 54 mm",
+    merchant: "Espresso Tools",
+    description:
+      "Dobbelt tud og kurvet bøgetræshåndtag. Passer Sage og Breville med 54 mm — ikke caféens 58 mm.",
+    ctaLabel: "Se portafilteret",
+    variant: "grej",
+  },
+  "espresso-tools-maelkekande": {
+    id: "espresso-tools-maelkekande",
+    href: partnerAdsProductUrl(
+      ESPRESSO_TOOLS_BANNER_ID,
+      ESPRESSO_TOOLS_PRODUCTS.maelkekande350
+    ),
+    label: "Mælkekande 350 ml",
+    merchant: "Espresso Tools",
+    description:
+      "Stålkande til damparm og hældning. 350 ml er nok til én latte uden at drukne skummet.",
+    ctaLabel: "Se mælkekanden",
+    variant: "grej",
+  },
+  "espresso-tools-knockbox": {
+    id: "espresso-tools-knockbox",
+    href: partnerAdsProductUrl(
+      ESPRESSO_TOOLS_BANNER_ID,
+      ESPRESSO_TOOLS_PRODUCTS.knockbox
+    ),
+    label: "Knockbox",
+    merchant: "Espresso Tools",
+    description:
+      "Slå pucken ud efter shotet — portafilteret holder længere end mod kanten af skraldespanden.",
+    ctaLabel: "Se knockboxen",
+    variant: "grej",
+  },
+  "espresso-tools-doseringsring-sage": {
+    id: "espresso-tools-doseringsring-sage",
+    href: partnerAdsProductUrl(
+      ESPRESSO_TOOLS_BANNER_ID,
+      ESPRESSO_TOOLS_PRODUCTS.doseringsringSage54
+    ),
+    label: "Doseringsring til Sage 54 mm",
+    merchant: "Espresso Tools",
+    description:
+      "Kant på portafilteret, så malet kaffe bliver i kurven mens du fordeler og tamper.",
+    ctaLabel: "Se doseringsringen",
+    variant: "grej",
+  },
+  "espresso-tools-vandfilter-sage": {
+    id: "espresso-tools-vandfilter-sage",
+    href: partnerAdsProductUrl(
+      ESPRESSO_TOOLS_BANNER_ID,
+      ESPRESSO_TOOLS_PRODUCTS.vandfilterSage4
+    ),
+    label: "Vandfiltre til Sage — 4 stk.",
+    merchant: "Espresso Tools",
+    description:
+      "Fire filtre i vandtanken — et års forbrug. Kalk i kedlen smager før den larmer.",
+    ctaLabel: "Se vandfiltrene",
+    variant: "grej",
+  },
+  "espresso-tools-blindfilter-54": {
+    id: "espresso-tools-blindfilter-54",
+    href: partnerAdsProductUrl(
+      ESPRESSO_TOOLS_BANNER_ID,
+      ESPRESSO_TOOLS_PRODUCTS.blindfilter54
+    ),
+    label: "Blindfilter 54 mm",
+    merchant: "Espresso Tools",
+    description:
+      "Kurv uden huller til backflush. Ugentlig rens, så shotet ikke smager af gammel olie.",
+    ctaLabel: "Se blindfilteret",
+    variant: "grej",
+  },
+  "espresso-tools-pour-over": {
+    id: "espresso-tools-pour-over",
+    href: partnerAdsProductUrl(
+      ESPRESSO_TOOLS_BANNER_ID,
+      ESPRESSO_TOOLS_PRODUCTS.pourOverSaet400
+    ),
+    label: "Pour over-sæt 400 ml",
+    merchant: "Espresso Tools",
+    description:
+      "Tragt og kande til filter i hånden — når kanden skal være to kopper, ikke en Moccamaster.",
+    ctaLabel: "Se pour over-sættet",
     variant: "grej",
   },
 

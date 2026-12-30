@@ -98,6 +98,12 @@ export const PARTNER_ADS_FEEDS: readonly PartnerAdsFeed[] = [
     merchant: "Kaffekoncept",
   },
   {
+    id: "espresso-tools",
+    bannerId: "118105",
+    feedId: "4449",
+    merchant: "Espresso Tools",
+  },
+  {
     id: "muscle-supplements",
     bannerId: "117096",
     feedId: "4337",

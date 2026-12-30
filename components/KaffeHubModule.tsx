@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { AffiliateCta } from "@/components/AffiliateCta";
+import { PartnerBanner } from "@/components/PartnerBanner";
 import { getAffiliateOffer } from "@/lib/affiliate";
+import { espressoToolsBanner } from "@/lib/partners";
 
 const GUIDE_CARDS = [
   {
@@ -25,9 +27,13 @@ interface KaffeHubModuleProps {
 }
 
 /**
- * Intro + grej-links + soft partner-CTA på /emner/kaffe.
+ * Intro + grej-links + partner-CTA på /emner/kaffe.
+ * Espresso Tools står først — tilbehør til maskinen, før bønnerne.
  */
 export function KaffeHubModule({ className = "" }: KaffeHubModuleProps) {
+  const espressoToolsOffer = getAffiliateOffer("espresso-tools");
+  const espressoToolsKitOffer = getAffiliateOffer("espresso-tools-barista-saet");
+  const espressoToolsScaleOffer = getAffiliateOffer("espresso-tools-kaffevaegt");
   const freehandOffer = getAffiliateOffer("freehand-buono");
   const kaffekonceptOffer = getAffiliateOffer("kaffekoncept-shop");
   const kaffeproOffer = getAffiliateOffer("kaffepro");
@@ -63,7 +69,16 @@ export function KaffeHubModule({ className = "" }: KaffeHubModuleProps) {
         ))}
       </div>
 
+      <PartnerBanner banner={espressoToolsBanner} layout="inline" />
+
       <div className="mt-8 space-y-4">
+        {espressoToolsOffer ? <AffiliateCta offer={espressoToolsOffer} /> : null}
+        {espressoToolsKitOffer ? (
+          <AffiliateCta offer={espressoToolsKitOffer} />
+        ) : null}
+        {espressoToolsScaleOffer ? (
+          <AffiliateCta offer={espressoToolsScaleOffer} />
+        ) : null}
         {freehandOffer ? <AffiliateCta offer={freehandOffer} /> : null}
         {kaffekonceptOffer ? <AffiliateCta offer={kaffekonceptOffer} /> : null}
         {kaffeproOffer ? <AffiliateCta offer={kaffeproOffer} /> : null}

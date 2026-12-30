@@ -531,6 +531,26 @@ export const AFFILIATE_FEED_IMAGES: Record<string, string> = {
   "matchacha-begynder-saet":
     "https://cdn.shopify.com/s/files/1/0634/4851/4787/files/begyndersaet_matcha_0c7c9601-2254-4cda-80c4-582991b11738.jpg?v=1764075575",
 
+  // Espresso Tools — feed 118105/4449
+  "espresso-tools-barista-saet":
+    "https://cdn.shopify.com/s/files/1/0691/6004/2778/files/Gemini_Generated_Image_l2w2u0l2w2u0l2w2.png?v=1762006750",
+  "espresso-tools-portafilter-sage-54":
+    "https://cdn.shopify.com/s/files/1/0691/6004/2778/products/IMG_8810.jpg?v=1687090024",
+  "espresso-tools-kaffevaegt":
+    "https://cdn.shopify.com/s/files/1/0691/6004/2778/files/kaffevaegt-packshot-1.jpg?v=1795264987",
+  "espresso-tools-maelkekande":
+    "https://cdn.shopify.com/s/files/1/0691/6004/2778/files/IMG_2142_5c7143e4-b21b-478a-b833-b9684f7d0299.jpg?v=1703019218",
+  "espresso-tools-knockbox":
+    "https://cdn.shopify.com/s/files/1/0691/6004/2778/files/IMG_2141.jpg?v=1703018039",
+  "espresso-tools-doseringsring-sage":
+    "https://cdn.shopify.com/s/files/1/0691/6004/2778/files/IMG_5183.jpg?v=1762026602",
+  "espresso-tools-vandfilter-sage":
+    "https://cdn.shopify.com/s/files/1/0691/6004/2778/files/4_styk.png?v=1758978561",
+  "espresso-tools-blindfilter-54":
+    "https://cdn.shopify.com/s/files/1/0691/6004/2778/files/hf_20260806_172852_1ef71673-c7fd-4c00-856e-fbdd9654c905.png?v=1786355694",
+  "espresso-tools-pour-over":
+    "https://cdn.shopify.com/s/files/1/0691/6004/2778/files/IMG_7780.jpg?v=1762010231",
+
   // Kaffekoncept — feed 114884/4098
   "kaffekoncept-shop":
     "https://kaffekoncept.dk/media/catalog/product/8/0/80_1000.png",
