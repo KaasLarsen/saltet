@@ -51,7 +51,7 @@ describe("parseSmoothieFinder", () => {
 
 describe("smoothieFinderMatch", () => {
   it("matcher tomt filter på alle opskrifter", () => {
-    assert.equal(SMOOTHIES.length, 51);
+    assert.equal(SMOOTHIES.length, 101);
     assert.equal(hits({}).length, SMOOTHIES.length);
   });
 
@@ -222,7 +222,7 @@ describe("smoothieFinderMatch", () => {
 
 describe("hvert smoothie-svar", () => {
   it("giver mindst ét hit i den rigtige katalog", () => {
-    assert.equal(SMOOTHIES.length, 51);
+    assert.equal(SMOOTHIES.length, 101);
 
     for (const question of SMOOTHIE_FINDER_QUESTIONS) {
       for (const option of question.options) {
