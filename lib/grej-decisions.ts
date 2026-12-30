@@ -20,6 +20,7 @@ export type GrejDecisionId =
   | "koedhakker"
   | "stoebjernsgryde"
   | "stavblender"
+  | "blender"
   | "maelkeskummer"
   | "kulgrill"
   | "bagestaal"
@@ -1273,6 +1274,59 @@ const STAVBLENDER: GrejDecisionConfig = {
   ],
 };
 
+const BLENDER: GrejDecisionConfig = {
+  id: "blender",
+  title: "Vælg blender",
+  intro: "Ét spørgsmål. To-go-kop til tasken — eller kande til bowl og flere glas.",
+  startStepId: "job",
+  steps: [
+    {
+      id: "job",
+      question: "Skal blenderen med ud — eller stå på køkkenbordet?",
+      choices: [
+        {
+          id: "togo",
+          label: "To-go / én portion",
+          hint: "Blend og drik af samme kop",
+          outcomeId: "blast",
+        },
+        {
+          id: "jug",
+          label: "Kande / bowl og flere glas",
+          hint: "Frossen frugt, fibre, mere end ét glas",
+          outcomeId: "detect",
+        },
+      ],
+    },
+  ],
+  outcomes: [
+    {
+      id: "blast",
+      title: "Ninja Blast",
+      summary:
+        "Trådløs kop på 530 ml. Blend, skru låget på, tag den med. Til én smoothie — ikke til açaí-bowl eller en kande til fire.",
+      buy: "Du vil have én kold smoothie med i tasken, og køkkenbordet skal ikke have en kande stående.",
+      skip: "Du laver bowls til ske, blender grønkål til to, eller fylder frossen frugt til randen. Så er kanden det rigtige job.",
+      query: "Ninja Blast blender",
+      label: "Ninja Blast trådløs blender",
+      guideHref: "/grej/blender",
+      guideLabel: "Blender-guiden",
+    },
+    {
+      id: "detect",
+      title: "Ninja TB201EU Detect Pro",
+      summary:
+        "Kande på 2,1 liter og 1200 W. Plads til frossen frugt, grønkål og en bowl der skal kunne holde en ske. Detect tilpasser blendet — du skal stadig skrabe kanten.",
+      buy: "I blender til mere end ét glas, laver bowls, eller bruger frossen frugt som hverdag.",
+      skip: "Smoothien skal med i tasken hver morgen. Så er Blast den kop I faktisk bruger.",
+      query: "Ninja Detect Pro blender",
+      label: "Ninja TB201EU Detect Pro",
+      guideHref: "/grej/blender",
+      guideLabel: "Blender-guiden",
+    },
+  ],
+};
+
 const MAELKESKUMMER: GrejDecisionConfig = {
   id: "maelkeskummer",
   title: "Vælg mælkeskummer",
@@ -1774,6 +1828,7 @@ export const GREJ_DECISIONS: Record<GrejDecisionId, GrejDecisionConfig> = {
   koedhakker: KOEDHAKKER,
   stoebjernsgryde: STOEBJERNSGRYDE,
   stavblender: STAVBLENDER,
+  blender: BLENDER,
   maelkeskummer: MAELKESKUMMER,
   kulgrill: KULGRILL,
   bagestaal: BAGESTAAL,

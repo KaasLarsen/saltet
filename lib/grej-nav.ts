@@ -91,6 +91,8 @@ export const GREJ_NAV = [
   { slug: "sukkertermometer", name: "Sukkertermometer" },
   { slug: "vaelg-stavblender", name: "Vælg stavblender" },
   { slug: "stavblender", name: "Stavblender" },
+  { slug: "vaelg-blender", name: "Vælg blender" },
+  { slug: "blender", name: "Blender" },
   { slug: "vaelg-mandolin", name: "Vælg mandolinjern" },
   { slug: "vaelg-ismaskine", name: "Vælg ismaskine" },
   { slug: "chiffonflaske-sifon", name: "Sifonflaske" },
