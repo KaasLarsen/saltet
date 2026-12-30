@@ -583,6 +583,33 @@ export const PRICERUNNER_PRODUCTS: Record<string, PriceRunnerProduct> = {
     categoryId: "85",
     label: "Bamix SwissLine 200W",
   },
+  kandeblender: {
+    productId: "3388237515",
+    categoryId: "84",
+    label: "Ninja TB201EU Detect Pro",
+    slugPath:
+      "Blendere/Ninja-Detect-Power-Pro-TB201EU-Standmixer-Sammenlign-Priser",
+  },
+  "Ninja TB201EU Detect Pro": {
+    productId: "3388237515",
+    categoryId: "84",
+    label: "Ninja TB201EU Detect Pro",
+    slugPath:
+      "Blendere/Ninja-Detect-Power-Pro-TB201EU-Standmixer-Sammenlign-Priser",
+  },
+  "Nutribullet Power Core 2 L": {
+    productId: "3583687863",
+    categoryId: "84",
+    label: "Nutribullet Power Core 2 L",
+    slugPath:
+      "Blendere/Nutribullet-NBF431MB-2-Liter-Blender-Sammenlign-Priser",
+  },
+  "Ninja Blast": {
+    productId: "3230150718",
+    categoryId: "84",
+    label: "Ninja Blast Portable To-Go",
+    slugPath: "Blendere/Ninja-Blast-Portable-To-Go-Sammenlign-Priser",
+  },
   "pizzasten ildfast": {
     productId: "3202724712",
     categoryId: "1268",

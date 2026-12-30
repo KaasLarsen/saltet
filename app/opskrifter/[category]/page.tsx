@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CategoryFilters } from "@/components/CategoryFilters";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { SmoothieHubModule } from "@/components/SmoothieHubModule";
 import { getCategory } from "@/lib/categories";
 import { MIN_RECIPES_FOR_FILTERS } from "@/lib/recipe-filters";
 import { getRecipesByCategory, toRecipeListItem } from "@/lib/recipes";
@@ -60,6 +61,8 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
       <p className="mx-auto mt-4 max-w-xl leading-relaxed text-bone/55">
         {category.description}
       </p>
+
+      {categorySlug === "smoothies" ? <SmoothieHubModule /> : null}
 
       <CategoryFilters
         recipes={recipes}
