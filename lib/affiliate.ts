@@ -1244,6 +1244,46 @@ export const AFFILIATE_OFFERS: Record<string, AffiliateOffer> = {
     variant: "grej",
     categories: ["trykkoger", "airfryer"],
   },
+  "kitchenone-ninja-blast": {
+    id: "kitchenone-ninja-blast",
+    href: partnerAdsProductUrl(
+      KITCHENONE_BANNER_ID,
+      KITCHENONE_PRODUCTS.ninjaBlastDenim
+    ),
+    label: "Ninja Blast trådløs bærbar blender, denimblå",
+    merchant: "KitchenOne",
+    description:
+      "Trådløs to-go-blender til smoothies — blend og drik af samme kop.",
+    ctaLabel: "Se hos KitchenOne",
+    variant: "grej",
+    categories: ["smoothies"],
+  },
+  "kitchenone-ninja-detect-pro": {
+    id: "kitchenone-ninja-detect-pro",
+    href: partnerAdsProductUrl(
+      KITCHENONE_BANNER_ID,
+      KITCHENONE_PRODUCTS.ninjaDetectPro
+    ),
+    label: "Ninja TB201EU Detect Pro",
+    merchant: "KitchenOne",
+    description:
+      "Kandeblender med Detect — jævn smoothie og bowl i større portioner.",
+    ctaLabel: "Se hos KitchenOne",
+    variant: "grej",
+  },
+  "kitchenone-nutribullet-power-core": {
+    id: "kitchenone-nutribullet-power-core",
+    href: partnerAdsProductUrl(
+      KITCHENONE_BANNER_ID,
+      KITCHENONE_PRODUCTS.nutribulletPowerCore
+    ),
+    label: "Nutribullet Power Core 2 L",
+    merchant: "KitchenOne",
+    description:
+      "2 liters kandeblender til hverdags-smoothies og større portioner.",
+    ctaLabel: "Se hos KitchenOne",
+    variant: "grej",
+  },
   "boligcenter-stegepande": {
     id: "boligcenter-stegepande",
     href: partnerAdsProductUrl(
