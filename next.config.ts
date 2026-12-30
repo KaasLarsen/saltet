@@ -93,6 +93,12 @@ const nextConfig: NextConfig = {
         destination: `/opskrifter/${category}/${toSlug}`,
         permanent: true,
       })),
+      // Jordbærsmoothie flyttet fra Drikke til Smoothies
+      {
+        source: "/opskrifter/drikke/jordbaer-smoothie",
+        destination: "/opskrifter/smoothies/jordbaer-smoothie",
+        permanent: true,
+      },
       // Drikke flyttet fra gryde/sous-vide til /opskrifter/drikke
       ...[
         ["gryde", "gloegg"],
