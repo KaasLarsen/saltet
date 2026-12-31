@@ -13,7 +13,7 @@ import { SearchForm } from "@/components/SearchForm";
 import { SeasonalProduceTeaser } from "@/components/SeasonalProduceTeaser";
 import { getAllGrej } from "@/lib/grej";
 import { getAllGuides } from "@/lib/guides";
-import { barsetBanner, oaterBanner } from "@/lib/partners";
+import { barsetBanner, hellofreshBanner, oaterBanner } from "@/lib/partners";
 import { getHighlightedHoliday } from "@/lib/holiday-nav";
 import { getHoliday, getHolidayRecipesForHome } from "@/lib/holidays";
 import {
@@ -249,6 +249,8 @@ export default function HomePage() {
       ) : null}
 
       <SeasonalProduceTeaser />
+
+      <PartnerBanner banner={hellofreshBanner} />
 
       {featuredRecipes.length > 0 ? (
         <section className="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-20">
