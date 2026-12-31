@@ -106,7 +106,7 @@ export default async function GrejPage({ params }: GrejPageProps) {
               <p className="mb-4 text-[11px] font-bold uppercase tracking-[0.16em] text-herb">
                 {trackLabel}
               </p>
-              <h1 className="font-serif text-4xl uppercase leading-tight tracking-wide text-bone md:text-5xl md:leading-[1.05]">
+              <h1 className="break-words font-serif text-3xl uppercase leading-tight tracking-wide text-bone sm:text-4xl md:text-5xl md:leading-[1.05]">
                 {item.title}
               </h1>
               <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-bone/60">

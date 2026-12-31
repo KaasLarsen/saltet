@@ -10,7 +10,7 @@ export const seasons: Season[] = [
   {
     slug: "foraar",
     name: "Forår",
-    headline: "Forårsopskrifter",
+    headline: "Forårs opskrifter",
     description:
       "Ramsløg, asparges, nye kartofler og det første grønne — let mad når lyset vender tilbage.",
     relatedGuideSlugs: [],
@@ -19,7 +19,7 @@ export const seasons: Season[] = [
   {
     slug: "sommer",
     name: "Sommer",
-    headline: "Sommeropskrifter",
+    headline: "Sommer opskrifter",
     description:
       "Grill, salater, bær og det lette bord — når det er varmt og man vil have smag uden tungt grej.",
     relatedGuideSlugs: [],
@@ -28,7 +28,7 @@ export const seasons: Season[] = [
   {
     slug: "efteraar",
     name: "Efterår",
-    headline: "Efterårsopskrifter",
+    headline: "Efterårs opskrifter",
     description:
       "Græskar, svampe, rodfrugter, vildt og lange gryder — comfort-mad til kølige aftener. Halloween og Mortensaften ligger her også.",
     relatedGuideSlugs: [
@@ -49,7 +49,7 @@ export const seasons: Season[] = [
   {
     slug: "vinter",
     name: "Vinter",
-    headline: "Vinteropskrifter",
+    headline: "Vinter opskrifter",
     description:
       "Braiser, supper, rodfrugter og det tunge bord — når det er koldt, og gryden skal stå længe.",
     relatedGuideSlugs: [

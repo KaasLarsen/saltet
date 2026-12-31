@@ -10,21 +10,21 @@ export const holidays: Holiday[] = [
   {
     slug: "jul",
     name: "Jul",
-    headline: "Juleopskrifter",
+    headline: "Jule opskrifter",
     description:
       "Flæskesteg, and, rødkål, brunede kartofler og risalamande — det danske julebord og julefrokosten.",
   },
   {
     slug: "nytaar",
     name: "Nytår",
-    headline: "Nytårsopskrifter",
+    headline: "Nytårs opskrifter",
     description:
       "Festmad til nytårsaften — oksemørbrad, torsk, hummerbisque og de desserter der hører champagne til.",
   },
   {
     slug: "paaske",
     name: "Påske",
-    headline: "Påskeopskrifter",
+    headline: "Påske opskrifter",
     description:
       "Lam, sild og det salte påskebord — opskrifter til frokosten og den store middag.",
   },
