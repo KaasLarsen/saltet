@@ -135,6 +135,16 @@ export const KAFFE_KONCEPT_BANNER_ID = "114884";
 export const KAFFE_KONCEPT_SHOP_URL = "https://kaffekoncept.dk/";
 
 /**
+ * Espresso Tools — portafiltre, tampere og barista-tilbehør.
+ * Feed + produktlinks: bannerid=118105 feedid=4449.
+ * Display: 117990 (930×180) og 117989 (728×90).
+ */
+export const ESPRESSO_TOOLS_BANNER_ID = "118105";
+export const ESPRESSO_TOOLS_DISPLAY_BANNER_ID = "117990";
+export const ESPRESSO_TOOLS_DISPLAY_BANNER_SLIM_ID = "117989";
+export const ESPRESSO_TOOLS_SHOP_URL = "https://espressotools.dk/";
+
+/**
  * Kaffepro via Adtraction — bønner (product feed pfid=2557).
  * Tracking-program a=1772052715, site as=2106259690.
  */
@@ -233,6 +243,20 @@ export const jpkniveBanner: PartnerBannerConfig = {
   alt: "Japanske knive med op til 300 lag stål. Tid til nye knive? Find din drømmekniv på JPKNIVE.dk — fra 499 kr.",
 };
 
+/** Espresso Tools — display-banner 117990 (930×180) */
+export const espressoToolsBanner: PartnerBannerConfig = {
+  href: `https://www.partner-ads.com/dk/klikbanner.php?partnerid=${PARTNER_ADS_PARTNER_ID}&bannerid=${ESPRESSO_TOOLS_DISPLAY_BANNER_ID}`,
+  imgSrc: `https://www.partner-ads.com/dk/visbanner.php?partnerid=${PARTNER_ADS_PARTNER_ID}&bannerid=${ESPRESSO_TOOLS_DISPLAY_BANNER_ID}`,
+  alt: "Espresso Tools — gør dit kaffehjørne komplet. Udstyr til hjemmeespresso",
+};
+
+/** Espresso Tools — slank display-banner 117989 (728×90) */
+export const espressoToolsBannerSlim: PartnerBannerConfig = {
+  href: `https://www.partner-ads.com/dk/klikbanner.php?partnerid=${PARTNER_ADS_PARTNER_ID}&bannerid=${ESPRESSO_TOOLS_DISPLAY_BANNER_SLIM_ID}`,
+  imgSrc: `https://www.partner-ads.com/dk/visbanner.php?partnerid=${PARTNER_ADS_PARTNER_ID}&bannerid=${ESPRESSO_TOOLS_DISPLAY_BANNER_SLIM_ID}`,
+  alt: "Espresso Tools — udstyret der løfter hjemmeespresso til cafékvalitet",
+};
+
 /**
  * Lookup til MDX: `<PartnerBanner bannerId="betterfeast" />`
  * Forside bruger stadig `banner={oaterBanner}` direkte.
@@ -247,6 +271,8 @@ export const PARTNER_BANNERS: Record<string, PartnerBannerConfig> = {
   winther: wintherBanner,
   sablen: sablenBanner,
   jpknive: jpkniveBanner,
+  "espresso-tools": espressoToolsBanner,
+  "espresso-tools-slim": espressoToolsBannerSlim,
 };
 
 export function getPartnerBanner(

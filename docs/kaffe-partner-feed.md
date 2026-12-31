@@ -1,5 +1,31 @@
 # Kaffe — partner-feeds
 
+## Live: Espresso Tools (Partner-ads)
+
+- Feed: `bannerid=118105` `feedid=4449`
+- Tracking-banner til produktlinks: samme `118105`
+- Display-bannere: `117990` (930×180) og `117989` (728×90)
+- Shop: https://espressotools.dk/
+- Registry: [`lib/partner-ads-feeds.ts`](../lib/partner-ads-feeds.ts) (`espresso-tools`)
+- Sage-anmeldelserne på Saltet er 54 mm. Kurater kun 54 mm-tilbehør til de maskiner.
+
+### Hero-offers
+
+| Offer id | Produkt |
+| --- | --- |
+| `espresso-tools` | Shop-landing |
+| `espresso-tools-barista-saet` | Tilbehørspakke Sage 54 mm |
+| `espresso-tools-kaffevaegt` | Kaffevægt med timer |
+| `espresso-tools-portafilter-sage-54` | Portafilter Sage 54 mm, kurvet bøg |
+| `espresso-tools-maelkekande` | Mælkekande stål 350 ml |
+| `espresso-tools-knockbox` | Knockbox sort |
+| `espresso-tools-doseringsring-sage` | Sage doseringsring 54 mm |
+| `espresso-tools-vandfilter-sage` | Vandfiltre til Sage, 4 stk. |
+| `espresso-tools-blindfilter-54` | Blindfilter 54 mm |
+| `espresso-tools-pour-over` | Pour over-sæt 400 ml |
+
+`espresso-tools-kaffevaegt` matcher grej-slug `espresso-vs-moccamaster`, så espresso-opskrifter får vægten som grej-CTA.
+
 ## Live: Freehand Coffee Club (Partner-ads)
 
 - Feed: `bannerid=106500` `feedid=3312`

@@ -635,6 +635,31 @@ export const KAFFE_KONCEPT_PRODUCTS = {
 } as const;
 
 /**
+ * Espresso Tools — barista-tilbehør (feed 118105/4449).
+ * Sage-anmeldelserne på Saltet er 54 mm. 58 mm-tampere hører ikke til dér.
+ */
+export const ESPRESSO_TOOLS_PRODUCTS = {
+  shop: "https://espressotools.dk/",
+  baristaSaetSage54:
+    "https://espressotools.dk/products/barista-saet-med-tampermatte-knock-box-og-sage-doseringsring?variant=56113490755961",
+  portafilterSage54:
+    "https://espressotools.dk/products/portafilter-dobbelt-tud-sage-54-mm-kurvet?variant=56578453275001",
+  kaffevaegt:
+    "https://espressotools.dk/products/kaffevaegt?variant=47475771048218",
+  maelkekande350:
+    "https://espressotools.dk/products/maelkekande?variant=47489144553754",
+  knockbox: "https://espressotools.dk/products/knock-box-i-sort-plast?variant=47475544228122",
+  doseringsringSage54:
+    "https://espressotools.dk/products/sage-doseringsring?variant=49717845557530",
+  vandfilterSage4:
+    "https://espressotools.dk/products/vandfilter-til-sage-1?variant=56960456753529",
+  blindfilter54:
+    "https://espressotools.dk/products/blindfilter-til-backflush?variant=64055202349433",
+  pourOverSaet400:
+    "https://espressotools.dk/products/pour-over-saet-med-tragt-og-kande?variant=56578444558713",
+} as const;
+
+/**
  * Beer Me — specialøl (feed 74625/1666).
  * Enkeltflasker roterer. Skift URL her når en vare er udsolgt.
  */
